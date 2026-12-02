@@ -63,11 +63,11 @@
       "id": "w3-l4",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "I'm concerned Mei can't meet this new deadline on Friday.",
-      "glossYue": "我擔心 Mei 星期五趕唔切呢個新期限。",
+      "text": "I'm concerned Friday's deadline is too soon for Mei.",
+      "glossYue": "我擔心星期五嘅期限對 Mei 嚟講太趕。",
       "audio": "assets/audio/lines/w3-l4.mp3",
       "audioSlow": "assets/audio/lines/w3-l4-slow.mp3",
-      "say": "I'm concerned Mei can't meet this new deadline on Friday.",
+      "say": "I'm concerned Friday's deadline is too soon for Mei.",
       "hideGloss": true
     },
     {
@@ -160,9 +160,9 @@
       ]
     },
     {
-      "pattern": "I'm ___ Mei can't meet this new deadline on Friday.",
-      "example": "I'm concerned Mei can't meet this new deadline on Friday.",
-      "glossYue": "我⋯⋯Mei 星期五趕唔切個新期限。",
+      "pattern": "I'm ___ Friday's deadline is too soon for Mei.",
+      "example": "I'm concerned Friday's deadline is too soon for Mei.",
+      "glossYue": "我擔心星期五嘅期限對 Mei 嚟講太趕。",
       "answer": "concerned",
       "choices": [
         "concerned",
@@ -247,7 +247,7 @@
       {
         "partner": "Tom",
         "partnerId": "tom",
-        "line": "I'm concerned Mei can't meet this new deadline on Friday.",
+        "line": "I'm concerned Friday's deadline is too soon for Mei.",
         "audio": "assets/audio/lines/w3-l4.mp3",
         "audioSlow": "assets/audio/lines/w3-l4-slow.mp3",
         "expect": "Let's check with Mei before we confirm Friday.",
@@ -277,7 +277,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：今日個會議程",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "agenda-noun",
       "choices": [
         "agenda",
@@ -288,7 +288,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：靜音",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "mute-verb",
       "choices": [
         "mute",
@@ -299,7 +299,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I'm concerned Mei can't meet this new deadline on Friday.」，concerned 係咩意思？",
+      "prompt": "Tom講「I'm concerned Friday's deadline is too soon for Mei.」，concerned 係咩意思？",
       "choices": [
         "擔心",
         "免費",

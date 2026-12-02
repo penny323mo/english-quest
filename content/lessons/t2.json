@@ -264,21 +264,21 @@
     },
     {
       "type": "meaning",
-      "prompt": "Sam講「Please put your liquids in the tray now, and take the laptop out.」，係咩意思？",
+      "prompt": "「Please put your liquids in the tray now, and take the laptop out.」成句係咩意思？",
       "choices": [
-        "頸鏈",
-        "餐牌",
-        "膠盤"
+        "請而家將手提電腦放入托盤，液體留喺袋入面。",
+        "請而家將液體同手提電腦一齊放入托盤。",
+        "請而家將液體放入托盤，同埋拎出部手提電腦。"
       ],
       "answer": 2
     },
     {
       "type": "meaning",
-      "prompt": "Sam講「Straight ahead. Your gate is on the left, just after the shops.」，係咩意思？",
+      "prompt": "「Straight ahead. Your gate is on the left, just after the shops.」成句係咩意思？",
       "choices": [
-        "直行就得",
-        "請跟我嚟",
-        "我想點餐"
+        "直行。過咗啲舖頭，閘口就喺左手邊。",
+        "直行。過咗啲舖頭，閘口就喺右手邊。",
+        "直行。去到啲舖頭之前，閘口就喺左手邊。"
       ],
       "answer": 0
     },

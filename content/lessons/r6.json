@@ -269,7 +269,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：室外",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "outdoor-adj",
       "choices": [
         "window",
@@ -280,7 +280,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：確認",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "confirm-verb",
       "choices": [
         "cancel",

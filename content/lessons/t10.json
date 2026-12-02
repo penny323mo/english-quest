@@ -263,7 +263,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺機場聽到嘅字：行李",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "luggage-noun",
       "choices": [
         "hotel",
@@ -274,7 +274,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺機場聽到嘅字：酒店",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "hotel-noun",
       "choices": [
         "bag",

@@ -3,8 +3,8 @@
   "unit": "T",
   "titleYue": "過機場安檢",
   "titleEn": "Airport security check",
-  "canDoYue": "你識過機場安檢：液體一百毫升以下放透明袋，電腦同行動電源攞出嚟，皮帶同手錶放盤，再問接駁車去閘口三十五。",
-  "canDoEn": "At airport security, keep liquids under one hundred millilitres in a clear bag, take the laptop and power bank out, put the belt and watch in the tray, and ask for the shuttle to gate thirty-five.",
+  "canDoYue": "你識問每個裝液體嘅容器係咪唔超過一百毫升，確認透明袋同托盤嘅指示，再問點搭接駁車去三十五號閘口。",
+  "canDoEn": "Ask whether each liquid container is 100 mL or less and confirm the bag and tray instructions, then ask for the shuttle to gate thirty-five.",
   "minutes": 12,
   "hero": "assets/art/lessons/t17.webp",
   "cast": [
@@ -51,23 +51,25 @@
       "id": "t17-l1",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "Hi. Are all of my liquids under one hundred millilitres?",
-      "glossYue": "你好。我嘅液體係咪全部一百毫升以下？",
+      "text": "Is each bottle one hundred millilitres or less?",
+      "glossYue": "每個樽嘅容量係咪唔超過一百毫升？",
       "audio": "assets/audio/lines/t17-l1.mp3",
       "audioSlow": "assets/audio/lines/t17-l1-slow.mp3",
-      "say": "Hi. Are all of my liquids under one hundred millilitres?",
-      "hideGloss": false
+      "say": "Is each bottle one hundred millilitres or less?",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "t17-l2",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Yes. Those liquids in the clear bag are all fine.",
-      "glossYue": "係。透明袋入面嘅液體冇問題。",
+      "text": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+      "glossYue": "係。我將所有樽都放咗入呢個有密封拉鏈嘅透明膠袋。",
       "audio": "assets/audio/lines/t17-l2.mp3",
       "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
-      "say": "Yes. Those liquids in the clear bag are all fine.",
-      "hideGloss": false
+      "say": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "t17-l3",
@@ -117,12 +119,13 @@
       "id": "t17-l7",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "Thanks. Which way is gate thirty-five by the shuttle?",
-      "glossYue": "多謝。閘口三十五搭接駁車點去？",
+      "text": "Thanks. Which shuttle goes to gate thirty-five?",
+      "glossYue": "多謝。邊架接駁車去三十五號閘口？",
       "audio": "assets/audio/lines/t17-l7.mp3",
       "audioSlow": "assets/audio/lines/t17-l7-slow.mp3",
-      "say": "Thanks. Which way is gate thirty-five by the shuttle?",
-      "hideGloss": true
+      "say": "Thanks. Which shuttle goes to gate thirty-five?",
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     },
     {
       "id": "t17-l8",
@@ -143,7 +146,7 @@
       {
         "partner": "Kim",
         "partnerId": "kim",
-        "line": "Yes. Those liquids in the clear bag are all fine.",
+        "line": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
         "audio": "assets/audio/lines/t17-l2.mp3",
         "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
         "expect": "Should I take the laptop and power bank out of my carry-on bag?",
@@ -174,7 +177,7 @@
         "line": "Yes. Both of those items go in the grey tray.",
         "audio": "assets/audio/lines/t17-l6.mp3",
         "audioSlow": "assets/audio/lines/t17-l6-slow.mp3",
-        "expect": "Thanks. Which way is gate thirty-five by the shuttle?",
+        "expect": "Thanks. Which shuttle goes to gate thirty-five?",
         "keywords": [
           "gate",
           "shuttle"
@@ -186,29 +189,30 @@
   },
   "understand": [
     {
-      "prompt": "Hi. Are all of my liquids under one hundred millilitres? 呢句即係點？",
+      "prompt": "Is each bottle one hundred millilitres or less? 呢句即係點？",
       "choices": [
         "部手提電腦同行動電源要唔要由手提行李攞出嚟？",
-        "你好。我嘅液體係咪全部一百毫升以下？",
-        "多謝。閘口三十五搭接駁車點去？"
+        "每個樽嘅容量係咪唔超過一百毫升？",
+        "多謝。邊架接駁車去三十五號閘口？"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "one hundred millilitres or less 包括一百毫升。呢度講每個容器嘅容量。"
     },
     {
       "prompt": "Should I take the laptop and power bank out of my carry-on bag? 呢句即係點？",
       "choices": [
         "部手提電腦同行動電源要唔要由手提行李攞出嚟？",
         "搭藍色接駁車。佢停喺遠處嗰個閘口",
-        "多謝。閘口三十五搭接駁車點去？"
+        "多謝。邊架接駁車去三十五號閘口？"
       ],
       "answer": 0
     },
     {
-      "prompt": "Thanks. Which way is gate thirty-five by the shuttle? 呢句即係點？",
+      "prompt": "Thanks. Which shuttle goes to gate thirty-five? 呢句即係點？",
       "choices": [
         "係。透明袋入面嘅液體冇問題",
-        "你好。我嘅液體係咪全部一百毫升以下？",
-        "多謝。閘口三十五搭接駁車點去？"
+        "每個樽嘅容量係咪唔超過一百毫升？",
+        "多謝。邊架接駁車去三十五號閘口？"
       ],
       "answer": 2
     }
@@ -237,9 +241,9 @@
       ]
     },
     {
-      "pattern": "Thanks. Which way is gate thirty-five by the ___?",
-      "example": "Thanks. Which way is gate thirty-five by the shuttle?",
-      "glossYue": "多謝。閘口三十五搭接駁車點去？",
+      "pattern": "Thanks. Which ___ goes to gate thirty-five?",
+      "example": "Thanks. Which shuttle goes to gate thirty-five?",
+      "glossYue": "多謝。邊架接駁車去三十五號閘口？",
       "answer": "shuttle",
       "choices": [
         "shuttle",
@@ -253,7 +257,7 @@
       "type": "choice",
       "promptYue": "你想講「部手提電腦同行動電源要唔要由手提行李攞出嚟？」，你點講？",
       "choices": [
-        "Yes. Those liquids in the clear bag are all fine.",
+        "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
         "Should I take the laptop and power bank out of my carry-on bag?",
         "Do the belt and watch go in the tray?"
       ],
@@ -292,7 +296,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "choices": [
         "shuttle",
         "tray",
@@ -303,7 +307,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "choices": [
         "tray",
         "millilitre",
@@ -314,17 +318,17 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi. Are all of my liquids under one hundred millilitres? 呢句入面，邊個意思先啱？",
+      "prompt": "「Is each bottle one hundred millilitres or less?」入面嘅「bottle」係咩意思？",
       "choices": [
         "電腦",
-        "液體",
+        "樽",
         "閘口"
       ],
       "answer": 1
     },
     {
       "type": "meaning",
-      "prompt": "Thanks. Which way is gate thirty-five by the shuttle? 呢句入面，邊個意思先啱？",
+      "prompt": "「Thanks. Which shuttle goes to gate thirty-five?」入面嘅「gate」係咩意思？",
       "choices": [
         "液體",
         "電腦",
@@ -334,7 +338,7 @@
     },
     {
       "type": "choice",
-      "prompt": "Thanks. Which way is gate thirty-five by the ___? 呢句入面，邊個字先啱？",
+      "prompt": "Thanks. Which ___ goes to gate thirty-five? 呢句入面，邊個字先啱？",
       "choices": [
         "shuttle",
         "tray",
@@ -346,6 +350,6 @@
   ],
   "shadow": {
     "lineId": "t17-l1",
-    "hint": "Hi. Are all of my liquids under one hundred millilitres?"
+    "hint": "Is each bottle one hundred millilitres or less?"
   }
 }

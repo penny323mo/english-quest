@@ -108,12 +108,13 @@
       "id": "j9-l8",
       "speaker": "mei",
       "speakerLabel": "Mei",
-      "text": "I'll write up the complaint because the repair failed.",
-      "glossYue": "我會寫低個投訴，因為修理失敗。",
+      "text": "I'll log your complaint so the workshop can respond.",
+      "glossYue": "我會記低你嘅投訴，等工場回覆。",
       "audio": "assets/audio/lines/j9-l8.mp3",
       "audioSlow": "assets/audio/lines/j9-l8-slow.mp3",
-      "say": "I'll write up the complaint because the repair failed.",
-      "hideGloss": true
+      "say": "I'll log your complaint so the workshop can respond.",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     }
   ],
   "understand": [
@@ -282,7 +283,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：退返錢",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "refund-noun",
       "choices": [
         "repair",
@@ -293,7 +294,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：整返個扣",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "repair-verb",
       "choices": [
         "repair",
@@ -304,7 +305,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Mei講「I'll write up the complaint because the repair failed.」，係咩意思？",
+      "prompt": "「I'll log your complaint so the workshop can respond.」入面嘅「complaint」係咩意思？",
       "choices": [
         "收據",
         "換貨",
@@ -314,11 +315,11 @@
     },
     {
       "type": "meaning",
-      "prompt": "Mei講「The manager can review the receipt, and we will repair it if the policy allows.」，係咩意思？",
+      "prompt": "「The manager can review the receipt, and we will repair it if the policy allows.」成句係咩意思？",
       "choices": [
-        "經理會睇收據，政策容許就修理",
-        "即刻退款",
-        "聽日先修"
+        "經理可以睇收據，如果政策容許，我哋會修理。",
+        "經理會睇收據，再按政策即刻退款。",
+        "經理可以睇收據，我哋聽日一定會修理。"
       ],
       "answer": 0
     },

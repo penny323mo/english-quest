@@ -3,8 +3,8 @@
   "unit": "D",
   "titleYue": "睇牙醫",
   "titleEn": "At the dentist",
-  "canDoYue": "你識話左邊牙痛，要求照Ｘ光，分辨補牙同杜牙根，問麻醉同價錢，同埋兩小時內唔好食嘢。",
-  "canDoEn": "Say the toothache is on the left, ask for an X-ray, compare a filling with a root canal, ask about anaesthetic and the cost, and wait two hours before eating.",
+  "canDoYue": "你識講邊度牙痛，要求照 X 光，問補牙定要杜牙根，再問麻醉、價錢同下次覆診。",
+  "canDoEn": "Describe toothache, ask for an X-ray, compare a filling with a root canal, and ask about anaesthetic, cost and the next visit.",
   "minutes": 12,
   "hero": "assets/art/lessons/d13.webp",
   "cast": [
@@ -285,7 +285,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "choices": [
         "filling",
         "toothache",
@@ -296,7 +296,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "choices": [
         "anaesthetic",
         "filling",
@@ -307,7 +307,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Yes. The X-ray shows a small cavity, so a filling should be enough. 呢句入面，邊個意思先啱？",
+      "prompt": "「Yes. The X-ray shows a small cavity, so a filling should be enough.」入面嘅「filling」係咩意思？",
       "choices": [
         "麻醉",
         "牙痛",
@@ -317,7 +317,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi. I've had a bad toothache on the left side since last night. 呢句入面，邊個意思先啱？",
+      "prompt": "「Hi. I've had a bad toothache on the left side since last night.」入面嘅「toothache」係咩意思？",
       "choices": [
         "牙痛",
         "麻醉",

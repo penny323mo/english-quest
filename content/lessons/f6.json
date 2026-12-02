@@ -44,11 +44,11 @@
       "id": "f6-l2",
       "speaker": "ling",
       "speakerLabel": "{{learner}}",
-      "text": "I usually wake up early, then I start my shift.",
-      "glossYue": "我通常早起身，跟住開始上班。",
+      "text": "I usually start my shift at nine. I wake up early.",
+      "glossYue": "我通常九點開工。我會早起身。",
       "audio": "assets/audio/lines/f6-l2.mp3",
       "audioSlow": "assets/audio/lines/f6-l2-slow.mp3",
-      "say": "I usually wake up early, then I start my shift."
+      "say": "I usually start my shift at nine. I wake up early."
     },
     {
       "id": "f6-l3",
@@ -93,14 +93,14 @@
       "explain": "usually 係通常。start 係開始。"
     },
     {
-      "prompt": "I usually wake up early, then I start my shift. 呢句即係點？",
+      "prompt": "I usually start my shift at nine. I wake up early. 呢句即係點？",
       "choices": [
-        "夜更之後先關門",
-        "我來自澳門",
-        "我通常早起身，跟住開工"
+        "我從來唔開早更",
+        "我通常九點開工，會早起身",
+        "我放工後先起身"
       ],
-      "answer": 2,
-      "explain": "usually 係通常。then 係跟住。"
+      "answer": 1,
+      "explain": "at nine 係九點。start my shift 係開工。"
     },
     {
       "prompt": "Do you ever take a break after lunch? 即係問緊咩？",
@@ -166,14 +166,14 @@
   "build": [
     {
       "type": "choice",
-      "promptYue": "Mei 問你朝早點。你點答？",
+      "promptYue": "Mei 問你通常幾點開工。你點答？",
       "choices": [
-        "I usually wake up early, then I start my shift.",
+        "I usually start my shift at nine. I wake up early.",
         "I am from Hong Kong, and not from Macau.",
         "Excuse me."
       ],
       "answer": 0,
-      "explain": "usually wake up 係通常幾時起身。"
+      "explain": "問幾點就答時間。at nine 即係九點。"
     },
     {
       "type": "order",
@@ -204,10 +204,9 @@
         "line": "What time do you usually start here?",
         "audio": "assets/audio/lines/f6-l1.mp3",
         "audioSlow": "assets/audio/lines/f6-l1-slow.mp3",
-        "expect": "I usually wake up early, then I start my shift.",
+        "expect": "I usually start my shift at nine. I wake up early.",
         "keywords": [
-          "usually",
-          "start"
+          "nine"
         ],
         "modelAudio": "assets/audio/lines/f6-l2.mp3",
         "modelSlow": "assets/audio/lines/f6-l2-slow.mp3"
@@ -289,7 +288,7 @@
       "type": "choice",
       "prompt": "邊句係講從來唔會？",
       "choices": [
-        "I usually wake up early, then I start my shift.",
+        "I usually start my shift at nine. I wake up early.",
         "My phone number and email are ready.",
         "I sometimes take a short break, but I never stay long."
       ],

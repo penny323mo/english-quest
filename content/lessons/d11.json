@@ -293,7 +293,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "identity-noun",
       "choices": [
         "account",
@@ -304,7 +304,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "address-noun",
       "choices": [
         "address",
@@ -315,7 +315,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Your ID card and a proof of address, like a utility bill from the last three months. 呢句入面，邊個意思先啱？",
+      "prompt": "「Your ID card and a proof of address, like a utility bill from the last three months.」入面嘅「ID card」係咩意思？",
       "choices": [
         "戶口",
         "餘額",
@@ -325,10 +325,10 @@
     },
     {
       "type": "meaning",
-      "prompt": "Your ID card and a proof of address, like a utility bill from the last three months. 呢句入面，邊個意思先啱？",
+      "prompt": "「Your ID card and a proof of address, like a utility bill from the last three months.」入面嘅「proof of address」係咩意思？",
       "choices": [
         "戶口",
-        "地址",
+        "地址證明",
         "餘額"
       ],
       "answer": 1

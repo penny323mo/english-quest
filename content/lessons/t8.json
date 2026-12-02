@@ -3,8 +3,8 @@
   "unit": "T",
   "titleYue": "入境對話",
   "titleEn": "At immigration",
-  "canDoYue": "你識講嚟觀光同住幾多日，仲識申報禮物同貨物。",
-  "canDoEn": "Say you are visiting for tourism and how long you will stay, then declare a gift and your goods.",
+  "canDoYue": "你識喺入境處講來訪目的同逗留日數，攞完行李之後喺海關申報禮物。",
+  "canDoEn": "Explain the purpose and length of your stay at immigration. After baggage reclaim, declare a gift at customs.",
   "minutes": 12,
   "hero": "assets/art/lessons/t8.webp",
   "cast": [
@@ -77,22 +77,23 @@
       "id": "t8-l5",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "I declare these goods at the desk.",
-      "glossYue": "我喺櫃檯申報呢啲貨物。",
+      "text": "I've collected my luggage. I'd like to declare these goods at customs.",
+      "glossYue": "我攞咗行李。我想喺海關申報呢啲貨物。",
       "audio": "assets/audio/lines/t8-l5.mp3",
       "audioSlow": "assets/audio/lines/t8-l5-slow.mp3",
-      "say": "I declare these goods at the desk.",
-      "hideGloss": false
+      "say": "I've collected my luggage. I'd like to declare these goods at customs.",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "t8-l6",
       "speaker": "pat",
       "speakerLabel": "Pat",
-      "text": "Please complete this short form for me here.",
-      "glossYue": "請你喺度填好呢張短表格。",
+      "text": "Please fill in this declaration form at the customs desk.",
+      "glossYue": "請喺海關櫃檯填呢張申報表。",
       "audio": "assets/audio/lines/t8-l6.mp3",
       "audioSlow": "assets/audio/lines/t8-l6-slow.mp3",
-      "say": "Please complete this short form for me here.",
+      "say": "Please fill in this declaration form at the customs desk.",
       "hideGloss": true
     },
     {
@@ -163,8 +164,8 @@
       ]
     },
     {
-      "pattern": "I ___ these goods at the desk, and this small gift is for a friend at home.",
-      "example": "I declare these goods at the desk.",
+      "pattern": "I'd like to ___ these goods at customs.",
+      "example": "I'd like to declare these goods at customs.",
       "glossYue": "我⋯⋯呢啲貨物。",
       "answer": "declare",
       "choices": [
@@ -187,7 +188,7 @@
   ],
   "shadow": {
     "lineId": "t8-l5",
-    "hint": "I declare these goods at the desk."
+    "hint": "I've collected my luggage. I'd like to declare these goods at customs."
   },
   "build": [
     {
@@ -222,7 +223,7 @@
   ],
   "roleplay": {
     "you": "tom",
-    "intro": "你喺入境櫃檯。講目的同日數，再申報。可以講：for tourism。",
+    "intro": "頭兩回合喺入境櫃檯，講來訪目的同逗留日數。第三回合已經攞咗行李，喺海關申報禮物。",
     "turns": [
       {
         "partner": "Pat",
@@ -255,7 +256,7 @@
       {
         "partner": "Pat",
         "partnerId": "pat",
-        "line": "Please complete this short form for me here.",
+        "line": "Please fill in this declaration form at the customs desk.",
         "audio": "assets/audio/lines/t8-l6.mp3",
         "audioSlow": "assets/audio/lines/t8-l6-slow.mp3",
         "expect": "I have nothing to declare except this small gift. Everything else is for personal use.",
@@ -271,7 +272,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：向關員講你帶咗咩",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "declare-verb",
       "choices": [
         "purpose",
@@ -282,7 +283,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：你住嘅地方",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "hotel-noun",
       "choices": [
         "stamp",
@@ -303,7 +304,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I declare these goods at the desk.」呢句入面，邊個意思先啱？",
+      "prompt": "「I've collected my luggage. I'd like to declare these goods at customs.」入面嘅「goods」係咩意思？",
       "choices": [
         "禮物",
         "表格",

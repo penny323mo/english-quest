@@ -280,7 +280,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：裝錢嗰個袋",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "wallet-noun",
       "choices": [
         "police",
@@ -291,7 +291,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：幫你寫報告嗰啲人",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "police-noun",
       "choices": [
         "police",
@@ -302,7 +302,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I lost my wallet. I last saw it at the desk this morning.」，係咩意思？",
+      "prompt": "「I lost my wallet. I last saw it at the desk this morning.」入面嘅「lost」係咩意思？",
       "choices": [
         "退款",
         "塞車",
@@ -312,7 +312,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I feel faint after the shock. Is this an emergency?」，係咩意思？",
+      "prompt": "「I feel faint after the shock. Is this an emergency?」入面嘅「emergency」係咩意思？",
       "choices": [
         "街角",
         "收據",

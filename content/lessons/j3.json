@@ -266,7 +266,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I like this bracelet, and the clasp is easy to open.」，係咩意思？",
+      "prompt": "「I like this bracelet, and the clasp is easy to open.」入面嘅「bracelet」係咩意思？",
       "choices": [
         "手鏈",
         "登機證",
@@ -276,11 +276,11 @@
     },
     {
       "type": "meaning",
-      "prompt": "Mei講「We have a pair of pearl earrings, and they match this necklace.」，係咩意思？",
+      "prompt": "「We have a pair of pearl earrings, and they match this necklace.」入面嘅「a pair of pearl earrings」係咩意思？",
       "choices": [
         "一隻戒指",
         "靠窗位",
-        "一對耳環"
+        "一對珍珠耳環"
       ],
       "answer": 2
     },

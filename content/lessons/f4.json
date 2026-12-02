@@ -34,11 +34,11 @@
       "id": "f4-l1",
       "speaker": "mei",
       "speakerLabel": "Mei",
-      "text": "Excuse me, can you help me here please?",
-      "glossYue": "唔該，可唔可以喺呢度幫我？",
+      "text": "Excuse me, could you step aside, please?",
+      "glossYue": "唔好意思，可唔可以讓一讓？",
       "audio": "assets/audio/lines/f4-l1.mp3",
       "audioSlow": "assets/audio/lines/f4-l1-slow.mp3",
-      "say": "[[ɛkskjˈuːz]] me, can you help me here please?"
+      "say": "Excuse me, could you step aside, please?"
     },
     {
       "id": "f4-l2",
@@ -64,11 +64,11 @@
       "id": "f4-l4",
       "speaker": "ling",
       "speakerLabel": "{{learner}}",
-      "text": "Thank you for saying that to me.",
-      "glossYue": "多謝你咁講。",
+      "text": "Thanks for understanding.",
+      "glossYue": "多謝你體諒。",
       "audio": "assets/audio/lines/f4-l4.mp3",
       "audioSlow": "assets/audio/lines/f4-l4-slow.mp3",
-      "say": "Thank you for saying that to me."
+      "say": "Thanks for understanding."
     },
     {
       "id": "f4-l5",
@@ -161,7 +161,7 @@
   ],
   "shadow": {
     "lineId": "f4-l1",
-    "hint": "Excuse me, can you help me here please?"
+    "hint": "Excuse me, could you step aside, please?"
   },
   "build": [
     {
@@ -195,7 +195,7 @@
       {
         "partner": "Mei",
         "partnerId": "mei",
-        "line": "Excuse me, can you help me here please?",
+        "line": "Excuse me, could you step aside, please?",
         "audio": "assets/audio/lines/f4-l1.mp3",
         "audioSlow": "assets/audio/lines/f4-l1-slow.mp3",
         "expect": "I'm sorry, I didn't see you there.",
@@ -211,7 +211,7 @@
         "line": "That's all right, please don't worry.",
         "audio": "assets/audio/lines/f4-l3.mp3",
         "audioSlow": "assets/audio/lines/f4-l3-slow.mp3",
-        "expect": "Thank you for saying that to me.",
+        "expect": "Thanks for understanding.",
         "keywords": [
           "thank"
         ],

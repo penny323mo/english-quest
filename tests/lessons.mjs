@@ -799,7 +799,7 @@ test("same-scene choices share a lemma or topic tag", () => {
     }
     const items = [
       ...lesson.understand,
-      ...lesson.quiz.filter((item) => !String(item.prompt || "").includes("呢句入面") && !String(item.prompt || "").includes("___")),
+      ...lesson.quiz.filter((item) => !/(?:呢句入面|入面嘅「)/.test(String(item.prompt || "")) && !String(item.prompt || "").includes("___")),
     ];
     // A choice that is the gloss of one of this lesson's own lines is same-scene by definition.
     const glosses = new Set(lesson.dialogue.flatMap((line) => [line.glossYue, line.glossYue.replace(/。$/u, "")]));
@@ -1041,7 +1041,7 @@ test("round 40 scenes keep one plan", () => {
   const d10 = lessons.find((lesson) => lesson.id === "D10");
   assert.doesNotMatch(said("D10"), /full plate/i);
   assert.doesNotMatch(said("D10"), /blue seven four two/i);
-  assert.match(said("D10"), /MX 42 17/);
+  assert.match(said("D10"), /M for Mike, X for X-ray\. The digits are four, two, one, seven\./);
   assert.doesNotMatch(said("D10"), /for you here/i);
   const j17 = said("J17");
   assert.doesNotMatch(j17, /two hundred/);
@@ -1134,7 +1134,7 @@ test("round 41 scenes keep the r39 facts and the hero preloads", () => {
   assert.match(t13, /warning about driving/);
   assert.match(t13, /whether this medicine requires a prescription/);
   assert.doesNotMatch(t13, /The written prescription/);
-  assert.match(said("D10"), /MX 42 17/);
+  assert.match(said("D10"), /M for Mike, X for X-ray\. The digits are four, two, one, seven\./);
   assert.match(said("J17"), /two thousand/);
   assert.match(said("J17"), /six thousand/);
   assert.match(said("W9"), /I've approved it/);
@@ -1274,13 +1274,13 @@ test("round 42 scenes keep the audit facts and a balanced quiz", () => {
   assert.match(said("D11"), /online banking/);
   assert.doesNotMatch(said("D11"), /one thousand/);
   assert.doesNotMatch(said("D11"), /No monthly fee at all/);
-  const cleo = lessons.find((lesson) => lesson.id === "R13").dialogue.find((line) => /It's Cleo/.test(line.text));
+  const cleo = lessons.find((lesson) => lesson.id === "R13").dialogue.find((line) => /The name is Cleo/.test(line.text));
   assert.ok(cleo);
-  assert.ok(cleo.text.indexOf("Cleo") < cleo.text.indexOf("regular milk"));
+  assert.match(cleo.text, /Cleo\. I ordered oat milk\. I think this is regular milk\./);
   assert.match(said("D12"), /appointment/);
   assert.match(said("D12"), /insurance card/);
   assert.match(said("D12"), /ten minutes early/);
-  assert.match(said("T15"), /late checkout/);
+  assert.match(said("T15"), /late checkout/i);
   assert.match(said("T15"), /minibar/);
   assert.match(said("T15"), /until four/);
   assert.match(said("T15"), /tag number/);
@@ -1313,6 +1313,7 @@ test("round 42 scenes keep the audit facts and a balanced quiz", () => {
     }
     for (const item of lesson.quiz) {
       if (item.type !== "meaning") continue;
+      if (/成句係咩意思？$/.test(item.prompt)) continue;
       const grams = item.choices.map((choice) => {
         const hs = String(choice).match(/\p{Script=Han}/gu) || [];
         const set = new Set();
@@ -1722,9 +1723,9 @@ test("named meaning items quote the line and keep one answer", () => {
   const still = r4.quiz.find((item) => String(item.prompt).includes("still water") && item.type === "meaning");
   assert.equal(still.choices[still.answer], "冇氣");
   assert.equal(still.choices.includes("餐巾"), false);
-  assert.equal(still.prompt.includes("呢句入面"), true);
+  assert.match(still.prompt, /still water.+「still」/);
   const t8 = lessons.find((row) => row.id === "T8");
-  const goods = t8.quiz.find((item) => String(item.prompt).includes("I declare these goods"));
+  const goods = t8.quiz.find((item) => String(item.prompt).includes("declare these goods at customs"));
   assert.equal(goods.choices[goods.answer], "貨物");
   assert.equal(String(goods.prompt).includes("gift"), false);
   const declared = t8.dialogue.find((row) => row.id === "t8-l5");

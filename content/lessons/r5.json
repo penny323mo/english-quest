@@ -283,7 +283,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：食完叫嘅單",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "bill-noun",
       "choices": [
         "bill",
@@ -294,7 +294,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：服務之後多畀嘅錢",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "tip-noun",
       "choices": [
         "check",
@@ -305,7 +305,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Ana講「Thank you. The service charge comes before that extra tip.」，係咩意思？",
+      "prompt": "「Thank you. The service charge comes before that extra tip.」入面嘅「service charge」係咩意思？",
       "choices": [
         "餐巾",
         "服務費",
@@ -316,7 +316,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「The service was kind, so I will add a tip and you can keep the change.」，係咩意思？",
+      "prompt": "「The service was kind, so I will add a tip and you can keep the change.」入面嘅「keep the change」係咩意思？",
       "choices": [
         "即刻找返",
         "留低當貼士",

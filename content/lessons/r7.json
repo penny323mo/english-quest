@@ -86,12 +86,13 @@
       "id": "r7-l6",
       "speaker": "suki",
       "speakerLabel": "Suki",
-      "text": "I'll send that dessert right away, and let the kitchen know about the plate.",
-      "glossYue": "我即刻送甜品過去，同埋話廚房知嗰碟。",
+      "text": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
+      "glossYue": "廚房會即刻換過嗰碟菜。跟住我會送你嗰份甜品。",
       "audio": "assets/audio/lines/r7-l6.mp3",
       "audioSlow": "assets/audio/lines/r7-l6-slow.mp3",
-      "say": "I'll send that dessert right away, and let the kitchen know about the plate.",
-      "hideGloss": true
+      "say": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r7-l7",
@@ -172,8 +173,8 @@
       ]
     },
     {
-      "pattern": "I'll send that dessert ___, and let the kitchen know about the plate.",
-      "example": "I'll send that dessert right away, and let the kitchen know about the plate.",
+      "pattern": "The kitchen will replace the dish ___. Then I'll bring your dessert.",
+      "example": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
       "glossYue": "我⋯⋯送出嚟。",
       "answer": "right away",
       "choices": [
@@ -255,7 +256,7 @@
       {
         "partner": "Suki",
         "partnerId": "suki",
-        "line": "I'll send that dessert right away, and let the kitchen know about the plate.",
+        "line": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
         "audio": "assets/audio/lines/r7-l6.mp3",
         "audioSlow": "assets/audio/lines/r7-l6-slow.mp3",
         "expect": "Please don't serve the soup cold again when we come back.",
@@ -271,7 +272,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：凍",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "cold-adj",
       "choices": [
         "ordered",
@@ -282,7 +283,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：換過",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "replace-verb",
       "choices": [
         "understand",
@@ -303,7 +304,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Suki講「I'll send that dessert right away, and let the kitchen know about the plate.」，right away 係咩意思？",
+      "prompt": "Suki講「The kitchen will replace the dish right away. Then I'll bring your dessert.」，right away 係咩意思？",
       "choices": [
         "即刻",
         "遲啲",

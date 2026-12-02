@@ -54,12 +54,13 @@
       "id": "w4-l3",
       "speaker": "ada",
       "speakerLabel": "Ada",
-      "text": "Same here. My commute was long, but the coffee was good.",
-      "glossYue": "我都係。上班路好長，但咖啡唔錯。",
+      "text": "The weather was lovely. My commute this morning was long, though.",
+      "glossYue": "天氣好好。不過我今朝返工搭車搭咗好耐。",
       "audio": "assets/audio/lines/w4-l3.mp3",
       "audioSlow": "assets/audio/lines/w4-l3-slow.mp3",
-      "say": "Same here. My commute was long, but the coffee was good.",
-      "hideGloss": true
+      "say": "The weather was lovely. My commute this morning was long, though.",
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "w4-l4",
@@ -219,7 +220,7 @@
   ],
   "roleplay": {
     "you": "tom",
-    "intro": "你喺走廊撞到同事 Ada。先答週末，再用 by the way 轉去十點個會。",
+    "intro": "你喺走廊撞到同事 Ada。先答週末，聽佢講天氣同通勤，再用 by the way 轉去十點個會。",
     "turns": [
       {
         "partner": "Ada",
@@ -238,7 +239,7 @@
       {
         "partner": "Ada",
         "partnerId": "ada",
-        "line": "Same here. My commute was long, but the coffee was good.",
+        "line": "The weather was lovely. My commute this morning was long, though.",
         "audio": "assets/audio/lines/w4-l3.mp3",
         "audioSlow": "assets/audio/lines/w4-l3-slow.mp3",
         "expect": "By the way, are you ready for the 10 o'clock meeting with the sales team?",
@@ -268,7 +269,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：週末",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "weekend-noun",
       "choices": [
         "weather",
@@ -279,7 +280,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：通勤",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "commute-noun",
       "choices": [
         "commute",
@@ -290,7 +291,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "同事講「Same here. My commute was long, but the coffee was good.」，commute 係咩意思？",
+      "prompt": "同事講「The weather was lovely. My commute this morning was long, though.」，commute 係咩意思？",
       "choices": [
         "會議",
         "天氣",

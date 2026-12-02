@@ -289,7 +289,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：每個月嘅租",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "rent-noun",
       "choices": [
         "lease",
@@ -300,7 +300,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：單位嘅主人",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "landlord-noun",
       "choices": [
         "tenant",
@@ -311,7 +311,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Lea講「The monthly rent is eighteen thousand dollars, and water is included.」呢句入面，邊個意思先啱？",
+      "prompt": "「The monthly rent is eighteen thousand dollars, and water is included.」入面嘅「rent」係咩意思？",
       "choices": [
         "租約",
         "業主",
@@ -321,7 +321,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Lea講「The deposit is one month, and the rent stays fixed if you sign.」呢句入面，邊個意思先啱？",
+      "prompt": "「The deposit is one month, and the rent stays fixed if you sign.」入面嘅「deposit」係咩意思？",
       "choices": [
         "按金",
         "收據",

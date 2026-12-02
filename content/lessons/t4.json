@@ -284,7 +284,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：的士",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "taxi-noun",
       "choices": [
         "taxi",
@@ -295,7 +295,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：一個認得嘅地方",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "landmark-noun",
       "choices": [
         "meter",
@@ -306,7 +306,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Ray講「The meter is on, and traffic is slow.」，係咩意思？",
+      "prompt": "「The meter is on, and traffic is slow.」入面嘅「meter」係咩意思？",
       "choices": [
         "收據",
         "地標",
@@ -317,9 +317,9 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「How long will this take if we go straight and turn left?」，係咩意思？",
+      "prompt": "「How long will this take if we go straight and turn left?」入面嘅「How long will this take」係咩意思？",
       "choices": [
-        "大概要幾耐",
+        "要幾耐",
         "一定要轉右",
         "已經到咗"
       ],

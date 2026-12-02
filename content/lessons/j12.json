@@ -271,7 +271,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：舖頭仲有嘅貨",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "stock-noun",
       "choices": [
         "reserve",
@@ -282,7 +282,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：舖喺邊",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "location-noun",
       "choices": [
         "notify",

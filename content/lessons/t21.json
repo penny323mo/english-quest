@@ -3,8 +3,8 @@
   "unit": "T",
   "titleYue": "申報表同入境處",
   "titleEn": "Check-in, immigration, and the carousel",
-  "canDoYue": "你識帶細袋上機、問幾早去入境處，再聽落地次序：先入境，再行李轉盤，最後海關。",
-  "canDoEn": "Take a small bag on board and check the big one, ask when to reach immigration, then hear the arrival order: immigration, the carousel, then customs.",
+  "canDoYue": "你識問大袋可唔可以直掛到目的地，同埋點行去轉機。練習喺目的地確認入境、攞行李同過海關嘅次序。",
+  "canDoEn": "Ask about checking a bag through and reaching your connecting flight. Check the order for immigration, baggage reclaim and customs at your destination.",
   "minutes": 12,
   "hero": "assets/art/lessons/t21.webp",
   "cast": [
@@ -36,11 +36,11 @@
       "id": "t21-l2",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Yes. Take the small bag on board. Collect the big one at the carousel after immigration.",
-      "glossYue": "可以。細袋帶上機。入境之後喺行李轉盤攞大袋。",
+      "text": "Yes. Take the small bag with you. The big bag is checked through to your final destination.",
+      "glossYue": "可以。細袋跟身。大袋會直掛到最終目的地。",
       "audio": "assets/audio/lines/t21-l2.mp3",
       "audioSlow": "assets/audio/lines/t21-l2-slow.mp3",
-      "say": "Yes. Take the small bag on board. Collect the big one at the carousel after immigration.",
+      "say": "Yes. Take the small bag with you. The big bag is checked through to your final destination.",
       "hideGloss": false,
       "kokoroSpeaker": 1
     },
@@ -48,11 +48,11 @@
       "id": "t21-l3",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "If the flight leaves at two, how early should I reach immigration with one bag?",
-      "glossYue": "如果航班兩點走，我應該幾早帶住一個袋去入境處？",
+      "text": "Where do I go for my connecting flight?",
+      "glossYue": "我要去邊度搭轉機嗰班航班？",
       "audio": "assets/audio/lines/t21-l3.mp3",
       "audioSlow": "assets/audio/lines/t21-l3-slow.mp3",
-      "say": "If the flight leaves at two, how early should I reach immigration with one bag?",
+      "say": "Where do I go for my connecting flight?",
       "hideGloss": false,
       "kokoroSpeaker": 5
     },
@@ -60,11 +60,11 @@
       "id": "t21-l4",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
-      "glossYue": "請一點前去入境處，因為你轉機嗰班兩點起飛。",
+      "text": "For this connection, follow the transfer signs and go through security.",
+      "glossYue": "今次轉機請跟住轉機指示牌行，再過安檢。",
       "audio": "assets/audio/lines/t21-l4.mp3",
       "audioSlow": "assets/audio/lines/t21-l4-slow.mp3",
-      "say": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
+      "say": "For this connection, follow the transfer signs and go through security.",
       "hideGloss": true,
       "kokoroSpeaker": 1
     },
@@ -72,11 +72,11 @@
       "id": "t21-l5",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "After I land, is immigration before the baggage carousel, please?",
-      "glossYue": "落地之後，入境處係咪喺行李轉盤之前？",
+      "text": "At my final destination, do I go through immigration before I collect my bag?",
+      "glossYue": "到最終目的地之後，係咪要先入境，再攞行李？",
       "audio": "assets/audio/lines/t21-l5.mp3",
       "audioSlow": "assets/audio/lines/t21-l5-slow.mp3",
-      "say": "After I land, is immigration before the baggage carousel, please?",
+      "say": "At my final destination, do I go through immigration before I collect my bag?",
       "hideGloss": true,
       "kokoroSpeaker": 5
     },
@@ -143,24 +143,24 @@
   ],
   "understand": [
     {
-      "prompt": "Please reach immigration by one o'clock, because your layover flight leaves at two. 呢句即係點？",
+      "prompt": "For this connection, follow the transfer signs and go through security. 呢句即係點？",
       "choices": [
-        "請一點前去入境，因為兩點起飛",
-        "話航班已經取消",
-        "問登機閘口係幾號"
+        "跟轉機指示牌，再過安檢",
+        "先去行李轉盤攞大袋",
+        "即刻去海關交申報表"
       ],
       "answer": 0,
-      "explain": "兩點起飛，所以一點前去入境處。"
+      "explain": "呢次係轉機，職員叫你跟指示去安檢。"
     },
     {
-      "prompt": "If the flight leaves at two, how early should I reach immigration with one bag? 即係問緊咩？",
+      "prompt": "Where do I go for my connecting flight? 即係問緊咩？",
       "choices": [
-        "話航班已經取消",
-        "問航班兩點走，要幾早帶一個袋去入境處",
-        "問海關要幾多張表"
+        "問點行去搭轉機嗰班機",
+        "問入境後去邊度攞行李",
+        "問幾點可以出機場"
       ],
-      "answer": 1,
-      "explain": "航班兩點走，問要幾早去入境處。"
+      "answer": 0,
+      "explain": "connecting flight 係轉機嗰班航班。"
     },
     {
       "prompt": "Can I take this small bag on board and check the big one? 即係問緊咩？",
@@ -186,25 +186,25 @@
       ]
     },
     {
-      "pattern": "Please reach immigration by one o'clock, because your ___ flight leaves at two.",
-      "example": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
-      "glossYue": "請一點前去入境處，因為你轉機嗰班兩點起飛。",
-      "answer": "layover",
+      "pattern": "Follow the transfer signs and go through ___.",
+      "example": "Follow the transfer signs and go through security.",
+      "glossYue": "跟轉機指示牌，再過安檢。",
+      "answer": "security",
       "choices": [
-        "layover",
-        "shirt",
-        "meter"
+        "carousel",
+        "security",
+        "immigration"
       ]
     },
     {
-      "pattern": "If the flight leaves at two, how early should I reach ___ with one bag?",
-      "example": "If the flight leaves at two, how early should I reach immigration with one bag?",
-      "glossYue": "如果兩點起飛，我要帶住呢個袋幾早到入境處？",
-      "answer": "immigration",
+      "pattern": "Where do I go for my ___ flight?",
+      "example": "Where do I go for my connecting flight?",
+      "glossYue": "我要去邊度搭轉機嗰班航班？",
+      "answer": "connecting",
       "choices": [
-        "immigration",
-        "shirt",
-        "meter"
+        "connecting",
+        "final",
+        "checked"
       ]
     }
   ],
@@ -218,8 +218,8 @@
       "promptYue": "你想帶細袋上機、寄艙大袋。你點問？",
       "choices": [
         "Can I take this small bag on board and check the big one?",
-        "If the flight leaves at two, how early should I reach immigration with one bag?",
-        "After I land, is immigration before the baggage carousel, please?"
+        "Where do I go for my connecting flight?",
+        "At my final destination, do I go through immigration before I collect my bag?"
       ],
       "answer": 0,
       "explain": "用返課入面第一句。"
@@ -247,18 +247,18 @@
   ],
   "roleplay": {
     "you": "tom",
-    "intro": "你扮 Tom。用課入面嘅字答。",
+    "intro": "你扮 Tom。頭兩回合喺出發櫃檯，問行李同轉機。第三回合講最終目的地抵埗嘅程序。",
     "turns": [
       {
         "partner": "Kim",
         "partnerId": "kim",
-        "line": "Yes. Take the small bag on board. Collect the big one at the carousel after immigration.",
+        "line": "Yes. Take the small bag with you. The big bag is checked through to your final destination.",
         "audio": "assets/audio/lines/t21-l2.mp3",
         "audioSlow": "assets/audio/lines/t21-l2-slow.mp3",
-        "expect": "If the flight leaves at two, how early should I reach immigration with one bag?",
+        "expect": "Where do I go for my connecting flight?",
         "keywords": [
-          "flight",
-          "immigration"
+          "connecting",
+          "flight"
         ],
         "modelAudio": "assets/audio/lines/t21-l3.mp3",
         "modelSlow": "assets/audio/lines/t21-l3-slow.mp3"
@@ -266,13 +266,13 @@
       {
         "partner": "Kim",
         "partnerId": "kim",
-        "line": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
+        "line": "For this connection, follow the transfer signs and go through security.",
         "audio": "assets/audio/lines/t21-l4.mp3",
         "audioSlow": "assets/audio/lines/t21-l4-slow.mp3",
-        "expect": "After I land, is immigration before the baggage carousel, please?",
+        "expect": "At my final destination, do I go through immigration before I collect my bag?",
         "keywords": [
           "immigration",
-          "carousel"
+          "bag"
         ],
         "modelAudio": "assets/audio/lines/t21-l5.mp3",
         "modelSlow": "assets/audio/lines/t21-l5-slow.mp3"
@@ -286,7 +286,7 @@
         "expect": "Do I clear customs before I collect the bag?",
         "keywords": [
           "customs",
-          "bag"
+          "collect"
         ],
         "modelAudio": "assets/audio/lines/t21-l7.mp3",
         "modelSlow": "assets/audio/lines/t21-l7-slow.mp3"
@@ -296,7 +296,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "declaration-noun",
       "choices": [
         "Friday",
@@ -307,7 +307,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "carousel-noun",
       "choices": [
         "Friday",
@@ -318,7 +318,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "No. Collect the bag at the carousel. Then go through customs with your declaration. 呢句入面，邊個意思先啱？",
+      "prompt": "「No. Collect the bag at the carousel. Then go through customs with your declaration.」入面嘅「declaration」係咩意思？",
       "choices": [
         "申報表",
         "發票",
@@ -328,7 +328,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Can I take this small bag on board and check the big one? 呢句入面，邊個意思先啱？",
+      "prompt": "「Can I take this small bag on board and check the big one?」入面嘅「check」係咩意思？",
       "choices": [
         "手鏈",
         "發票",
@@ -338,10 +338,10 @@
     },
     {
       "type": "choice",
-      "prompt": "If the flight leaves at two, how early should I reach ___ with one bag? 呢句入面，邊個字先啱？",
+      "prompt": "Where do I go for my ___ flight? 呢句入面，邊個字先啱？",
       "choices": [
         "luggage",
-        "immigration",
+        "connecting",
         "boarding"
       ],
       "answer": 1

@@ -284,7 +284,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：銀行戶口",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "account-noun",
       "choices": [
         "balance",
@@ -295,7 +295,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：戶口剩幾多",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "balance-noun",
       "choices": [
         "balance",

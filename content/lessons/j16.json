@@ -292,7 +292,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "engraving-noun",
       "choices": [
         "date",
@@ -303,7 +303,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "initial-noun",
       "choices": [
         "engraving",
@@ -314,7 +314,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "The twelfth of June, 2021. Can you also add our initials, G and M? 呢句入面，邊個意思先啱？",
+      "prompt": "「The twelfth of June, 2021. Can you also add our initials, G and M?」入面嘅「initials」係咩意思？",
       "choices": [
         "首字母",
         "日期",
@@ -324,7 +324,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Then just the date and our initials, with no dots. Is there an extra fee? 呢句入面，邊個意思先啱？",
+      "prompt": "「Then just the date and our initials, with no dots. Is there an extra fee?」入面嘅「initials」係咩意思？",
       "choices": [
         "首字母",
         "刻字",

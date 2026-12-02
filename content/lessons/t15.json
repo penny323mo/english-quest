@@ -57,22 +57,23 @@
       "id": "t15-l1",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?",
-      "glossYue": "你好，我要退十二零八房。可唔可以延遲退房？",
+      "text": "Room twelve-oh-eight. Can I check out at one this afternoon?",
+      "glossYue": "十二零八房。可唔可以今日下晝一點退房？",
       "audio": "assets/audio/lines/t15-l1.mp3",
       "audioSlow": "assets/audio/lines/t15-l1-slow.mp3",
-      "say": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?",
-      "hideGloss": false
+      "say": "Room twelve-oh-eight. Can I check out at one this afternoon?",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "t15-l2",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Sure. A late checkout is forty dollars. Did you take anything from the minibar?",
-      "glossYue": "可以。延遲退房四十蚊。你有冇攞迷你吧嘅嘢？",
+      "text": "Yes, until one. Late checkout is forty dollars. Anything from the minibar?",
+      "glossYue": "可以留到一點。延遲退房要四十蚊。你有冇攞迷你吧嘅嘢？",
       "audio": "assets/audio/lines/t15-l2.mp3",
       "audioSlow": "assets/audio/lines/t15-l2-slow.mp3",
-      "say": "Sure. A late checkout is forty dollars. Did you take anything from the minibar?",
+      "say": "Yes, until one. Late checkout is forty dollars. Anything from the minibar?",
       "hideGloss": false,
       "kokoroSpeaker": 5
     },
@@ -145,20 +146,21 @@
   ],
   "understand": [
     {
-      "prompt": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout? 即係問緊咩？",
+      "prompt": "Room twelve-oh-eight. Can I check out at one this afternoon? 即係問緊咩？",
       "choices": [
-        "當然可以。你嘅行李牌號碼係五十二。返嚟出示就得",
-        "你好，我要退十二零八房。可唔可以延遲退房？",
-        "冇。我今晚八點班機。可唔可以幫我存行李到四點？"
+        "問能否下晝一點退房",
+        "問能否存行李到一點",
+        "問能否一點前退房"
       ],
-      "answer": 1
+      "answer": 0,
+      "explain": "check out 係退房。one this afternoon 即係下晝一點。"
     },
     {
       "prompt": "Of course. Here's your tag number, fifty-two. Just show it when you come back. 呢句即係點？",
       "choices": [
         "當然可以。你嘅行李牌號碼係五十二。返嚟出示就得",
         "可唔可以將房費收據電郵畀我？",
-        "你好，我要退十二零八房。可唔可以延遲退房？"
+        "十二零八房。可唔可以今日下晝一點退房？"
       ],
       "answer": 0
     },
@@ -174,8 +176,8 @@
   ],
   "chunks": [
     {
-      "pattern": "Hi. I'm checking out of room twelve-oh-eight. Could I get a ___ checkout?",
-      "example": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?",
+      "pattern": "A ___ checkout costs forty dollars.",
+      "example": "Late checkout is forty dollars.",
       "glossYue": "你好。我退 1208 房。可唔可以遲啲退房？",
       "answer": "late",
       "choices": [
@@ -212,9 +214,9 @@
       "type": "choice",
       "promptYue": "你想講「冇。我今晚八點班機。可唔可以幫我存行李到四點？」，你點講？",
       "choices": [
-        "Hi. I'm checking out of room twelve-oh-eight. Could I get a late checkout?",
-        "No, nothing from the minibar. My flight is at eight. Can you store my luggage until four?",
-        "Could you book me a taxi to the airport for four thirty?"
+        "Yes, please bring something from the minibar.",
+        "No, nothing. My flight is at eight tonight. Can you store my luggage until four?",
+        "Could you deliver my luggage to the airport?"
       ],
       "answer": 1,
       "explain": "揀意思對得上嗰句。"
@@ -247,7 +249,7 @@
       {
         "partner": "Kim",
         "partnerId": "kim",
-        "line": "Sure. A late checkout is forty dollars. Did you take anything from the minibar?",
+        "line": "Yes, until one. Late checkout is forty dollars. Anything from the minibar?",
         "audio": "assets/audio/lines/t15-l2.mp3",
         "audioSlow": "assets/audio/lines/t15-l2-slow.mp3",
         "expect": "No, nothing. My flight is at eight tonight. Can you store my luggage until four?",
@@ -291,7 +293,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "late-checkout-phrase",
       "choices": [
         "late checkout",
@@ -302,7 +304,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "fee-noun",
       "choices": [
         "late checkout",
@@ -313,17 +315,17 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout? 呢句入面，邊個意思先啱？",
+      "prompt": "「Late checkout is forty dollars.」入面嘅「late checkout」係咩意思？",
       "choices": [
         "的士",
-        "退房",
+        "延遲退房",
         "行李"
       ],
       "answer": 1
     },
     {
       "type": "meaning",
-      "prompt": "No, nothing. My flight is at eight tonight. Can you store my luggage until four? 呢句入面，邊個意思先啱？",
+      "prompt": "「No, nothing. My flight is at eight tonight. Can you store my luggage until four?」入面嘅「luggage」係咩意思？",
       "choices": [
         "退房",
         "的士",
@@ -345,6 +347,6 @@
   ],
   "shadow": {
     "lineId": "t15-l1",
-    "hint": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?"
+    "hint": "Room twelve-oh-eight. Can I check out at one this afternoon?"
   }
 }

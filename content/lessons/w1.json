@@ -284,7 +284,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：你等緊嗰條線",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "line-noun",
       "choices": [
         "hold",
@@ -295,7 +295,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：人唔喺度時留低嘅口訊",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "message-noun",
       "choices": [
         "message",
@@ -306,7 +306,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Nia講「She is not available, so please hold while I try the other line.」，係咩意思？",
+      "prompt": "「She is not available, so please hold while I try the other line.」入面嘅「hold」係咩意思？",
       "choices": [
         "等線",
         "添水",
@@ -317,7 +317,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Nia講「I'll transfer you if the line is free, or note your callback number.」，係咩意思？",
+      "prompt": "「I'll transfer you if the line is free, or note your callback number.」入面嘅「transfer you」係咩意思？",
       "choices": [
         "而家收線",
         "轉駁去另一個人",

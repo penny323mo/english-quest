@@ -305,7 +305,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：延遲",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "delayed-adj",
       "choices": [
         "cancelled",
@@ -316,7 +316,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：改簽",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "rebook-verb",
       "choices": [
         "standby",

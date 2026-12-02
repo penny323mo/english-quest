@@ -272,7 +272,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺藥房聽到嘅字：咳嗽",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "cough-noun",
       "choices": [
         "cough",
@@ -283,7 +283,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺藥房聽到嘅字：劑量",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "dosage-noun",
       "choices": [
         "tablet",

@@ -292,7 +292,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "allergic-adj",
       "choices": [
         "allergic",
@@ -303,7 +303,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "peanut-noun",
       "choices": [
         "allergic",
@@ -314,9 +314,9 @@
     },
     {
       "type": "meaning",
-      "prompt": "I'm allergic to peanuts, and I don't eat pork. 呢句入面，邊個意思先啱？",
+      "prompt": "「I'm allergic to peanuts, and I don't eat pork.」入面嘅「allergic」係咩意思？",
       "choices": [
-        "收據",
+        "含有",
         "素食",
         "敏感"
       ],
@@ -324,9 +324,9 @@
     },
     {
       "type": "meaning",
-      "prompt": "I'm allergic to peanuts, and I don't eat pork. 呢句入面，邊個意思先啱？",
+      "prompt": "「I'm allergic to peanuts, and I don't eat pork.」入面嘅「peanuts」係咩意思？",
       "choices": [
-        "窗",
+        "豬肉",
         "花生",
         "素食"
       ],

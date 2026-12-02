@@ -281,7 +281,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：禮物件上刻嘅名",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "engraving-noun",
       "choices": [
         "engraving",
@@ -292,7 +292,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：好多客人會揀嘅",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "popular-adj",
       "choices": [
         "optional",
@@ -303,7 +303,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "客人講「this matching pair goes well with the necklace」，係咩意思？",
+      "prompt": "「this matching pair goes well with the necklace」入面嘅「goes well with」係咩意思？",
       "choices": [
         "冷氣",
         "退款",
@@ -313,7 +313,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "客人講「The engraving is fully optional with this matching set」，係咩意思？",
+      "prompt": "「The engraving is fully optional with this matching set」入面嘅「optional」係咩意思？",
       "choices": [
         "一定要",
         "可以唔要",

@@ -271,7 +271,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：參考編號",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "reference-noun",
       "choices": [
         "feedback",
@@ -282,7 +282,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：道歉",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "apology-noun",
       "choices": [
         "order",

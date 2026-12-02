@@ -124,12 +124,13 @@
       "id": "r13-l7",
       "speaker": "cleo",
       "speakerLabel": "Cleo",
-      "text": "It's Cleo. Sorry, I think this has regular milk, not oat milk.",
-      "glossYue": "Cleo。唔好意思，我覺得呢杯係普通奶，唔係燕麥奶。",
+      "text": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+      "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
       "audio": "assets/audio/lines/r13-l7.mp3",
       "audioSlow": "assets/audio/lines/r13-l7-slow.mp3",
-      "say": "It's Cleo. Sorry, I think this has regular milk, not oat milk.",
-      "hideGloss": true
+      "say": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r13-l8",
@@ -196,12 +197,12 @@
       ]
     },
     {
-      "pattern": "___ Cleo. Sorry, I think this has regular milk, not oat milk.",
-      "example": "It's Cleo. Sorry, I think this has regular milk, not oat milk.",
-      "glossYue": "Cleo。唔好意思，我覺得呢杯係普通奶，唔係燕麥奶。",
-      "answer": "It's",
+      "pattern": "The ___ is Cleo. I ordered oat milk. I think this is regular milk.",
+      "example": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+      "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
+      "answer": "name",
       "choices": [
-        "It's",
+        "name",
         "latte",
         "oat"
       ]
@@ -280,10 +281,10 @@
         "line": "And what's the name for the order?",
         "audio": "assets/audio/lines/r13-l6.mp3",
         "audioSlow": "assets/audio/lines/r13-l6-slow.mp3",
-        "expect": "It's Cleo. Sorry, I think this has regular milk, not oat milk.",
+        "expect": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
         "keywords": [
           "cleo",
-          "sorry"
+          "oat milk"
         ],
         "modelAudio": "assets/audio/lines/r13-l7.mp3",
         "modelSlow": "assets/audio/lines/r13-l7-slow.mp3"
@@ -293,7 +294,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "latte-noun",
       "choices": [
         "latte",
@@ -304,7 +305,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "oat-milk-phrase",
       "choices": [
         "latte",
@@ -315,7 +316,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi. Can I get a latte with oat milk and less sugar, please? 呢句入面，邊個意思先啱？",
+      "prompt": "「Hi. Can I get a latte with oat milk and less sugar, please?」入面嘅「latte」係咩意思？",
       "choices": [
         "拿鐵",
         "拎走",
@@ -325,7 +326,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi. Can I get a latte with oat milk and less sugar, please? 呢句入面，邊個意思先啱？",
+      "prompt": "「Hi. Can I get a latte with oat milk and less sugar, please?」入面嘅「oat milk」係咩意思？",
       "choices": [
         "拎走",
         "燕麥奶",

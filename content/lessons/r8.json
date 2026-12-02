@@ -265,7 +265,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺外賣電話聽到嘅字：地址",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "address-noun",
       "choices": [
         "chicken",
@@ -276,7 +276,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺外賣電話聽到嘅字：外賣",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "takeaway-noun",
       "choices": [
         "takeaway",

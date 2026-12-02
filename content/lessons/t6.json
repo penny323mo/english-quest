@@ -281,7 +281,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：抹手嗰塊布",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "towel-noun",
       "choices": [
         "blanket",
@@ -292,7 +292,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：床上嗰張暖被",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "blanket-noun",
       "choices": [
         "blanket",
@@ -303,7 +303,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "客人講「the air conditioning is very noisy」，係咩意思？",
+      "prompt": "「the air conditioning is very noisy」入面嘅「noisy」係咩意思？",
       "choices": [
         "免費",
         "靜",
@@ -313,7 +313,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "客人講「Sorry for the inconvenience」，係咩意思？",
+      "prompt": "「Sorry for the inconvenience」入面嘅「inconvenience」係咩意思？",
       "choices": [
         "刻字",
         "收據",

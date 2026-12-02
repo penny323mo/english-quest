@@ -233,12 +233,12 @@
         "line": "Sorry, what was your name again?",
         "audio": "assets/audio/lines/f2-l5.mp3",
         "audioSlow": "assets/audio/lines/f2-l5-slow.mp3",
-        "expect": "Good morning. My name is {{learner}}.",
+        "expect": "My name is {{learner}}.",
         "keywords": [
           "name"
         ],
-        "modelAudio": "assets/audio/lines/f2-l2.mp3",
-        "modelSlow": "assets/audio/lines/f2-l2-slow.mp3"
+        "modelAudio": "assets/audio/lines/f2-m3.mp3",
+        "modelSlow": "assets/audio/lines/f2-m3-slow.mp3"
       }
     ]
   },

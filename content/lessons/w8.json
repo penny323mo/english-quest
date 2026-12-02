@@ -276,7 +276,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the phrase you hear when the work is going to plan.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "on-track-phrase",
       "choices": [
         "question",
@@ -287,7 +287,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the phrase you hear for a late sample run.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "behind-schedule-phrase",
       "choices": [
         "meeting",

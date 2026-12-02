@@ -295,7 +295,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "size-noun",
       "choices": [
         "size",
@@ -306,7 +306,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "message-noun",
       "choices": [
         "deposit",
@@ -317,7 +317,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Hi. I'd like a cake in a size for ten people, please. 呢句入面，邊個意思先啱？",
+      "prompt": "「Hi. I'd like a cake in a size for ten people, please.」入面嘅「cake」係咩意思？",
       "choices": [
         "芒果",
         "訊息",
@@ -327,7 +327,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Sure. What flavour would you like, chocolate or mango? 呢句入面，邊個意思先啱？",
+      "prompt": "「Sure. What flavour would you like, chocolate or mango?」入面嘅「mango」係咩意思？",
       "choices": [
         "訊息",
         "芒果",

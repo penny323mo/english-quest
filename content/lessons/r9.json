@@ -265,7 +265,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺埋單時聽到嘅字：帳單",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "bill-noun",
       "choices": [
         "receipt",
@@ -276,7 +276,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你喺埋單時聽到嘅字：分開",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "split-verb",
       "choices": [
         "split",

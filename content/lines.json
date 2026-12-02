@@ -154,11 +154,11 @@
     "id": "f4-l1",
     "speaker": "mei",
     "speakerLabel": "Mei",
-    "text": "Excuse me, can you help me here please?",
-    "glossYue": "唔該，可唔可以喺呢度幫我？",
+    "text": "Excuse me, could you step aside, please?",
+    "glossYue": "唔好意思，可唔可以讓一讓？",
     "audio": "assets/audio/lines/f4-l1.mp3",
     "audioSlow": "assets/audio/lines/f4-l1-slow.mp3",
-    "say": "[[ɛkskjˈuːz]] me, can you help me here please?"
+    "say": "Excuse me, could you step aside, please?"
   },
   {
     "id": "f4-l2",
@@ -184,11 +184,11 @@
     "id": "f4-l4",
     "speaker": "ling",
     "speakerLabel": "{{learner}}",
-    "text": "Thank you for saying that to me.",
-    "glossYue": "多謝你咁講。",
+    "text": "Thanks for understanding.",
+    "glossYue": "多謝你體諒。",
     "audio": "assets/audio/lines/f4-l4.mp3",
     "audioSlow": "assets/audio/lines/f4-l4-slow.mp3",
-    "say": "Thank you for saying that to me."
+    "say": "Thanks for understanding."
   },
   {
     "id": "f4-l5",
@@ -1607,11 +1607,12 @@
     "id": "j9-l8",
     "speaker": "mei",
     "speakerLabel": "Mei",
-    "text": "I'll write up the complaint because the repair failed.",
-    "glossYue": "我會寫低個投訴，因為修理失敗。",
+    "text": "I'll log your complaint so the workshop can respond.",
+    "glossYue": "我會記低你嘅投訴，等工場回覆。",
     "audio": "assets/audio/lines/j9-l8.mp3",
     "audioSlow": "assets/audio/lines/j9-l8-slow.mp3",
-    "say": "I'll write up the complaint because the repair failed."
+    "say": "I'll log your complaint so the workshop can respond.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r4-l1",
@@ -2207,11 +2208,11 @@
     "id": "w3-l4",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "I'm concerned Mei can't meet this new deadline on Friday.",
-    "glossYue": "我擔心 Mei 星期五趕唔切呢個新期限。",
+    "text": "I'm concerned Friday's deadline is too soon for Mei.",
+    "glossYue": "我擔心星期五嘅期限對 Mei 嚟講太趕。",
     "audio": "assets/audio/lines/w3-l4.mp3",
     "audioSlow": "assets/audio/lines/w3-l4-slow.mp3",
-    "say": "I'm concerned Mei can't meet this new deadline on Friday."
+    "say": "I'm concerned Friday's deadline is too soon for Mei."
   },
   {
     "id": "w3-l5",
@@ -2697,21 +2698,23 @@
     "id": "t8-l5",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "I declare these goods at the desk.",
-    "glossYue": "我喺櫃檯申報呢啲貨物。",
+    "text": "I've collected my luggage. I'd like to declare these goods at customs.",
+    "glossYue": "我攞咗行李。我想喺海關申報呢啲貨物。",
     "audio": "assets/audio/lines/t8-l5.mp3",
     "audioSlow": "assets/audio/lines/t8-l5-slow.mp3",
-    "say": "I declare these goods at the desk."
+    "say": "I've collected my luggage. I'd like to declare these goods at customs.",
+    "hideGloss": false,
+    "kokoroSpeaker": 5
   },
   {
     "id": "t8-l6",
     "speaker": "pat",
     "speakerLabel": "Pat",
-    "text": "Please complete this short form for me here.",
-    "glossYue": "請你喺度填好呢張短表格。",
+    "text": "Please fill in this declaration form at the customs desk.",
+    "glossYue": "請喺海關櫃檯填呢張申報表。",
     "audio": "assets/audio/lines/t8-l6.mp3",
     "audioSlow": "assets/audio/lines/t8-l6-slow.mp3",
-    "say": "Please complete this short form for me here."
+    "say": "Please fill in this declaration form at the customs desk."
   },
   {
     "id": "t8-l7",
@@ -2846,11 +2849,13 @@
     "id": "w4-l3",
     "speaker": "ada",
     "speakerLabel": "Ada",
-    "text": "Same here. My commute was long, but the coffee was good.",
-    "glossYue": "我都係。上班路好長，但咖啡唔錯。",
+    "text": "The weather was lovely. My commute this morning was long, though.",
+    "glossYue": "天氣好好。不過我今朝返工搭車搭咗好耐。",
     "audio": "assets/audio/lines/w4-l3.mp3",
     "audioSlow": "assets/audio/lines/w4-l3-slow.mp3",
-    "say": "Same here. My commute was long, but the coffee was good."
+    "say": "The weather was lovely. My commute this morning was long, though.",
+    "hideGloss": true,
+    "kokoroSpeaker": 1
   },
   {
     "id": "w4-l4",
@@ -3127,11 +3132,11 @@
     "id": "f6-l2",
     "speaker": "ling",
     "speakerLabel": "{{learner}}",
-    "text": "I usually wake up early, then I start my shift.",
-    "glossYue": "我通常早起身，跟住開始上班。",
+    "text": "I usually start my shift at nine. I wake up early.",
+    "glossYue": "我通常九點開工。我會早起身。",
     "audio": "assets/audio/lines/f6-l2.mp3",
     "audioSlow": "assets/audio/lines/f6-l2-slow.mp3",
-    "say": "I usually wake up early, then I start my shift."
+    "say": "I usually start my shift at nine. I wake up early."
   },
   {
     "id": "f6-l3",
@@ -3408,11 +3413,13 @@
     "id": "r7-l6",
     "speaker": "suki",
     "speakerLabel": "Suki",
-    "text": "I'll send that dessert right away, and let the kitchen know about the plate.",
-    "glossYue": "我即刻送甜品過去，同埋話廚房知嗰碟。",
+    "text": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
+    "glossYue": "廚房會即刻換過嗰碟菜。跟住我會送你嗰份甜品。",
     "audio": "assets/audio/lines/r7-l6.mp3",
     "audioSlow": "assets/audio/lines/r7-l6-slow.mp3",
-    "say": "I'll send that dessert right away, and let the kitchen know about the plate."
+    "say": "The kitchen will replace the dish right away. Then I'll bring your dessert.",
+    "hideGloss": true,
+    "kokoroSpeaker": 1
   },
   {
     "id": "r7-l7",
@@ -5215,11 +5222,13 @@
     "id": "d10-l4",
     "speaker": "ray",
     "speakerLabel": "Ray",
-    "text": "The plate number is MX 42 17. It's a white Toyota by the door.",
-    "glossYue": "車牌係 MX 42 17。白色豐田，就喺大門旁邊。",
+    "text": "M for Mike, X for X-ray. The digits are four, two, one, seven. It's a white car.",
+    "glossYue": "M 係 Mike 嘅 M，X 係 X-ray 嘅 X。車牌數字係 4、2、1、7。係架白色車。",
     "audio": "assets/audio/lines/d10-l4.mp3",
     "audioSlow": "assets/audio/lines/d10-l4-slow.mp3",
-    "say": "The plate number is MX 42 17. It's a white Toyota by the door."
+    "say": "M for Mike, X for X-ray. The digits are four, two, one, seven. It's a white car.",
+    "hideGloss": true,
+    "kokoroSpeaker": 5
   },
   {
     "id": "d10-l5",
@@ -5647,11 +5656,13 @@
     "id": "r13-l7",
     "speaker": "cleo",
     "speakerLabel": "Cleo",
-    "text": "It's Cleo. Sorry, I think this has regular milk, not oat milk.",
-    "glossYue": "Cleo。唔好意思，我覺得呢杯係普通奶，唔係燕麥奶。",
+    "text": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+    "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
     "audio": "assets/audio/lines/r13-l7.mp3",
     "audioSlow": "assets/audio/lines/r13-l7-slow.mp3",
-    "say": "It's Cleo. Sorry, I think this has regular milk, not oat milk."
+    "say": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+    "hideGloss": true,
+    "kokoroSpeaker": 1
   },
   {
     "id": "r13-l8",
@@ -5908,21 +5919,22 @@
     "id": "t15-l1",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?",
-    "glossYue": "你好，我要退十二零八房。可唔可以延遲退房？",
+    "text": "Room twelve-oh-eight. Can I check out at one this afternoon?",
+    "glossYue": "十二零八房。可唔可以今日下晝一點退房？",
     "audio": "assets/audio/lines/t15-l1.mp3",
     "audioSlow": "assets/audio/lines/t15-l1-slow.mp3",
-    "say": "Hi, I'm checking out of room twelve-oh-eight. Could I get a late checkout?"
+    "say": "Room twelve-oh-eight. Can I check out at one this afternoon?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t15-l2",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Sure. A late checkout is forty dollars. Did you take anything from the minibar?",
-    "glossYue": "可以。延遲退房四十蚊。你有冇攞迷你吧嘅嘢？",
+    "text": "Yes, until one. Late checkout is forty dollars. Anything from the minibar?",
+    "glossYue": "可以留到一點。延遲退房要四十蚊。你有冇攞迷你吧嘅嘢？",
     "audio": "assets/audio/lines/t15-l2.mp3",
     "audioSlow": "assets/audio/lines/t15-l2-slow.mp3",
-    "say": "Sure. A late checkout is forty dollars. Did you take anything from the minibar?",
+    "say": "Yes, until one. Late checkout is forty dollars. Anything from the minibar?",
     "kokoroSpeaker": 5
   },
   {
@@ -6309,21 +6321,25 @@
     "id": "t17-l1",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "Hi. Are all of my liquids under one hundred millilitres?",
-    "glossYue": "你好。我嘅液體係咪全部一百毫升以下？",
+    "text": "Is each bottle one hundred millilitres or less?",
+    "glossYue": "每個樽嘅容量係咪唔超過一百毫升？",
     "audio": "assets/audio/lines/t17-l1.mp3",
     "audioSlow": "assets/audio/lines/t17-l1-slow.mp3",
-    "say": "Hi. Are all of my liquids under one hundred millilitres?"
+    "say": "Is each bottle one hundred millilitres or less?",
+    "hideGloss": false,
+    "kokoroSpeaker": 5
   },
   {
     "id": "t17-l2",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Yes. Those liquids in the clear bag are all fine.",
-    "glossYue": "係。透明袋入面嘅液體冇問題。",
+    "text": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+    "glossYue": "係。我將所有樽都放咗入呢個有密封拉鏈嘅透明膠袋。",
     "audio": "assets/audio/lines/t17-l2.mp3",
     "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
-    "say": "Yes. Those liquids in the clear bag are all fine."
+    "say": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+    "hideGloss": false,
+    "kokoroSpeaker": 1
   },
   {
     "id": "t17-l3",
@@ -6369,11 +6385,13 @@
     "id": "t17-l7",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "Thanks. Which way is gate thirty-five by the shuttle?",
-    "glossYue": "多謝。閘口三十五搭接駁車點去？",
+    "text": "Thanks. Which shuttle goes to gate thirty-five?",
+    "glossYue": "多謝。邊架接駁車去三十五號閘口？",
     "audio": "assets/audio/lines/t17-l7.mp3",
     "audioSlow": "assets/audio/lines/t17-l7-slow.mp3",
-    "say": "Thanks. Which way is gate thirty-five by the shuttle?"
+    "say": "Thanks. Which shuttle goes to gate thirty-five?",
+    "hideGloss": true,
+    "kokoroSpeaker": 5
   },
   {
     "id": "t17-l8",
@@ -7773,44 +7791,44 @@
     "id": "t21-l2",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Yes. Take the small bag on board. Collect the big one at the carousel after immigration.",
-    "glossYue": "可以。細袋帶上機。入境之後喺行李轉盤攞大袋。",
+    "text": "Yes. Take the small bag with you. The big bag is checked through to your final destination.",
+    "glossYue": "可以。細袋跟身。大袋會直掛到最終目的地。",
     "audio": "assets/audio/lines/t21-l2.mp3",
     "audioSlow": "assets/audio/lines/t21-l2-slow.mp3",
-    "say": "Yes. Take the small bag on board. Collect the big one at the carousel after immigration.",
+    "say": "Yes. Take the small bag with you. The big bag is checked through to your final destination.",
     "kokoroSpeaker": 1
   },
   {
     "id": "t21-l3",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "If the flight leaves at two, how early should I reach immigration with one bag?",
-    "glossYue": "如果航班兩點走，我應該幾早帶住一個袋去入境處？",
+    "text": "Where do I go for my connecting flight?",
+    "glossYue": "我要去邊度搭轉機嗰班航班？",
     "audio": "assets/audio/lines/t21-l3.mp3",
     "audioSlow": "assets/audio/lines/t21-l3-slow.mp3",
-    "say": "If the flight leaves at two, how early should I reach immigration with one bag?",
+    "say": "Where do I go for my connecting flight?",
     "kokoroSpeaker": 5
   },
   {
     "id": "t21-l4",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
-    "glossYue": "請一點前去入境處，因為你轉機嗰班兩點起飛。",
+    "text": "For this connection, follow the transfer signs and go through security.",
+    "glossYue": "今次轉機請跟住轉機指示牌行，再過安檢。",
     "audio": "assets/audio/lines/t21-l4.mp3",
     "audioSlow": "assets/audio/lines/t21-l4-slow.mp3",
-    "say": "Please reach immigration by one o'clock, because your layover flight leaves at two.",
+    "say": "For this connection, follow the transfer signs and go through security.",
     "kokoroSpeaker": 1
   },
   {
     "id": "t21-l5",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "After I land, is immigration before the baggage carousel, please?",
-    "glossYue": "落地之後，入境處係咪喺行李轉盤之前？",
+    "text": "At my final destination, do I go through immigration before I collect my bag?",
+    "glossYue": "到最終目的地之後，係咪要先入境，再攞行李？",
     "audio": "assets/audio/lines/t21-l5.mp3",
     "audioSlow": "assets/audio/lines/t21-l5-slow.mp3",
-    "say": "After I land, is immigration before the baggage carousel, please?",
+    "say": "At my final destination, do I go through immigration before I collect my bag?",
     "kokoroSpeaker": 5
   },
   {
@@ -8087,5 +8105,16 @@
     "audio": "assets/audio/lines/f2-new-name.mp3",
     "audioSlow": "assets/audio/lines/f2-new-name-slow.mp3",
     "kokoroSpeaker": 5
+  },
+  {
+    "id": "f2-m3",
+    "speaker": "ling",
+    "speakerLabel": "{{learner}}",
+    "text": "My name is {{learner}}.",
+    "glossYue": "我叫 {{learner}}。",
+    "audio": "assets/audio/lines/f2-m3.mp3",
+    "audioSlow": "assets/audio/lines/f2-m3-slow.mp3",
+    "say": "My name is {{learner}}.",
+    "runtimeTts": true
   }
 ]

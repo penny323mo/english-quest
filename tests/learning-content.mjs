@@ -96,3 +96,32 @@ test("practical word-order tasks ask for a complete, context-specific utterance"
     assert.deepEqual([...task.tokens].sort(), [...task.answer].sort(), id);
   }
 });
+
+test("listening prompts leave the answer for the recording", () => {
+  const instruction = /^(?:撳播放，揀你聽到嘅字。|你聽到邊個？|聽一次，揀你聽到嘅字[。.]|邊個有 \/θ\/？)$/;
+  for (const lesson of lessons.filter(lesson => !lesson.hidden)) {
+    for (const quiz of lesson.quiz.filter(quiz => quiz.type === "listen")) {
+      assert.match(quiz.prompt, instruction, lesson.id + " " + quiz.lemma);
+    }
+  }
+});
+
+test("meaning questions name a distinct target and full-sentence answers preserve key details", () => {
+  for (const lesson of lessons.filter(lesson => !lesson.hidden)) {
+    const answers = new Map();
+    for (const quiz of lesson.quiz.filter(quiz => quiz.type === "meaning")) {
+      const answer = quiz.choices[quiz.answer];
+      assert.doesNotMatch(quiz.prompt, /^(?:呢句|依句|嗰句)入面.+[？?]$|\b(?:in this sentence|the highlighted word)\b/i, lesson.id);
+      const target = quiz.prompt.match(/^「(.+)」入面嘅「(.+)」係咩意思？$/);
+      if (target) assert.ok(target[1].toLowerCase().includes(target[2].toLowerCase()), lesson.id);
+      if (answers.has(quiz.prompt)) assert.equal(answers.get(quiz.prompt), answer, lesson.id);
+      answers.set(quiz.prompt, answer);
+    }
+  }
+  const meaningAnswers = id => lessons.find(lesson => lesson.id === id).quiz
+    .filter(quiz => quiz.type === "meaning").map(quiz => quiz.choices[quiz.answer]);
+  assert.match(meaningAnswers("T2")[0], /液體.*托盤.*拎出.*手提電腦/);
+  assert.match(meaningAnswers("T2")[1], /直行.*舖頭.*閘口.*左手邊/);
+  assert.match(meaningAnswers("R2")[0], /水.*唔好加冰/);
+  assert.match(meaningAnswers("R2")[1], /雞.*加一份細沙律/);
+});

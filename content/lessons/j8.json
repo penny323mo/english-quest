@@ -282,7 +282,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：呢件貨嘅保養承諾",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "warranty-noun",
       "choices": [
         "guarantee",
@@ -293,7 +293,7 @@
     },
     {
       "type": "listen",
-      "prompt": "聽一次，揀你聽到嘅字：修理嘅舖頭規矩",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "policy-noun",
       "choices": [
         "policy",
@@ -304,7 +304,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "客人講「the written policy allows one repair」，係咩意思？",
+      "prompt": "「the written policy allows one repair」入面嘅「policy」係咩意思？",
       "choices": [
         "毛巾",
         "刮痕",
@@ -314,7 +314,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Tom講「I have kept the receipt, but a scratch showed up within the first week.」，係咩意思？",
+      "prompt": "「I have kept the receipt, but a scratch showed up within the first week.」入面嘅「scratch」係咩意思？",
       "choices": [
         "刮痕",
         "退款",

@@ -290,7 +290,7 @@
   "quiz": [
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "watch-noun",
       "choices": [
         "watch",
@@ -301,7 +301,7 @@
     },
     {
       "type": "listen",
-      "prompt": "Listen once and pick the word you hear in this lesson.",
+      "prompt": "撳播放，揀你聽到嘅字。",
       "lemma": "battery-noun",
       "choices": [
         "watch",
@@ -312,17 +312,17 @@
     },
     {
       "type": "meaning",
-      "prompt": "Will it still be water-resistant after you open the back? 呢句入面，邊個意思先啱？",
+      "prompt": "「Will it still be water-resistant after you open the back?」入面嘅「water-resistant」係咩意思？",
       "choices": [
         "電池",
-        "防水",
+        "具一定抗水能力",
         "手錶"
       ],
       "answer": 1
     },
     {
       "type": "meaning",
-      "prompt": "My watch has stopped. Can you change the battery? 呢句入面，邊個意思先啱？",
+      "prompt": "「My watch has stopped. Can you change the battery?」入面嘅「battery」係咩意思？",
       "choices": [
         "電池",
         "收據",
