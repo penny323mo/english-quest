@@ -26,11 +26,6 @@ const server = http.createServer((req, res) => {
   if (disconnected) { req.socket.destroy(); return; }
   const url = new URL(req.url || "/", "http://127.0.0.1");
   if (interrupt && url.pathname.endsWith(probe)) { res.writeHead(503).end(); return; }
-  if (url.pathname === "/listen.html") {
-    res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
-    fs.createReadStream(path.join(root, "release-evidence/listen.html")).pipe(res);
-    return;
-  }
   const prefix = "/english-quest";
   if (!url.pathname.startsWith(prefix)) {
     res.writeHead(404);
@@ -448,6 +443,17 @@ async function runBrowser(browserType) {
       await page.getByText(branch.result, {exact:true}).waitFor();
       await playOffline(".round-done", branch.replies[0], false);
       log(browserName, "offline cafe branch and both playback speeds passed");
+
+      await page.goto(origin + "listen.html");
+      await page.locator("#clip").evaluate(async audio => {
+        audio.muted = true;
+        await audio.play();
+        audio.pause();
+      });
+      await page.getByRole("link", { name: "返去試玩課堂" }).click();
+      await page.getByRole("navigation", { name: "主要" }).getByRole("link", { name: "練習" }).click();
+      await page.getByRole("heading", { name: "本週情境挑戰" }).waitFor();
+      log(browserName, "offline listening page, recording and return to course passed");
     }
     if (crashed) throw new Error(`${browserName} crashed`);
   } finally {

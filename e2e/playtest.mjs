@@ -6,6 +6,9 @@ export async function checkPlaytest(engine, origin, { downloadPack = true } = {}
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, acceptDownloads: true });
     await page.goto(origin + "?trial=1");
+    const listen = page.getByRole("link", { name: "幫手盲聽錄音" });
+    const listeningUrl = new URL("listen.html", origin).href;
+    assert.equal(await listen.evaluate(link => link.href), listeningUrl);
     await page.getByRole("button", { name: "即試第一課" }).click();
     await page.getByRole("button", { name: "入去場景" }).click();
     const starter = page.getByRole("region", { name: "起步聆聽" });
@@ -33,7 +36,8 @@ export async function checkPlaytest(engine, origin, { downloadPack = true } = {}
       await page.waitForFunction(() => !!navigator.serviceWorker.controller);
       await page.getByRole("region", { name: "離線學習" }).getByRole("status").filter({ hasText: /正在下載|已齊備/ }).waitFor();
     }
-    await page.getByRole("link", { name: "幫手盲聽錄音" }).click();
+    await listen.click();
+    await page.waitForURL(listeningUrl);
     const clip = page.locator("audio");
     const first = await clip.getAttribute("src");
     await page.waitForFunction(() => document.querySelector("audio").duration > 0);
@@ -50,9 +54,14 @@ export async function checkPlaytest(engine, origin, { downloadPack = true } = {}
     const downloading = page.waitForEvent("download");
     await page.locator("#download").click();
     const csv = await readFile(await (await downloading).path(), "utf8");
-    assert.ok(csv.includes(first.replace("english-quest/", "")));
+    const audioUrl = new URL(first, page.url());
+    assert.ok(audioUrl.href.startsWith(origin + "assets/audio/"));
+    assert.ok(csv.includes(audioUrl.href.slice(origin.length)));
     assert.ok(csv.includes("first answer"));
     assert.ok(!csv.includes("unfinished"));
+    await page.getByRole("link", { name: "返去試玩課堂" }).click();
+    await page.waitForURL(origin + "?trial=1");
+    await page.getByRole("heading", { name: "學習路徑" }).waitFor();
     console.log(engine.name(), "passed quick F1, normal and slow audio, correction, resume and blind-listening export");
   } finally {
     await browser.close();

@@ -4,7 +4,7 @@
 
 ## 打開候選版
 
-請先核對試玩版本，公開站可能仍係上一版。手機開試玩站，撳「即試第一課」，聽吓 ship 同 sheep。想自己揀目標，可以用暱稱繼續設定。用同一個瀏覽器同網址做兩日練習，先可以讀返上次嘅進度。想離線試，可以喺「我」嘅設定下載完整課程包。[開啟試玩站](https://english-quest-playtest.vercel.app/) · [試聽錄音](https://english-quest-playtest.vercel.app/listen.html)
+請先核對畫面下方嘅版本。手機開公開試玩入口，撳「即試第一課」，聽吓 ship 同 sheep。想自己揀目標，可以用暱稱繼續設定。用同一個瀏覽器同網址做兩日練習，先可以讀返上次嘅進度。想離線試，可以喺「我」嘅設定下載完整課程包。[開啟試玩站](https://penny323mo.github.io/english-quest/?trial=1) · [試聽錄音](https://penny323mo.github.io/english-quest/listen.html)
 
 電腦如已取得 `english-quest-1.0.0-rc.6.zip`，解壓後喺該資料夾開 Terminal，執行以下指令。
 
@@ -12,7 +12,7 @@
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Mac 亦可以雙擊下載包內嘅 `Open English Quest.command`。網上試玩站、本機下載包同 公開站各自保存進度。[本機試玩](http://127.0.0.1:8765/english-quest/?trial=1) · [本機盲聽表](http://127.0.0.1:8765/listen.html)
+Mac 亦可以雙擊下載包內嘅 `Open English Quest.command`。公開試玩入口同公開站共用同一個瀏覽器嘅學習進度。本機下載包嘅進度分開保存。想由零開始試，可以用另一個瀏覽器設定檔。[本機試玩](http://127.0.0.1:8765/english-quest/?trial=1) · [本機盲聽表](http://127.0.0.1:8765/listen.html)
 
 ## 英語聆聽者
 

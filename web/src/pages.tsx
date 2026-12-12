@@ -548,7 +548,7 @@ export function Settings() {
     <section className="screen plain stack">
       <a className="back" href="#/profile">返我</a>
       <h1>設定</h1>
-      {isTrial && <a href="../listen.html">幫手盲聽錄音</a>}
+      {isTrial && <a href="./listen.html">幫手盲聽錄音</a>}
       <OfflinePack />
       <label className="stack">
         <span>名字</span>

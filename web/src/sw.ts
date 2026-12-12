@@ -30,8 +30,11 @@ const manifest = self.__WB_MANIFEST.filter((entry) => !SHELL.test(entryUrl(entry
 // keep serving the precached dark page until that finished.
 const precacheController = new PrecacheController();
 precacheController.addToCacheList(manifest);
+const urls = precacheController.getURLsToCacheKeys();
 registerRoute(
-  ({ request }) => request.mode === "navigate",
+  // The listening sheet has its own precached HTML. Falling back to the
+  // course shell for this URL would open the wrong page when offline.
+  ({ request, url }) => !urls.has(url.href) && request.mode === "navigate",
   ({ request, event }) =>
     navigateNetworkFirst(request, {
       fetchImpl: fetch,
@@ -70,7 +73,6 @@ registerRoute(
   ({ url }) => SHELL.test(url.pathname),
   new NetworkOnly({ fetchOptions: { cache: "no-cache" } }),
 );
-const urls = precacheController.getURLsToCacheKeys();
 const scope = self.registration.scope;
 const entryUrlForBuild = [...urls.keys()].find((url) => /\/assets\/index-[^/]+\.js$/.test(url));
 const revisionPrefix = scope + ".offline-revisions/";

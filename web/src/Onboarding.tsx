@@ -88,7 +88,7 @@ export function Onboarding() {
           <button className="btn block" type="button" onClick={finish}>開始</button>
         </>
       )}
-      {isTrial && step === 0 && <a className="back" href="../listen.html">幫手盲聽錄音</a>}
+      {isTrial && step === 0 && <a className="back" href="./listen.html">幫手盲聽錄音</a>}
       <a className="back" href="#/attributions">出處同授權</a>
     </section>
   );
