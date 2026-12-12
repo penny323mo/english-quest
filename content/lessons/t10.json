@@ -287,11 +287,12 @@
       "type": "meaning",
       "prompt": "Hugo講「The tag number is HK four eight two.」，tag number 係咩意思？",
       "choices": [
-        "行李牌",
+        "行李牌編號",
         "酒店",
         "轉盤"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "tag 係行李牌，number 係編號。HK four eight two 就係牌上面嘅 HK482。"
     },
     {
       "type": "meaning",
@@ -299,9 +300,10 @@
       "choices": [
         "索償",
         "轉盤",
-        "送到酒店"
+        "送達"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "deliver 係送達，to my hotel 指明送去邊度。"
     },
     {
       "type": "choice",
@@ -340,6 +342,7 @@
     "行李牌",
     "索償",
     "酒店",
-    "轉盤"
+    "轉盤",
+    "送達"
   ]
 }

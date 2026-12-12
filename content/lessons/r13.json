@@ -121,14 +121,36 @@
       "hideGloss": true
     },
     {
+      "id": "r13-name",
+      "speaker": "cleo",
+      "speakerLabel": "Cleo",
+      "text": "The name is Cleo.",
+      "glossYue": "個名係 Cleo。",
+      "audio": "assets/audio/lines/r13-name.mp3",
+      "audioSlow": "assets/audio/lines/r13-name-slow.mp3",
+      "say": "The name is Cleo.",
+      "hideGloss": true
+    },
+    {
+      "id": "r13-handover",
+      "speaker": "mira",
+      "speakerLabel": "Mira",
+      "text": "Your coffee is ready.",
+      "glossYue": "你杯咖啡整好喇。",
+      "audio": "assets/audio/lines/r13-handover.mp3",
+      "audioSlow": "assets/audio/lines/r13-handover-slow.mp3",
+      "say": "Your coffee is ready.",
+      "hideGloss": true
+    },
+    {
       "id": "r13-l7",
       "speaker": "cleo",
       "speakerLabel": "Cleo",
-      "text": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
-      "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
+      "text": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
+      "glossYue": "唔好意思，我叫咗燕麥奶。我覺得呢杯係普通奶。可唔可以幫我整過？",
       "audio": "assets/audio/lines/r13-l7.mp3",
       "audioSlow": "assets/audio/lines/r13-l7-slow.mp3",
-      "say": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+      "say": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
       "hideGloss": true,
       "kokoroSpeaker": 1
     },
@@ -158,7 +180,7 @@
       "prompt": "For here or to go? 即係問緊咩？",
       "choices": [
         "堂食定係拎走？",
-        "Cleo。唔好意思，我覺得呢杯係普通奶，唔係燕麥奶",
+        "唔好意思，我覺得呢杯係普通奶，唔係燕麥奶。",
         "你好。可唔可以畀我一杯燕麥奶少糖嘅拿鐵？"
       ],
       "answer": 0
@@ -198,8 +220,8 @@
     },
     {
       "pattern": "The ___ is Cleo. I ordered oat milk. I think this is regular milk.",
-      "example": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
-      "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
+      "example": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
+      "glossYue": "唔好意思，我叫咗燕麥奶。我覺得呢杯係普通奶。可唔可以幫我整過？",
       "answer": "name",
       "choices": [
         "name",
@@ -247,7 +269,7 @@
   ],
   "roleplay": {
     "you": "cleo",
-    "intro": "你同 Mira 傾呢件事。等對方講完先答。",
+    "intro": "你扮 Cleo，落單揀杯型同拎走。Mira 話你杯咖啡整好嗰陣，你先發現用錯奶。",
     "turns": [
       {
         "partner": "Mira",
@@ -278,13 +300,14 @@
       {
         "partner": "Mira",
         "partnerId": "mira",
-        "line": "And what's the name for the order?",
-        "audio": "assets/audio/lines/r13-l6.mp3",
-        "audioSlow": "assets/audio/lines/r13-l6-slow.mp3",
-        "expect": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+        "line": "Your coffee is ready.",
+        "audio": "assets/audio/lines/r13-handover.mp3",
+        "audioSlow": "assets/audio/lines/r13-handover-slow.mp3",
+        "expect": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
         "keywords": [
-          "cleo",
-          "oat milk"
+          "oat milk",
+          "regular milk",
+          "remake"
         ],
         "modelAudio": "assets/audio/lines/r13-l7.mp3",
         "modelSlow": "assets/audio/lines/r13-l7-slow.mp3"

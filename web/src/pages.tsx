@@ -1,3 +1,4 @@
+import { beginnerLesson } from "./unlock.mjs";
 import { wordAudio } from "./word-audio";
 import { OfflinePack } from "./offline-pack";
 import { isTrial } from "./course-worker";
@@ -30,12 +31,6 @@ function cefrClass(cefr: string): string {
   if (cefr.includes("B1")) return "b1";
   if (cefr.includes("A2")) return "a2";
   return "a1";
-}
-
-function todayStamp(d = new Date()): string {
-  const m = `${d.getMonth() + 1}`.padStart(2, "0");
-  const day = `${d.getDate()}`.padStart(2, "0");
-  return `${d.getFullYear()}-${m}-${day}`;
 }
 
 const GLYPHS: Record<string, string> = {
@@ -113,7 +108,8 @@ export function PathHome() {
   const daily = useStore((s) => s.daily);
   const day = useMacauDate();
   const started = lessonCursor?.lessonId ?? null;
-  const recommended = profile ? todayLessonId(profile.goal, progress, started) : null;
+  const track = profile ? todayLessonId(profile.goal, progress, started) : null;
+  const recommended = beginnerLesson(profile?.level, progress) ?? track;
   const resumeLesson = lessonCursor ? lessonById[lessonCursor.lessonId] : undefined;
   const resumeOpen = Boolean(
     profile &&
@@ -122,33 +118,21 @@ export function PathHome() {
       !progress[lessonCursor.lessonId] &&
       isLessonOpen(lessonCursor.lessonId, profile.goal, progress, started),
   );
-  const todayRef = useRef<HTMLAnchorElement>(null);
-  useEffect(() => {
-    // Bring 今日 into view when the path opens or 今日 changes. A pending resume
-    // banner sits at the top and is the first thing to act on, so leave it in view.
-    const node = todayRef.current;
-    if (!node || resumeOpen) return;
-    const box = node.getBoundingClientRect();
-    const tabs = document.querySelector(".tabs")?.getBoundingClientRect().top ?? window.innerHeight;
-    if (box.top >= 0 && box.bottom <= Math.min(window.innerHeight, tabs)) return;
-    node.scrollIntoView({ block: "center" });
-  }, [recommended, resumeOpen]);
   if (!profile) return null;
   const done = SHIPPED.filter((id) => progress[id]).length;
   const todayTitle = recommended ? lessonById[recommended]?.titleYue : undefined;
-  const studiedToday = profile.lastActive === todayStamp();
+  const focus = recommended ? lessonById[recommended] : undefined;
   const dailyToday = daily && daily.date === day ? daily : null;
   const dailyDone = Boolean(dailyToday?.done);
   const dailyStarted = Boolean(dailyToday);
   return (
-    <section className={dailyDone ? "screen" : "screen with-daily-float"}>
+    <section className="screen path-home">
       <header className="path-head">
         <div className="status-row">
           <span className="pill">{profile.streak > 0 ? `連續 ${profile.streak} 日` : "今日未打卡"}</span>
           <span className="pill">{profile.xp} XP</span>
           <span className="pill goal">
             今日目標 {profile.minutes} 分鐘
-            <span className="goal-bar" aria-hidden="true"><i style={{ width: studiedToday ? "100%" : "0%" }} /></span>
           </span>
         </div>
         <div className="path-title-row">
@@ -158,53 +142,64 @@ export function PathHome() {
           </div>
           <img className="mascot" src={asset("assets/art/mascot-wave.webp")} alt="小燈" width={72} height={72} />
         </div>
-        <p className="fine">{done} / {SHIPPED.length} 課完成。冇紅心。聽日再嚟都得。</p>
-        {profile.level === "new" && recommended !== "F1" && !progress.F1 && <a className="btn quiet block" href="#/lesson/F1">先由兩個英文音起步</a>}
-        {recommended && todayTitle ? <p className="fine today-line" data-today={recommended}>今日：{todayTitle}</p> : null}
-        <a className="btn ghost block" href="#/vocab">生字回顧</a>
-        <a className={dailyDone ? "daily-entry done" : "daily-entry"} href="#/daily" onClick={() => playSfx("tap")}>
-          <span className="daily-icon" aria-hidden="true"><Glyph kind={dailyDone ? "thanks" : "card"} /></span>
-          <span>
-            <strong>每日任務</strong>
-            <em>{dailyDone ? "今日抽卡完成。聽日再嚟。" : dailyStarted ? "今日三張卡等緊你翻。" : "抽三張生字卡，一日一次。"}</em>
-          </span>
-        </a>
-      </header>
-      {!dailyDone ? (
-        // The path scrolls to 今日, which can push the header entry out of view: keep the task in reach.
-        <a className="daily-float" href="#/daily" onClick={() => playSfx("tap")}>
-          <Glyph kind="card" />
-          <span>每日任務 · {dailyStarted ? "繼續翻卡" : "抽三張卡"}</span>
-        </a>
-      ) : null}
-      {resumeOpen && lessonCursor && resumeLesson ? (
-        <div className="resume-banner">
-          <p>未完成：{resumeLesson.titleYue}。停喺{BEAT_LABELS[lessonCursor.atHook ? 0 : lessonCursor.beat]}。</p>
-          <button
-            className="btn block"
-            type="button"
-            onClick={() => {
-              armResume();
-              playSfx("tap");
-              go(`#/lesson/${lessonCursor.lessonId}`);
-            }}
-          >
-            繼續
-          </button>
-          <button
-            className="btn ghost block"
-            type="button"
-            onClick={() => {
-              const id = lessonCursor.lessonId;
-              restartLesson(id);
-              playSfx("tap");
-              go(`#/lesson/${id}`);
-            }}
-          >
-            重新開始
-          </button>
+        <p className="fine">{done} / {SHIPPED.length} 課完成</p>
+        {resumeOpen && lessonCursor && resumeLesson ? (
+          <div className="resume-banner">
+            <p>未完成：{resumeLesson.titleYue}。停喺{BEAT_LABELS[lessonCursor.atHook ? 0 : lessonCursor.beat]}。</p>
+            <button
+              className="btn block"
+              type="button"
+              onClick={() => {
+                armResume();
+                playSfx("tap");
+                go(`#/lesson/${lessonCursor.lessonId}`);
+              }}
+            >
+              繼續
+            </button>
+            <button
+              className="btn ghost block"
+              type="button"
+              onClick={() => {
+                const id = lessonCursor.lessonId;
+                restartLesson(id);
+                playSfx("tap");
+                go(`#/lesson/${id}`);
+              }}
+            >
+              重新開始
+            </button>
+          </div>
+        ) : focus && recommended && (
+          <div className="today-line" data-today={recommended}>
+            <div className="today-meta">
+              <span>今日練習 · {recommended}</span>
+              <span>{focus.cefr}</span>
+            </div>
+            <h2>{recommended === "F1" ? "ship 定 sheep？" : todayTitle}</h2>
+            <p>{recommended === "F1" ? "聽出「船」同「羊」嘅分別，再試講。" : focus.canDoYue}</p>
+            <a className="btn block" href={`#/lesson/${recommended}`} onClick={() => playSfx("tap")}>
+              {recommended === "F1" ? "開始聽音" : "開始練習"}
+            </a>
+          </div>
+        )}
+        {!resumeOpen && track && track !== recommended && (
+          <a className="track-entry" href={`#/lesson/${track}`}>
+            <span>想直接練{GOAL_LABEL[profile.goal]}？</span>
+            <strong>去 {track} · {lessonById[track].titleYue} ›</strong>
+          </a>
+        )}
+        <div className="path-actions">
+          <a className={dailyDone ? "daily-entry done" : "daily-entry"} href="#/daily" onClick={() => playSfx("tap")}>
+            <span className="daily-icon" aria-hidden="true"><Glyph kind={dailyDone ? "thanks" : "card"} /></span>
+            <span>
+              <strong>每日任務</strong>
+              <em>{dailyDone ? "今日抽卡完成" : dailyStarted ? "繼續翻卡" : "抽三張卡"}</em>
+            </span>
+          </a>
+          <a className="review-entry" href="#/vocab">生字回顧 <span aria-hidden="true">›</span></a>
         </div>
-      ) : null}
+      </header>
       {pathData.units.map((unit) => (
         <section key={unit.id} className="unit band">
           <h2>{unit.title}</h2>
@@ -247,7 +242,6 @@ export function PathHome() {
                 return (
                   <a
                     key={entry.id}
-                    ref={recommended === entry.id ? todayRef : undefined}
                     className={cls}
                     href={`#/lesson/${lesson.id}`}
                     aria-current={recommended === entry.id ? "step" : undefined}
@@ -479,7 +473,7 @@ export function Profile() {
       <h1>{profile.name}</h1>
       <p className="lede">{GOAL_LABEL[profile.goal]} · 每日 {profile.minutes} 分鐘</p>
       <p className="kicker">連續 {profile.streak} 日 · {profile.xp} XP · {done} / {SHIPPED.length} 課</p>
-      <p className="note">連續日數只係記低你有嚟。斷咗就由 1 再數，唔會扣你已經攞到嘅 XP。</p>
+      <p className="note">連續日數只係記低你有嚟。斷咗就由 1 再數，唔會扣你已經攞到嘅 XP。冇紅心。聽日再嚟都得。</p>
       <a className="btn block" href="#/settings">設定</a>
       <PracticeAgain />
       <a className="btn ghost block" href="#/attributions">出處同授權</a>

@@ -1,22 +1,24 @@
+import { keywordHits, shadowKeywords } from "./speech-match.mjs";
+import { useListening } from "./listening";
 import { wordAudio } from "./word-audio";
 import { StarterListening, TransferPractice } from "./learning-steps";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Mouth, mouthsFor } from "./components/Mouth";
 import { ArtImg, preloadArt, whenArtDecoded } from "./art";
-import { CAST_LABEL, asset, isLessonOpen, lessonById, lexById, nextLessonAfter } from "./data";
+import { CAST_LABEL, asset, isLessonOpen, lessonById, lexById, lexicon, nextLessonAfter } from "./data";
 import heroStyle from "../../content/art-style-heroes.json";
 import heroLqip from "../../content/hero-lqip.json";
 import {
   absAsset,
   audioSnapshot,
   getRecognizer,
-  keywordHits,
   playAsset,
   playUrl,
   recorderMime,
   stopAudio,
   subscribeAudio,
 } from "./media";
+import { contrastWord, quizFeedback } from "./quiz-feedback.mjs";
 import { quizRecapLine } from "./persist.mjs";
 import { karaokeSpans, stressSplit } from "./stress.mjs";
 import { createMic } from "./recorder.mjs";
@@ -31,24 +33,15 @@ import { orderTokenIndices } from "./order-bank.js";
 
 const BEATS = BEAT_LABELS;
 
-function tipFor(id: string): string {
-  if (id === "F1") return "ship 個元音舌位稍低，sheep 個元音舌位較高。about 第一個音係輕聲 /ə/。";
-  if (id === "F2" || id === "J1") return "thank 嘅 th 用舌尖貼上牙，唔好讀成 s 或者 f。";
-  if (id === "F3") return "five 尾音要收到 /v/，six 尾有 /ks/。唔好食咗尾音。";
-  if (id === "F4") return "/l/ 舌尖抵上顎，氣由兩邊出。/n/ 氣由鼻出。";
-  if (id === "J2") return "w 要圓唇，v 係上牙輕碰下唇。";
-  if (id === "J3") return "this 尾係清 /s/，these 尾係有聲 /z/。pair 同 pearl 唔好撈。";
-  if (id === "J4") return "authentic 中間係 /θ/。白金唔係鉑金。玉只講材料，唔好講醫療功效。";
-  if (id === "J5") return "loose 開頭係 /l/，尾音 /s/。tight 係太緊，fit 係啱唔啱。";
-  if (id === "J6") return "sale 尾音係 /l/。discount 名詞重音喺第一節。cost 讀 /ˈkɑst/。";
-  if (id === "J7") return "contactless 有 /l/。receipt 重音喺第二節。wrap 個 w 唔發音，開頭讀 /ɹ/。";
-  if (id === "T1") return "sure、show 先係 /ʃ/。check-in 嘅 check 係 /tʃ/，前面有一粒塞音。";
-  if (id === "T2") return "liquid、left、laptop 都有 /l/。straight 係 /eɪ/，唔好讀成 street。";
-  if (id === "T3") return "floor 同 late 都有 /l/。wifi 讀 /waɪ faɪ/。password 第二節係 /ɝ/。";
-  if (id === "R1") return "美式 /r/ 舌尖唔好掂到上顎。table 本身冇 /r/。";
-  if (id === "R2") return "Can I 入面 can 好輕，讀 /kən/。can't 先至係 /kænt/，有個清楚嘅 /t/。";
-  if (id === "R3") return "shellfish 有 /l/。allergic 重音喺中間。without 中間可以讀 /θ/ 或 /ð/。";
-  return "跟住模範嘅口型，慢慢講。";
+function shadowTip(lesson: Lesson): string {
+  switch (lesson.id) {
+    case "F1": return "ship 嘅舌位稍低，sheep 嘅舌位較高。試吓交替讀呢兩個詞。";
+    case "F2": return "morning 重讀第一節，尾音 /ŋ/ 唔使加一個 g 音。";
+    case "F3": return "問價錢時，留意 how much。much 尾音係 /tʃ/。";
+    case "J1": return "store 開頭嘅 /s/ 同 /t/ 連住讀，中間唔加元音。";
+    case "J2": return "watch 開頭圓唇，結尾係 /tʃ/。試吓聽清楚 ring 同 watch。";
+    default: return lesson.sound.note;
+  }
 }
 
 function roleTip(youId: string): string {
@@ -122,7 +115,7 @@ function Player({ lesson }: { lesson: Lesson }) {
   const [answeredAt, setAnsweredAt] = useState<number | null>(null);
   const enqueue = useStore((s) => s.enqueueLemmas);
   const complete = useStore((s) => s.completeLesson);
-  const heroGoal = useStore((s) => s.profile?.goal);
+  const heroProfile = useStore((s) => s.profile);
   const heroProgress = useStore((s) => s.progress);
   const saved = useRef(false);
   const sheetRef = useRef<HTMLDivElement>(null);
@@ -185,7 +178,7 @@ function Player({ lesson }: { lesson: Lesson }) {
     setGate("play");
   }
 
-  const nxtForHero = nextLessonAfter(lesson, heroGoal, heroProgress);
+  const nxtForHero = nextLessonAfter(lesson, heroProfile?.goal, heroProgress, heroProfile?.level);
   const heroPath = beat === 11 ? (nxtForHero?.hero || "") : lesson.hero;
   const heroKey = (heroPath.split("/").pop() || "").replace(".webp", "");
   const heroFocus = (heroStyle.focus as Record<string, string>)[heroKey] || "center 30%";
@@ -259,8 +252,9 @@ function Player({ lesson }: { lesson: Lesson }) {
         {gate === "play" && beat === 7 && <RoleBeat lesson={lesson} sub={sub} setSub={setSub} onDone={advance} />}
         {gate === "play" && beat === 8 && lesson.quiz[sub] && (
           <QuizStep
+            key={sub}
             item={lesson.quiz[sub]}
-            index={sub}
+            lesson={lesson}
             onScore={() => setQuizScore((n) => n + 1)}
             onAnswered={() => {
               setQuizAnswered((n) => n + 1);
@@ -389,6 +383,8 @@ function Hear({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
 }
 
 function Choices({
+  blocked = false,
+  contrast,
   prompt,
   choices,
   answer,
@@ -397,6 +393,8 @@ function Choices({
   onNext,
   onSkip,
 }: {
+  blocked?: boolean;
+  contrast?: (choice: string) => string[] | undefined;
   prompt: string;
   choices: string[];
   answer: number;
@@ -411,6 +409,7 @@ function Choices({
   const [seed] = useState(() => (Math.floor(Math.random() * 0x7fffffff) ^ (choices.length * 997) ^ prompt.length) >>> 0);
   const order = seededOrder(choices.length, seed);
   const shownAnswer = order.indexOf(answer);
+  const comparison = picked !== null && picked !== shownAnswer ? contrast?.(choices[order[picked]]) : undefined;
   const mark = prompt.includes("即係問緊咩？") ? "即係問緊咩？" : prompt.includes("呢句即係點？") ? "呢句即係點？" : "";
   const english = mark ? prompt.replace(mark, "").trim() : "";
   return (
@@ -435,8 +434,9 @@ function Choices({
               key={`${choice}-${i}`}
               className={cls}
               type="button"
+              disabled={blocked && !done}
               onClick={() => {
-                if (done) return;
+                if (done || blocked) return;
                 setPicked(i);
                 setDone(true);
                 onResult?.(i === shownAnswer);
@@ -454,7 +454,19 @@ function Choices({
       ) : (
         <div className={`result-sheet ${picked === shownAnswer ? "good" : "miss"}`} role="status">
           <strong>{picked === shownAnswer ? "啱晒" : "差少少"}</strong>
-          <p>{explain || (picked === shownAnswer ? "啱。" : "記住呢個就得，唔使重來。")}</p>
+          {picked !== null && picked !== shownAnswer && (
+            <p>你揀咗「{fillLearner(choices[order[picked]], learner)}」，正確係「{fillLearner(choices[answer], learner)}」。</p>
+          )}
+          {explain && <p>{fillLearner(explain, learner)}</p>}
+          {comparison && (
+            <div className="row-btns" role="group" aria-label="對照兩個音">
+              {comparison.map(id => (
+                <button type="button" key={id} className="btn quiet" onClick={() => playAsset(wordAudio[id].audio)}>
+                  聽 {lexById[id].lemma} · {lexById[id].glossYue}
+                </button>
+              ))}
+            </div>
+          )}
           <button className="btn block" type="button" onClick={onNext}>繼續</button>
         </div>
       )}
@@ -578,7 +590,8 @@ function OrderBuild({ item, onNext }: { item: BuildOrder; onNext: () => void }) 
 function Shadow({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
   const learner = useStore((s) => s.profile?.name);
   const line = lesson.dialogue.find((row) => row.id === lesson.shadow.lineId) || lesson.dialogue[0];
-  const keywords = lesson.shadow.hint.split(/[^A-Za-z']+/).filter((w) => w.length > 3).slice(0, 4);
+  const script = fillLearner(line.text, learner);
+  const keywords = shadowKeywords(script);
   return (
     <>
       <p className="who">跟住讀</p>
@@ -589,11 +602,11 @@ function Shadow({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
         <button className="btn ghost" type="button" onClick={() => playAsset(line.audioSlow)}>慢速</button>
       </div>
       <SpeakBox
-        expect={fillLearner(lesson.shadow.hint, learner)}
+        expect={script}
         keywords={keywords}
         modelAudio={line.audio}
         modelSlow={line.audioSlow}
-        tip={tipFor(lesson.id)}
+        tip={shadowTip(lesson)}
       />
       <button className="btn block" type="button" onClick={onNext}>跟完，去砌句</button>
     </>
@@ -649,39 +662,55 @@ function RoleBeat({
 
 function QuizStep({
   item,
-  index,
+  lesson,
   onScore,
   onAnswered,
   onNext,
   onSkip,
 }: {
   item: QuizItem;
-  index: number;
+  lesson: Lesson;
   onScore: () => void;
   onAnswered: () => void;
   onNext: () => void;
   onSkip: () => void;
 }) {
   const lemma = item.lemma ? lexById[item.lemma] : undefined;
+  const audio = useListening();
+  const listening = item.type === "listen";
+  const clip = listening && lemma ? wordAudio[lemma.id] : undefined;
+  const [answered, setAnswered] = useState(false);
+  const explain = quizFeedback(item, lesson.lemmas, lexById);
+  function contrast(choice: string) {
+    if (!listening || !lemma || !clip) return;
+    const other = contrastWord(choice, lesson, lexicon.items, wordAudio);
+    if (other && other !== lemma.id) return [lemma.id, other];
+  }
   return (
     <>
-      {item.type === "listen" && lemma && (
-        <button className="btn quiet block" type="button" onClick={() => playAsset(wordAudio[lemma.id].audio)}>
-          播放
-        </button>
+      {clip && <div className="row-btns">
+        <button className="btn quiet" type="button" onClick={() => audio.play(clip.audio)}>播放</button>
+        <button className="btn ghost" type="button" onClick={() => audio.play(clip.audioSlow)}>慢速重播</button>
+      </div>}
+      {listening && (!clip || audio.state === "error") && (
+        <p role="alert">播唔到錄音。可以再試，或者跳過呢題。</p>
       )}
+      {listening && !answered && clip && audio.state === "idle" && <p className="fine">先撳播放，聽完再揀答案。</p>}
+      {audio.state === "playing" && <p className="fine" role="status">播放中…</p>}
       <Choices
-        key={index}
+        blocked={listening && audio.state !== "ready"}
+        contrast={contrast}
         prompt={item.prompt}
         choices={item.choices}
         answer={item.answer}
-        explain={item.explain}
+        explain={explain}
         onResult={(ok) => {
+          setAnswered(true);
           onAnswered();
           if (ok) onScore();
         }}
-        onSkip={onSkip}
-        onNext={onNext}
+        onSkip={() => { audio.reset(); onSkip(); }}
+        onNext={() => { audio.reset(); onNext(); }}
       />
     </>
   );
@@ -747,12 +776,13 @@ function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: num
       <p className="fine">今課練習目標</p>
       <h2>{lesson.canDoYue}</h2>
       <p className="note">完成課堂流程唔代表口語同發音已達標。可以再唔睇提示講一次，確認自己熟唔熟。</p>
-      <p className="lede">{tally}。答錯唔會扣任何嘢，生字已經排咗入練習。</p>
+      <p className="lede">{tally}</p>
       <div className="pills recap-pills">
-        <span className="pill">{tally}</span>
+        <span className="pill">已答 {answered} / {lesson.quiz.length} 題</span>
         {profile && <span className="pill">{profile.xp} XP</span>}
         {profile && <span className="pill">連續 {profile.streak} 日</span>}
       </div>
+      <TransferPractice key={lesson.id} id={lesson.id} />
       <div className="card-list">
         {lesson.lemmas.slice(0, 6).map((id) => {
           const item = lexById[id];
@@ -766,7 +796,6 @@ function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: num
         })}
       </div>
       <a className="btn ghost block" href={`#/vocab/lesson-${lesson.id}`}>溫習呢課生字</a>
-      <TransferPractice key={lesson.id} id={lesson.id} />
       <button className="btn block" type="button" onClick={onNext}>下一課</button>
     </>
   );
@@ -775,7 +804,7 @@ function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: num
 function NextBeat({ lesson }: { lesson: Lesson }) {
   const profile = useStore((s) => s.profile);
   const progress = useStore((s) => s.progress);
-  const nxt = nextLessonAfter(lesson, profile?.goal, progress);
+  const nxt = nextLessonAfter(lesson, profile?.goal, progress, profile?.level);
   if (!nxt || !profile) {
     return (
       <>
@@ -938,6 +967,8 @@ function SpeakBox({
   }
 
   function startSpeech() {
+    stopAudio();
+    setTranscript("");
     const Ctor = getRecognizer();
     if (!Ctor) {
       setMode("record");
@@ -960,9 +991,10 @@ function SpeakBox({
         setMode("record");
       };
       rec.onend = () => setListening(false);
-      rec.start();
       setListening(true);
+      rec.start();
     } catch {
+      setListening(false);
       setMode("record");
     }
   }
@@ -975,6 +1007,7 @@ function SpeakBox({
       return;
     }
     if (mic.pending) return;
+    stopAudio();
     setMicError(false);
     setStarting(true);
     try {
@@ -1032,9 +1065,10 @@ function SpeakBox({
           改為即時講
         </button>
       ) : null}
+      {transcript && <p className="fine">核對用詞，發音要重聽錄音比較。</p>}
       {transcript && (
-        <p className="fine" lang="en">
-          聽到：{transcript}
+        <p className="fine">
+          聽到：<span lang="en">{transcript}</span>
           {keywords.length ? ` · 關鍵 ${hits.length}/${keywords.length}` : ""}
         </p>
       )}

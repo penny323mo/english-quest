@@ -150,5 +150,16 @@ test("the app routes 今日, the path and lesson gates through these rules", () 
   assert.match(pages, /todayLessonId\(profile\.goal, progress, started\)/);
   assert.doesNotMatch(pages, /SHIPPED\.find\(/);
   assert.match(lesson, /isLessonOpen\(lesson\.id, profile\.goal, progress, started\)/);
-  assert.match(lesson, /nextLessonAfter\(lesson, profile\?\.goal, progress\)/);
+  assert.match(lesson, /nextLessonAfter\(lesson, profile\?\.goal, progress, profile\?\.level\)/);
+});
+
+test("beginner warm-ups respect an existing specialist choice", async () => {
+  const { beginnerLesson } = await import("../web/src/unlock.mjs");
+  assert.equal(beginnerLesson("new", {}), "F1");
+  assert.equal(beginnerLesson("new", { F1: {} }), "F2");
+  assert.equal(beginnerLesson("new", { F1: {}, F2: {} }), "F3");
+  assert.equal(beginnerLesson("new", { F1: {}, F2: {}, F3: {} }), null);
+  assert.equal(beginnerLesson("new", { W1: {} }), null);
+  assert.equal(beginnerLesson("work", {}), null);
+  assert.equal(beginnerLesson("some", {}), null);
 });

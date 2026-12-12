@@ -163,7 +163,7 @@
   ],
   "shadow": {
     "lineId": "r2-l2",
-    "hint": "I'd like the chicken, please."
+    "hint": "I'd like the chicken, please, and a small salad with it too."
   },
   "build": [
     {
@@ -272,7 +272,8 @@
         "可唔可以畀我杯水，唔該，唔好加冰？",
         "可唔可以另外畀我一杯冰？"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "no ice 即係唔加冰。前半句要水，後半句補充要求。"
     },
     {
       "type": "meaning",
@@ -282,7 +283,8 @@
         "我要雞，唔該，唔使加沙律。",
         "我要份細沙律，唔要雞。"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "and 表示仲有一樣。with it 係指細沙律跟雞一齊上。"
     },
     {
       "type": "choice",

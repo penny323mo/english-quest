@@ -201,7 +201,7 @@
         "expect": "This is ten dollars.",
         "keywords": [
           "ten",
-          "dollar"
+          "dollars"
         ],
         "modelAudio": "assets/audio/lines/f3-l2.mp3",
         "modelSlow": "assets/audio/lines/f3-l2-slow.mp3"
@@ -215,7 +215,7 @@
         "expect": "It's three o'clock.",
         "keywords": [
           "three",
-          "clock"
+          "o'clock"
         ],
         "modelAudio": "assets/audio/lines/f3-l4.mp3",
         "modelSlow": "assets/audio/lines/f3-l4-slow.mp3"
@@ -229,7 +229,7 @@
         "expect": "Yes. Five dollars.",
         "keywords": [
           "five",
-          "dollar"
+          "dollars"
         ],
         "modelAudio": "assets/audio/lines/f3-m3.mp3",
         "modelSlow": "assets/audio/lines/f3-m3-slow.mp3"
@@ -277,7 +277,8 @@
         "點鐘",
         "護照"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "o'clock 跟喺鐘數後面表示正點。three o'clock 即係三點正。"
     },
     {
       "type": "meaning",

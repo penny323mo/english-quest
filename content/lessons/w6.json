@@ -328,10 +328,11 @@
       "prompt": "Zuri講「I have three years of retail experience, and I am bilingual in Cantonese and English.」，bilingual 係咩意思？",
       "choices": [
         "可靠嘅強項",
-        "識兩種話，面試用得着",
+        "識用兩種語言",
         "而家在職做櫃檯"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "bilingual 指識用兩種語言。面試者講明係廣東話同英文。"
     },
     {
       "type": "meaning",
@@ -386,7 +387,8 @@
     "面試",
     "經驗",
     "強項",
-    "對客"
+    "對客",
+    "語言"
   ],
   "challenge": {
     "text": "Imagine you were the only person on duty. Which part of your plan would you change, and why?",

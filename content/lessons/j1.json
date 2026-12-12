@@ -182,7 +182,7 @@
   ],
   "shadow": {
     "lineId": "j1-l1",
-    "hint": "Welcome to our jewellery shop. How can I help you today?"
+    "hint": "Welcome to our jewellery store. How can I help you today?"
   },
   "build": [
     {
@@ -284,7 +284,8 @@
         "護照",
         "餐牌"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "jewellery 係珠寶首飾嘅統稱。a piece of jewellery 係一件首飾。"
     },
     {
       "type": "meaning",

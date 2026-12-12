@@ -163,7 +163,7 @@
   ],
   "shadow": {
     "lineId": "j3-l3",
-    "hint": "We have a pair of pearl earrings."
+    "hint": "We have a pair of pearl earrings, and they match this necklace."
   },
   "build": [
     {
@@ -282,7 +282,8 @@
         "靠窗位",
         "一對珍珠耳環"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "a pair of 係一對，pearl 講明耳環上面有珍珠。"
     },
     {
       "type": "choice",

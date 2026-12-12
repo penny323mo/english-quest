@@ -83,6 +83,28 @@ function DrawCard({ item, index, flipped, onFlip }: { item: LexItem; index: numb
   const clip = wordAudio[item.id];
   const front = useInert<HTMLDivElement>(flipped);
   const back = useInert<HTMLDivElement>(!flipped);
+  const keyboardFlip = useRef(false);
+  useLayoutEffect(() => {
+    if (!keyboardFlip.current) return;
+    keyboardFlip.current = false;
+    const visible = (flipped ? back : front).current;
+    if (!visible) return;
+    // A 3D turn leaves its new face hidden until the midpoint. Focusing an
+    // invisible button silently sends keyboard users back to the document.
+    const focus = () => visible.querySelector("button")?.focus();
+    if (getComputedStyle(visible).visibility === "visible") {
+      focus();
+      return;
+    }
+    visible.addEventListener("transitionend", focus, { once: true });
+    return () => visible.removeEventListener("transitionend", focus);
+  }, [flipped, back, front]);
+
+  function flipButton(event: MouseEvent<HTMLButtonElement>) {
+    stop(event);
+    keyboardFlip.current = event.detail === 0;
+    onFlip();
+  }
   return (
     <div className={flipped ? "draw-card flipped" : "draw-card"} data-card={item.id} onClick={onFlip}>
       <div className="draw-inner">
@@ -101,7 +123,7 @@ function DrawCard({ item, index, flipped, onFlip }: { item: LexItem; index: numb
             </button>
           </div>
           <p className="draw-hint" aria-live="polite">{hint ? item.glossYue : " "}</p>
-          <button className="draw-flip" type="button" onClick={(e) => { stop(e); onFlip(); }}>撳卡翻轉</button>
+          <button className="draw-flip" type="button" onClick={flipButton}>撳卡翻轉</button>
         </div>
         <div className="draw-face back" ref={back} aria-hidden={!flipped}>
           <span className="draw-count">{index + 1} / 3 · <span lang="en">{item.lemma}</span></span>
@@ -110,7 +132,7 @@ function DrawCard({ item, index, flipped, onFlip }: { item: LexItem; index: numb
           <button className="btn" type="button" aria-label="聽例句" onClick={(e) => { stop(e); playAsset(item.audio); }}>
             🔊 例句
           </button>
-          <button className="draw-flip" type="button" onClick={(e) => { stop(e); onFlip(); }}>翻返正面</button>
+          <button className="draw-flip" type="button" onClick={flipButton}>翻返正面</button>
         </div>
       </div>
     </div>
@@ -220,6 +242,15 @@ function DailyDraw({ today }: { today: string }) {
                 type="button"
                 role="tab"
                 aria-selected={i === index}
+                tabIndex={i === index ? 0 : -1}
+                onKeyDown={event => {
+                  const next = { ArrowRight: (i + 1) % items.length, ArrowLeft: (i + items.length - 1) % items.length,
+                    Home: 0, End: items.length - 1 }[event.key];
+                  if (next === undefined) return;
+                  event.preventDefault();
+                  setIndex(next);
+                  event.currentTarget.parentElement?.querySelectorAll("button")[next].focus();
+                }}
                 className={`draw-dot${i === index ? " on" : ""}${seen[i] ? " seen" : ""}`}
                 onClick={() => setIndex(i)}
               >

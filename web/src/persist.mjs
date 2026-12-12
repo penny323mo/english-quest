@@ -135,8 +135,9 @@ function stamp(data) {
  */
 export function quizRecapLine(score, total, answered) {
   if (total > 0 && answered === 0) return "跳過小測";
-  const accuracy = total ? Math.round((score / total) * 100) : 0;
-  return `小測 ${score} / ${total} · 準確 ${accuracy}%`;
+  const accuracy = answered ? Math.round((score / answered) * 100) : 0;
+  const skipped = total > answered ? ` · 跳過 ${total - answered} 題` : "";
+  return `小測 ${score} / ${answered} · 準確 ${accuracy}%${skipped}`;
 }
 
 /**

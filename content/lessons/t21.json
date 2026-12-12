@@ -334,7 +334,8 @@
         "發票",
         "托運"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "講行李時，check a bag 係交畀航空公司托運。take ... on board 就係自己帶上機。"
     },
     {
       "type": "choice",
@@ -344,7 +345,8 @@
         "connecting",
         "boarding"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "connecting flight 係要轉乘嘅下一班機。boarding 通常配 pass，解登機證。"
     }
   ],
   "sound": {

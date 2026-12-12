@@ -79,14 +79,12 @@ export function playAsset(path: string): HTMLAudioElement {
  * Only one sound plays at a time (review finding 7): a spoken line is cancelled and
  * the previous clip released first.
  */
-export function playUrl(url: string): HTMLAudioElement {
+export function playUrl(url: string, onError?: () => void): HTMLAudioElement {
   cancelSpeech();
   const next = replaceAudioElement();
   next.src = url;
   next.playbackRate = 1;
-  void next.play().catch(() => {
-    /* Autoplay can still reject if the gesture was lost. The button stays. */
-  });
+  void next.play().catch(() => onError?.());
   return next;
 }
 
@@ -119,9 +117,4 @@ export function recorderMime(): string {
   if (typeof MediaRecorder === "undefined") return "";
   const types = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/aac"];
   return types.find((t) => MediaRecorder.isTypeSupported(t)) || "";
-}
-
-export function keywordHits(transcript: string, keywords: string[]): string[] {
-  const hay = transcript.toLowerCase();
-  return keywords.filter((word) => hay.includes(word.toLowerCase()));
 }

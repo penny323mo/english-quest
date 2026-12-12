@@ -63,11 +63,11 @@
       "id": "t17-l2",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
-      "glossYue": "係。我將所有樽都放咗入呢個有密封拉鏈嘅透明膠袋。",
+      "text": "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
+      "glossYue": "係。請將你所有樽放入呢個有密封拉鏈嘅透明膠袋。",
       "audio": "assets/audio/lines/t17-l2.mp3",
       "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
-      "say": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+      "say": "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
       "hideGloss": false,
       "kokoroSpeaker": 1
     },
@@ -141,12 +141,12 @@
   ],
   "roleplay": {
     "you": "tom",
-    "intro": "你同 Kim 傾呢件事。等對方講完先答。",
+    "intro": "你扮旅客 Tom，同安檢職員 Kim 確認透明袋同托盤嘅安排，再問路去閘口。",
     "turns": [
       {
         "partner": "Kim",
         "partnerId": "kim",
-        "line": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+        "line": "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
         "audio": "assets/audio/lines/t17-l2.mp3",
         "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
         "expect": "Should I take the laptop and power bank out of my carry-on bag?",
@@ -257,7 +257,7 @@
       "type": "choice",
       "promptYue": "你想講「部手提電腦同行動電源要唔要由手提行李攞出嚟？」，你點講？",
       "choices": [
-        "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+        "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
         "Should I take the laptop and power bank out of my carry-on bag?",
         "Do the belt and watch go in the tray?"
       ],
@@ -324,7 +324,8 @@
         "樽",
         "閘口"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "bottle 係樽。each bottle 係每一個樽，逐樽計容量。"
     },
     {
       "type": "meaning",
@@ -334,7 +335,8 @@
         "電腦",
         "閘口"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "gate 喺機場指登機閘口。gate thirty-five 就係 35 號閘口。"
     },
     {
       "type": "choice",

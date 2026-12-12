@@ -164,7 +164,7 @@
   ],
   "shadow": {
     "lineId": "t2-l4",
-    "hint": "Which way to the gate?"
+    "hint": "Which way to the gate from this security line?"
   },
   "build": [
     {
@@ -270,7 +270,8 @@
         "請而家將液體同手提電腦一齊放入托盤。",
         "請而家將液體放入托盤，同埋拎出部手提電腦。"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "put ... in 係放入去，take ... out 係拎出嚟。兩個動作方向相反。"
     },
     {
       "type": "meaning",
@@ -280,7 +281,8 @@
         "直行。過咗啲舖頭，閘口就喺右手邊。",
         "直行。去到啲舖頭之前，閘口就喺左手邊。"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "just after the shops 即係啱啱過咗啲舖頭。on the left 指喺左邊。"
     },
     {
       "type": "choice",

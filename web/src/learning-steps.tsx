@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { lessonById, lexById } from "./data";
 import { playAsset, playUrl, recorderMime, stopAudio } from "./media";
 import { useStore } from "./store";
+import { useListening } from "./listening";
 import { wordAudio } from "./word-audio";
 
 const starter: Record<string, string[]> = {
@@ -18,36 +19,47 @@ export function StarterListening({ id }: { id: string }) {
   const [mode, setMode] = useState<"listen" | "read">("listen");
   const scores = useStore(s => s.profile?.starterScores?.[id]);
   const record = useStore(s => s.recordStarter);
+  const audio = useListening();
+  const testing = target && target !== picked;
+  const blocked = mode === "listen" && audio.state !== "ready";
   if (!items) return null;
   function tryAnother(nextMode: "listen" | "read") {
     setMode(nextMode);
-    const choices = items.filter(word => word !== target);
-    const next = choices[Math.floor(Math.random() * choices.length)];
+    const next = items[Math.floor(Math.random() * items.length)];
     setTarget(next);
     setPicked("");
-    stopAudio();
-    if (nextMode === "listen") playAsset(wordAudio[next].audio);
+    audio.reset();
+    if (nextMode === "listen") audio.play(wordAudio[next].audio);
   }
   return <section className="stack" aria-label="起步聆聽">
+    {!testing && <>
     <h3>先聽呢{items.length === 2 ? "兩" : "三"}個詞</h3>
     <div className="row-btns">{items.map(word => <button key={word} className="btn quiet" type="button" onClick={() => playAsset(wordAudio[word].audio)}>
       <span lang="en">{lexById[word].lemma}</span> · {lexById[word].glossYue}
     </button>)}</div>
     {id === "F2" && <button type="button" className="btn quiet" onClick={() => playAsset("assets/audio/lines/f2-repeat.mp3")}>聽唔清可以講 · Could you say that again, please?</button>}
-    {(!target || target === picked) && <div className="row-btns">
+    <div className="row-btns">
       <button className="btn ghost" type="button" onClick={() => tryAnother("listen")}>{target ? "再試另一個" : "只聽聲揀意思"}</button>
       <button className="btn quiet" type="button" onClick={() => tryAnother("read")}>只睇字揀意思</button>
-    </div>}
-    {target && target !== picked && <>
+    </div>
+    </>}
+    {testing && <>
       {mode === "listen" ? <div className="row-btns">
-        <button className="btn quiet" type="button" onClick={() => playAsset(wordAudio[target].audio)}>再聽一次</button>
-        <button className="btn ghost" type="button" onClick={() => playAsset(wordAudio[target].audioSlow)}>慢速重播</button>
+        <button className="btn quiet" type="button" onClick={() => audio.play(wordAudio[target].audio)}>再聽一次</button>
+        <button className="btn ghost" type="button" onClick={() => audio.play(wordAudio[target].audioSlow)}>慢速重播</button>
       </div> : <p lang="en">{lexById[target].lemma}</p>}
+      {mode === "listen" && audio.state === "playing" && <p role="status">播完就可以揀答案。</p>}
+      {mode === "listen" && audio.state === "error" && <>
+        <p role="alert">播唔到錄音，未計分。可以再聽一次，或者轉做認字。</p>
+        <button type="button" className="btn quiet" onClick={() => tryAnother("read")}>只睇字揀意思</button>
+      </>}
       <p>{mode === "listen" ? "你聽到邊個意思？" : "呢個字係咩意思？"}</p>
-      <div className="row-btns">{items.map(word => <button key={word} className="choice" type="button" onClick={() => { if (!picked) record(id, mode, word === target); setPicked(word); }}>{lexById[word].glossYue}</button>)}</div>
+      <div className="row-btns">{items.map(word => <button key={word} className="choice" type="button" disabled={blocked} onClick={() => { if (!picked) record(id, mode, word === target); setPicked(word); }}>{lexById[word].glossYue}</button>)}</div>
     </>}
     {scores && <p className="fine">第一次揀啱 · 聽聲 {scores.listen[0]} / {scores.listen[1]} · 認字 {scores.read[0]} / {scores.read[1]}</p>}
-    {picked && <p role="status">{picked === target ? "聽啱咗。" : "再聽一次，再揀過。"}</p>}
+    {picked && <p role="status">{mode === "listen"
+      ? picked === target ? "聽啱咗。" : "再聽一次，再揀過。"
+      : picked === target ? "認啱咗。" : "再睇清楚個字，試多次。"}</p>}
   </section>;
 }
 

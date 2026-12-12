@@ -81,6 +81,7 @@ async function onboard(page, goalLabel) {
   await page.getByRole("radio", { name: new RegExp(goalLabel) }).click();
   await page.getByRole("button", { name: "下一步" }).click();
   await page.getByRole("button", { name: "下一步" }).click();
+  await page.getByRole("button", { name: /返工有用過/ }).click();
   await page.getByRole("button", { name: "開始" }).click();
   await page.getByRole("heading", { name: "學習路徑" }).waitFor();
 }
@@ -88,13 +89,13 @@ async function onboard(page, goalLabel) {
 /** Header label, 今日 lesson, whether it is an open link and in view, and whether F1 is open. */
 async function pathState(page) {
   await page.locator(".path-node.current").first().waitFor();
-  // Let the scroll-to-今日 effect run.
+  // The start link stays in the header even when the map node is much further down.
   await page.waitForTimeout(150);
   return page.evaluate(() => {
     const header = document.querySelector(".path-title-row .fine")?.textContent || "";
     const today = document.querySelectorAll(".path-node.current");
     const node = today[0];
-    const box = node?.getBoundingClientRect();
+    const box = document.querySelector(`.today-line a[href="#/lesson/${node?.getAttribute("data-lesson")}"]`)?.getBoundingClientRect();
     const tabsTop = document.querySelector(".tabs")?.getBoundingClientRect().top ?? innerHeight;
     const f1 = document.querySelector('.path-node[data-lesson="F1"]');
     return {
@@ -196,7 +197,7 @@ async function runBrowser(browserType, browserName) {
     check(`${goal.label} 今日 is ${goal.first}`, s.today === goal.first && s.todayCount === 1, s.today);
     check(`${goal.label} 今日 is an open link`, s.todayLink);
     check(`${goal.label} 今日 is marked`, s.todayMarked && s.headLine === goal.first, s.headLine);
-    check(`${goal.label} 今日 scrolled into view`, s.todayInView);
+    check(`${goal.label} 今日 start link in view`, s.todayInView);
     check(`${goal.label} F1 still open`, s.f1Open);
     check(`${goal.label} 390px no sideways scroll`, s.width <= 390, String(s.width));
     await page.screenshot({ path: path.join(shots, `goal-${tag}-${goal.first.toLowerCase()}-home.png`) });

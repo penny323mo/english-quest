@@ -210,7 +210,7 @@
   ],
   "shadow": {
     "lineId": "r3-l2",
-    "hint": "I am allergic to peanuts."
+    "hint": "I'm allergic to peanuts. Please keep them out."
   },
   "build": [
     {
@@ -319,7 +319,8 @@
         "我哋會換過個醬汁，再話你知。",
         "我哋已經查過，入面冇貝類及甲殼類海鮮。"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "check the ingredients 係核對材料。tell you 後面接住要話畀你知嘅內容。"
     },
     {
       "type": "meaning",

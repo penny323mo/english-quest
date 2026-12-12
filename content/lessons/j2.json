@@ -169,7 +169,7 @@
   ],
   "shadow": {
     "lineId": "j2-l1",
-    "hint": "What are you looking for today?"
+    "hint": "What are you looking for? A ring or a watch?"
   },
   "build": [
     {
@@ -283,7 +283,8 @@
         "靠窗位",
         "銀戒指"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "ring 係戒指，前面嘅 silver 講明用銀做。"
     },
     {
       "type": "meaning",
@@ -293,7 +294,8 @@
         "想唔想睇吓",
         "我考慮下先"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Would you like to 加動詞係禮貌邀請。see it 指睇吓頭先提過嘅首飾。"
     },
     {
       "type": "choice",

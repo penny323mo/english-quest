@@ -43,7 +43,20 @@ export async function checkLessonAnswers(page, lesson, name) {
       if (sheet.querySelector(".line")?.textContent !== turn.line) throw new Error(lesson.id + " partner " + i);
       await click(i === lesson.roleplay.turns.length - 1 ? "去小測" : "下一句");
     }
-    for (const q of lesson.quiz) await choose(q.choices[q.answer]);
+    for (const q of lesson.quiz) {
+      if (q.type === "listen") {
+        required(sheet.querySelector("button.choice:disabled"), "listen before answering");
+        await click("播放");
+        const deadline = Date.now() + 10000;
+        while (!sheet.querySelector("button.choice:enabled")) {
+          if (sheet.querySelector('[role="alert"]') || Date.now() > deadline) {
+            throw new Error(lesson.id + " audio did not finish: " + q.lemma);
+          }
+          await new Promise(resolve => setTimeout(resolve, 40));
+        }
+      }
+      await choose(q.choices[q.answer]);
+    }
     await click("去溫習");
     const tally = "小測 " + lesson.quiz.length + " / " + lesson.quiz.length;
     if (!sheet.textContent.includes(tally)) throw new Error(lesson.id + " expected " + tally);

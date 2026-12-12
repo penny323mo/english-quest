@@ -62,3 +62,10 @@ test("main CI includes a reusable acoustic check before Pages may deploy its SHA
   assert.match(audio, /--changed "\$ASR_BASE" --slow/);
   assert.match(ci, /github\.event_name == 'push' && github\.ref == 'refs\/heads\/main'/);
 });
+
+test("a Pages retry deploys the artifact from its own run and attempt", () => {
+  assert.ok(body.includes('PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}'));
+  assert.ok(body.includes('name: ${{ env.PAGES_ARTIFACT }}'));
+  assert.ok(body.includes('artifact_name: ${{ env.PAGES_ARTIFACT }}'));
+  assert.ok(body.indexOf("deploy-pages@") < body.indexOf("cmp dist/version.json"));
+});

@@ -1778,11 +1778,12 @@
     "id": "w1-l1",
     "speaker": "nia",
     "speakerLabel": "Nia",
-    "text": "Good morning. This is Nia calling from the harbour office. How may I help?",
-    "glossYue": "早晨。我係海港辦事處嘅 Nia 打嚟。有咩可以幫你？",
+    "text": "Good morning. You've reached the main office. How can I help you?",
+    "glossYue": "早晨。呢度係總辦事處。有咩可以幫你？",
     "audio": "assets/audio/lines/w1-l1.mp3",
     "audioSlow": "assets/audio/lines/w1-l1-slow.mp3",
-    "say": "Good morning. This is Nia calling from the harbour office. How may I help?"
+    "say": "Good morning. You've reached the main office. How can I help you?",
+    "hideGloss": false
   },
   {
     "id": "w1-l2",
@@ -1828,11 +1829,12 @@
     "id": "w1-l6",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "Could you say the spelling slowly, and read the extension back?",
-    "glossYue": "可唔可以慢慢講個串法，再將內線讀返畀我？",
+    "text": "Could you confirm the spelling of her name, please?",
+    "glossYue": "唔該，可唔可以確認一下佢個名點串？",
     "audio": "assets/audio/lines/w1-l6.mp3",
     "audioSlow": "assets/audio/lines/w1-l6-slow.mp3",
-    "say": "Could you say the spelling slowly, and read the extension back?"
+    "say": "Could you confirm the spelling of her name, please?",
+    "hideGloss": true
   },
   {
     "id": "w1-l7",
@@ -2218,11 +2220,13 @@
     "id": "w3-l5",
     "speaker": "owen",
     "speakerLabel": "Owen",
-    "text": "Let's check with Mei before we confirm Friday.",
-    "glossYue": "我哋先問一問 Mei，再確認星期五得唔得。",
+    "text": "I see your point. Let's check with Mei before we confirm Friday.",
+    "glossYue": "我明你嘅意思。我哋先問一問 Mei，再確認星期五得唔得。",
     "audio": "assets/audio/lines/w3-l5.mp3",
     "audioSlow": "assets/audio/lines/w3-l5-slow.mp3",
-    "say": "Let's check with Mei before we confirm Friday."
+    "say": "I see your point. Let's check with Mei before we confirm Friday.",
+    "hideGloss": false,
+    "kokoroSpeaker": 5
   },
   {
     "id": "w3-l6",
@@ -5653,14 +5657,36 @@
     "say": "And what's the name for the order?"
   },
   {
+    "id": "r13-name",
+    "speaker": "cleo",
+    "speakerLabel": "Cleo",
+    "text": "The name is Cleo.",
+    "glossYue": "個名係 Cleo。",
+    "audio": "assets/audio/lines/r13-name.mp3",
+    "audioSlow": "assets/audio/lines/r13-name-slow.mp3",
+    "say": "The name is Cleo.",
+    "hideGloss": true
+  },
+  {
+    "id": "r13-handover",
+    "speaker": "mira",
+    "speakerLabel": "Mira",
+    "text": "Your coffee is ready.",
+    "glossYue": "你杯咖啡整好喇。",
+    "audio": "assets/audio/lines/r13-handover.mp3",
+    "audioSlow": "assets/audio/lines/r13-handover-slow.mp3",
+    "say": "Your coffee is ready.",
+    "hideGloss": true
+  },
+  {
     "id": "r13-l7",
     "speaker": "cleo",
     "speakerLabel": "Cleo",
-    "text": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
-    "glossYue": "個名叫 Cleo。我叫咗燕麥奶。我覺得呢杯係普通奶。",
+    "text": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
+    "glossYue": "唔好意思，我叫咗燕麥奶。我覺得呢杯係普通奶。可唔可以幫我整過？",
     "audio": "assets/audio/lines/r13-l7.mp3",
     "audioSlow": "assets/audio/lines/r13-l7-slow.mp3",
-    "say": "The name is Cleo. I ordered oat milk. I think this is regular milk.",
+    "say": "Excuse me, I ordered oat milk. I think this is regular milk. Could you remake it, please?",
     "hideGloss": true,
     "kokoroSpeaker": 1
   },
@@ -6333,11 +6359,11 @@
     "id": "t17-l2",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
-    "glossYue": "係。我將所有樽都放咗入呢個有密封拉鏈嘅透明膠袋。",
+    "text": "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
+    "glossYue": "係。請將你所有樽放入呢個有密封拉鏈嘅透明膠袋。",
     "audio": "assets/audio/lines/t17-l2.mp3",
     "audioSlow": "assets/audio/lines/t17-l2-slow.mp3",
-    "say": "Yes. I put all my bottles in this clear plastic bag with a zip seal.",
+    "say": "Yes. Please put all your bottles in this clear plastic bag with a zip seal.",
     "hideGloss": false,
     "kokoroSpeaker": 1
   },

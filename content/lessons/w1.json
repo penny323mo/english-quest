@@ -36,11 +36,11 @@
       "id": "w1-l1",
       "speaker": "nia",
       "speakerLabel": "Nia",
-      "text": "Good morning. This is Nia calling from the harbour office. How may I help?",
-      "glossYue": "早晨。我係海港辦事處嘅 Nia 打嚟。有咩可以幫你？",
+      "text": "Good morning. You've reached the main office. How can I help you?",
+      "glossYue": "早晨。呢度係總辦事處。有咩可以幫你？",
       "audio": "assets/audio/lines/w1-l1.mp3",
       "audioSlow": "assets/audio/lines/w1-l1-slow.mp3",
-      "say": "Good morning. This is Nia calling from the harbour office. How may I help?",
+      "say": "Good morning. You've reached the main office. How can I help you?",
       "hideGloss": false
     },
     {
@@ -91,11 +91,11 @@
       "id": "w1-l6",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "Could you say the spelling slowly, and read the extension back?",
-      "glossYue": "可唔可以慢慢講個串法，再將內線讀返畀我？",
+      "text": "Could you confirm the spelling of her name, please?",
+      "glossYue": "唔該，可唔可以確認一下佢個名點串？",
       "audio": "assets/audio/lines/w1-l6.mp3",
       "audioSlow": "assets/audio/lines/w1-l6-slow.mp3",
-      "say": "Could you say the spelling slowly, and read the extension back?",
+      "say": "Could you confirm the spelling of her name, please?",
       "hideGloss": true
     },
     {
@@ -188,9 +188,9 @@
       ]
     },
     {
-      "pattern": "Could you say the ___ slowly, and read the extension back to me?",
-      "example": "Could you say the spelling slowly, and read the extension back?",
-      "glossYue": "可唔可以慢慢講個⋯⋯，再將內線讀返？",
+      "pattern": "Could you confirm the ___ of her name, please?",
+      "example": "Could you confirm the spelling of her name, please?",
+      "glossYue": "可唔可以確認一下佢個名嘅串法？",
       "answer": "spelling",
       "choices": [
         "spelling",
@@ -269,7 +269,7 @@
       {
         "partner": "Tom",
         "partnerId": "tom",
-        "line": "Could you say the spelling slowly, and read the extension back?",
+        "line": "Could you confirm the spelling of her name, please?",
         "audio": "assets/audio/lines/w1-l6.mp3",
         "audioSlow": "assets/audio/lines/w1-l6-slow.mp3",
         "expect": "The spelling is M E I.",
@@ -323,7 +323,8 @@
         "轉駁去另一個人",
         "改做外賣"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "電話入面 transfer you 係將來電轉駁畀另一個人。留意同留低回電號碼嘅分別。"
     },
     {
       "type": "choice",

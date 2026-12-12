@@ -275,12 +275,12 @@ async function runBrowser(browserType, browserName) {
     const entry = page.locator(".daily-entry");
     check(`${tag} path shows 每日任務`, (await entry.innerText()).includes("每日任務"));
     await page.waitForTimeout(200);
-    const float = await page.evaluate(() => {
-      const box = document.querySelector(".daily-float")?.getBoundingClientRect();
+    const inView = await page.evaluate(() => {
+      const box = document.querySelector(".daily-entry")?.getBoundingClientRect();
       const tabs = document.querySelector(".tabs")?.getBoundingClientRect().top ?? innerHeight;
       return Boolean(box && box.top >= 0 && box.bottom <= tabs && box.left >= 0 && box.right <= innerWidth);
     });
-    check(`${tag} 每日任務 stays in view after the path scrolls to 今日`, float);
+    check(`${tag} 每日任務 is in view without an overlay`, inView);
     await page.screenshot({ path: path.join(shots, `daily-${tag}-0-path.png`) });
 
     // Open the pack and catch the animation.

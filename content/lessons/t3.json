@@ -200,7 +200,7 @@
   ],
   "shadow": {
     "lineId": "t3-l2",
-    "hint": "I have a reservation under Tom."
+    "hint": "I have a reservation under Tom, for two nights."
   },
   "build": [
     {
@@ -323,7 +323,8 @@
         "升降機",
         "雙床"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "訂房時 a double 係一間有一張雙人床嘅房。要兩張單人床就問 a twin。"
     },
     {
       "type": "choice",

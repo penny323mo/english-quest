@@ -1274,9 +1274,15 @@ test("round 42 scenes keep the audit facts and a balanced quiz", () => {
   assert.match(said("D11"), /online banking/);
   assert.doesNotMatch(said("D11"), /one thousand/);
   assert.doesNotMatch(said("D11"), /No monthly fee at all/);
-  const cleo = lessons.find((lesson) => lesson.id === "R13").dialogue.find((line) => /The name is Cleo/.test(line.text));
-  assert.ok(cleo);
-  assert.match(cleo.text, /Cleo\. I ordered oat milk\. I think this is regular milk\./);
+  const coffee = lessons.find(lesson => lesson.id === "R13");
+  const handover = coffee.dialogue.findIndex(line => /Your coffee is ready/i.test(line.text));
+  assert.ok(handover > 0, "the order is handed over before the customer notices the milk");
+  assert.match(coffee.dialogue[handover - 1].text, /Cleo/);
+  assert.equal(coffee.dialogue[handover].speaker, "mira");
+  assert.equal(coffee.dialogue[handover + 1].speaker, "cleo");
+  assert.match(coffee.dialogue[handover + 1].text, /I ordered oat milk.*regular milk/i);
+  assert.equal(coffee.roleplay.turns.at(-1).line, coffee.dialogue[handover].text);
+  assert.equal(coffee.roleplay.turns.at(-1).expect, coffee.dialogue[handover + 1].text);
   assert.match(said("D12"), /appointment/);
   assert.match(said("D12"), /insurance card/);
   assert.match(said("D12"), /ten minutes early/);

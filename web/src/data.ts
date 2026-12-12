@@ -99,7 +99,7 @@ import j24 from "../../content/lessons/j24.json";
 import t21 from "../../content/lessons/t21.json";
 import decksFile from "../../content/decks.json";
 import type { DeckFile, Goal, Lesson, LexItem, PathFile } from "./types";
-import { lessonOpen, nextInGoalTrack, todayLesson } from "./unlock.mjs";
+import { beginnerLesson, lessonOpen, nextInGoalTrack, todayLesson } from "./unlock.mjs";
 
 const lexAll = lexFile as unknown as { items: LexItem[]; license: string; accent: string };
 /** Cards marked hidden stay in content (and in the learner's saved reviews) but are not shown or scheduled. */
@@ -202,7 +202,9 @@ export function goalNextId(goal: Goal, progress: Record<string, unknown>, starte
 }
 
 /** The 下一課 after a lesson: a goal learner goes on along their track (J1 → J2), others follow lesson.next. */
-export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress: Record<string, unknown>): Lesson | undefined {
+export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress: Record<string, unknown>, level?: string): Lesson | undefined {
+  const starter = beginnerLesson(level, progress);
+  if (starter && starter !== lesson.id) return lessonById[starter];
   const inTrack = goal ? goalNextId(goal, progress) : null;
   const id = inTrack && inTrack !== lesson.id ? inTrack : lesson.next;
   return id ? lessonById[id] : undefined;

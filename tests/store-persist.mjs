@@ -243,7 +243,7 @@ test("export and import keep the lesson cursor and reject a bad one", () => {
 test("a skipped quiz recap does not show zero accuracy", () => {
   assert.equal(quizRecapLine(0, 5, 0), "跳過小測");
   assert.equal(quizRecapLine(0, 5, 5), "小測 0 / 5 · 準確 0%");
-  assert.equal(quizRecapLine(2, 5, 4), "小測 2 / 5 · 準確 40%");
+  assert.equal(quizRecapLine(2, 5, 4), "小測 2 / 4 · 準確 50% · 跳過 1 題");
 });
 
 test("a record that fails validation shows 未儲存 instead of failing silently", async () => {

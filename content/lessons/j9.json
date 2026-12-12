@@ -272,7 +272,7 @@
         "audioSlow": "assets/audio/lines/j9-l6-slow.mp3",
         "expect": "Would it help if we gave you a replacement while the workshop repairs yours?",
         "keywords": [
-          "replace",
+          "replacement",
           "replacement"
         ],
         "modelAudio": "assets/audio/lines/j9-l7.mp3",
@@ -321,7 +321,8 @@
         "經理會睇收據，再按政策即刻退款。",
         "經理可以睇收據，我哋聽日一定會修理。"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "if the policy allows 係維修嘅條件。經理先睇收據，再按條款決定。"
     },
     {
       "type": "choice",

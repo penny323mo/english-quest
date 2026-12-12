@@ -213,7 +213,7 @@
         "audioSlow": "assets/audio/lines/f4-l3-slow.mp3",
         "expect": "Thanks for understanding.",
         "keywords": [
-          "thank"
+          "thanks"
         ],
         "modelAudio": "assets/audio/lines/f4-l4.mp3",
         "modelSlow": "assets/audio/lines/f4-l4-slow.mp3"
@@ -274,7 +274,8 @@
         "早晨",
         "對唔住"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "I'm sorry 用嚟道歉。想先引起人注意，通常會講 Excuse me。"
     },
     {
       "type": "choice",

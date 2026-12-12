@@ -74,12 +74,13 @@
       "id": "w3-l5",
       "speaker": "owen",
       "speakerLabel": "Owen",
-      "text": "Let's check with Mei before we confirm Friday.",
-      "glossYue": "我哋先問一問 Mei，再確認星期五得唔得。",
+      "text": "I see your point. Let's check with Mei before we confirm Friday.",
+      "glossYue": "我明你嘅意思。我哋先問一問 Mei，再確認星期五得唔得。",
       "audio": "assets/audio/lines/w3-l5.mp3",
       "audioSlow": "assets/audio/lines/w3-l5-slow.mp3",
-      "say": "Let's check with Mei before we confirm Friday.",
-      "hideGloss": false
+      "say": "I see your point. Let's check with Mei before we confirm Friday.",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w3-l6",
@@ -172,7 +173,7 @@
     },
     {
       "pattern": "Let's ___ on Friday, and she can email us the update.",
-      "example": "Let's check with Mei before we confirm Friday.",
+      "example": "I see your point. Let's check with Mei before we confirm Friday.",
       "glossYue": "我哋⋯⋯星期五。",
       "answer": "agree",
       "choices": [
@@ -182,32 +183,32 @@
       ]
     },
     {
-      "pattern": "Let's ___ up, and she'll let us know on Friday.",
+      "pattern": "I see your ___. Let's check with Mei before we confirm Friday.",
       "example": "Let's wrap up, and she'll let us know on Friday.",
-      "glossYue": "我哋而家⋯⋯。",
-      "answer": "wrap",
+      "glossYue": "我明你嘅意思。我哋先問一問 Mei，再確認星期五得唔得。",
+      "answer": "point",
       "choices": [
-        "wrap",
-        "still",
-        "rough"
+        "point",
+        "price",
+        "project"
       ]
     }
   ],
   "shadow": {
     "lineId": "w3-l5",
-    "hint": "Let's check with Mei before we confirm Friday."
+    "hint": "I see your point. Let's check with Mei before we confirm Friday."
   },
   "build": [
     {
       "type": "choice",
       "promptYue": "同事擔心期限。你點先答？",
       "choices": [
-        "Let's check with Mei before we confirm Friday.",
+        "I see your point. Let's check with Mei before we confirm Friday.",
         "You might also like this matching pair.",
         "The necklace is eighteen dollars."
       ],
       "answer": 0,
-      "explain": "先同意星期五，再講負責人分享更新。"
+      "explain": "I see your point 表示你理解對方嘅擔心，再提出先問 Mei 嘅做法。"
     },
     {
       "type": "order",
@@ -228,7 +229,7 @@
   ],
   "roleplay": {
     "you": "owen",
-    "intro": "開會。先講 update，再用 I see your point。",
+    "intro": "你主持會議。同事擔心期限太趕，先用 I see your point 表示理解，再建議問一問 Mei。",
     "turns": [
       {
         "partner": "Tom",
@@ -250,8 +251,9 @@
         "line": "I'm concerned Friday's deadline is too soon for Mei.",
         "audio": "assets/audio/lines/w3-l4.mp3",
         "audioSlow": "assets/audio/lines/w3-l4-slow.mp3",
-        "expect": "Let's check with Mei before we confirm Friday.",
+        "expect": "I see your point. Let's check with Mei before we confirm Friday.",
         "keywords": [
+          "point",
           "check",
           "Friday"
         ],
@@ -315,7 +317,8 @@
         "工作",
         "毛巾"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "task 係一項要完成嘅工作。that task 指返頭先提到嗰項工作。"
     },
     {
       "type": "choice",

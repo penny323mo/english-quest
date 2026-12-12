@@ -32,6 +32,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
     steps:
       - uses: actions/checkout@v4
@@ -67,7 +68,31 @@ jobs:
       - if: steps.tip.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: dist
       - if: steps.tip.outputs.deploy == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
+      - if: steps.tip.outputs.deploy == 'true'
+        name: Verify the public version, entry point and listening sample
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in {1..12}; do
+            base="${PAGE_URL%/}"
+            sample="assets/audio/words/ship-noun-word.mp3"
+            query="?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$attempt"
+            if curl -fsSL --max-time 15 "$base/version.json$query" -o served.json &&
+               cmp dist/version.json served.json &&
+               curl -fsSL --max-time 15 "$base/$query" -o served.html &&
+               cmp dist/index.html served.html &&
+               curl -fsSL --max-time 15 "$base/$sample$query" -o served.mp3 &&
+               cmp "dist/$sample" served.mp3; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Public Pages content does not match the uploaded build."
+          exit 1

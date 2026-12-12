@@ -1,12 +1,12 @@
 # English Quest 1.0 試聽及試學記錄
 
-測試版本係 1.0.0-rc.4。記低日期同裝置，可以用代號，毋須提供姓名或原始錄音。
+測試版本係 1.0.0-rc.5。記低日期同裝置，可以用代號，毋須提供姓名或原始錄音。
 
 ## 打開候選版
 
-手機開試玩站，撳「即試第一課」，聽吓 ship 同 sheep。想自己揀目標，可以用暱稱繼續設定。用同一個瀏覽器同網址做兩日練習，先可以讀返上次嘅進度。想離線試，可以喺「我」嘅設定下載完整課程包。[開啟試玩站](https://english-quest-playtest.vercel.app/) · [試聽錄音](https://english-quest-playtest.vercel.app/listen.html)
+請先核對試玩版本，公開站可能仍係上一版。手機開試玩站，撳「即試第一課」，聽吓 ship 同 sheep。想自己揀目標，可以用暱稱繼續設定。用同一個瀏覽器同網址做兩日練習，先可以讀返上次嘅進度。想離線試，可以喺「我」嘅設定下載完整課程包。[開啟試玩站](https://english-quest-playtest.vercel.app/) · [試聽錄音](https://english-quest-playtest.vercel.app/listen.html)
 
-電腦亦可以下載 GitHub prerelease 嘅 `english-quest-1.0.0-rc.4.zip`，解壓後喺該資料夾開 Terminal，執行以下指令。
+電腦如已取得 `english-quest-1.0.0-rc.5.zip`，解壓後喺該資料夾開 Terminal，執行以下指令。
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1
