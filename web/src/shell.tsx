@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { preloadArt } from "./art";
 import { lessons, asset } from "./data";
+import { RoundScreen } from "./PracticeRounds";
 import { LessonView } from "./Lesson";
 import { Attributions, PathHome, Profile, Review, Settings, WordDetail, Words } from "./pages";
 import { VocabDeck, VocabHub, VocabQuiz } from "./Vocab";
@@ -35,7 +36,7 @@ export default function Shell({ route }: { route: Route }) {
 
   let body = <PathHome />;
   if (route.name === "path") body = <PathHome />;
-  else if (route.name === "review") body = <Review />;
+  else if (route.name === "review") body = route.round ? <RoundScreen id={route.round} /> : <Review />;
   else if (route.name === "words") body = <Words />;
   else if (route.name === "word") body = <WordDetail id={route.id} />;
   else if (route.name === "profile") body = <Profile />;

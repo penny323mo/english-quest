@@ -1,3 +1,4 @@
+import { nextMission, nextRetries } from "./rounds.mjs";
 import { openDB, type IDBPDatabase } from "idb";
 import { create } from "zustand";
 import { Rating, type Grade } from "ts-fsrs";
@@ -17,6 +18,8 @@ type Store = Persisted & {
   setProfile: (profile: Profile) => void;
   updateProfile: (patch: Partial<Profile>) => void;
   completeLesson: (id: string, xp: number) => void;
+  recordQuiz: (key: string, correct: boolean) => void;
+  recordMission: (id: string, event: "help" | "finish") => void;
   recordStarter: (id: string, mode: "listen" | "read", correct: boolean) => void;
   assessTransfer: (id: string, rating: TransferRating) => void;
   setLessonCursor: (cursor: LessonCursor | null) => void;
@@ -254,6 +257,20 @@ export const useStore = create<Store>((set) => ({
       };
     }),
   setLessonCursor: (cursor) => set((s) => (s.writable ? { lessonCursor: cursor } : s)),
+  recordQuiz: (key, correct) => set(s => {
+    if (!s.writable || !s.profile) return s;
+    const queue = s.profile.retries ?? {};
+    const retries = nextRetries(queue, key, correct, macauDate());
+    if (retries === queue) return s;
+    return { profile: { ...s.profile, retries } };
+  }),
+  recordMission: (id, event) => set(s => {
+    if (!s.writable || !s.profile) return s;
+    const missions = s.profile.missions ?? {};
+    const record = nextMission(missions[id], macauDate(), event);
+    if (record === missions[id]) return s;
+    return { profile: { ...s.profile, missions: { ...missions, [id]: record } } };
+  }),
   recordStarter: (id, mode, correct) => set(s => {
     if (!s.writable || !s.profile) return s;
     const scores = s.profile.starterScores || {};

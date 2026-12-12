@@ -18,6 +18,8 @@ export function parseRoute(hash) {
   if (path === "/" || path === "") return { name: "path" };
   if (path === "/onboarding") return { name: "onboarding" };
   if (path === "/review") return { name: "review" };
+  const practice = path.match(/^\/review\/(cafe|travel|work|mistakes)$/);
+  if (practice) return { name: "review", round: practice[1] };
   if (path === "/words") return { name: "words" };
   if (path === "/profile") return { name: "profile" };
   if (path === "/attributions") return { name: "attributions" };

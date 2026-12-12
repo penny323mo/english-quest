@@ -1,0 +1,605 @@
+[
+  {
+    "id": "cafe",
+    "level": "A1",
+    "title": "咖啡店",
+    "badge": "識改訂單",
+    "lesson": "R13",
+    "actor": "mira",
+    "speaker": "Mira",
+    "variants": [
+      {
+        "title": "燕麥奶賣晒",
+        "brief": "你喺咖啡店買早餐。揀一款替代飲品，再講清楚要求。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-cafe-1-a-ask",
+              "text": "I'll have soy milk, please.",
+              "yue": "唔該，改用豆奶。"
+            },
+            "goal": "你趕住搭車，要細杯、外賣。",
+            "question": {
+              "id": "quest-cafe-1-a-reply",
+              "text": "What size would you like? Is it for here or to go?",
+              "yue": "想要咩大小？喺度飲定拎走？"
+            },
+            "hint": "small 係細杯，to go 係外賣。",
+            "replies": [
+              {
+                "id": "quest-cafe-1-a-one",
+                "text": "A small one to go, please.",
+                "yue": "唔該，細杯外賣。"
+              },
+              {
+                "id": "quest-cafe-1-a-two",
+                "text": "Small, please. I'll take it to go.",
+                "yue": "細杯，唔該。我要拎走。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "A small one, please.",
+                "feedback": "杯型啱喇，仲要話畀店員知你要拎走。"
+              },
+              {
+                "text": "A large one to go, please.",
+                "feedback": "外賣啱，但大杯同你想要嘅杯型唔同。"
+              }
+            ],
+            "repair": {
+              "id": "quest-cafe-1-a-check",
+              "text": "Just to check, what size is that, and is it to go?",
+              "yue": "再確認一次，想要咩大小，同埋係咪拎走？"
+            },
+            "result": "你攞到外賣細杯豆奶咖啡，趕得切上車。"
+          },
+          {
+            "choice": {
+              "id": "quest-cafe-1-b-ask",
+              "text": "Black coffee, please.",
+              "yue": "唔該，黑咖啡。"
+            },
+            "goal": "你想飲熱咖啡，唔加糖。",
+            "question": {
+              "id": "quest-cafe-1-b-reply",
+              "text": "Would you like it hot or iced? Any sugar?",
+              "yue": "想要熱定凍？要唔要糖？"
+            },
+            "hint": "先講 hot，再用 no sugar 或 without sugar。",
+            "replies": [
+              {
+                "id": "quest-cafe-1-b-one",
+                "text": "Hot coffee with no sugar, please.",
+                "yue": "唔該，要熱咖啡，唔加糖。"
+              },
+              {
+                "id": "quest-cafe-1-b-two",
+                "text": "I'd like it hot and without sugar.",
+                "yue": "我要熱嘅，唔落糖。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "Hot, please.",
+                "feedback": "講咗溫度，仲要回應要唔要糖。"
+              },
+              {
+                "text": "Iced, with no sugar, please.",
+                "feedback": "呢句係凍咖啡。你今次想飲熱嘅。"
+              }
+            ],
+            "repair": {
+              "id": "quest-cafe-1-b-check",
+              "text": "Can you confirm the temperature and whether you want sugar?",
+              "yue": "可唔可以確認溫度同埋要唔要糖？"
+            },
+            "result": "店員幫你沖咗杯熱黑咖啡，冇加糖。"
+          }
+        ],
+        "opening": {
+          "id": "quest-cafe-1-open",
+          "text": "We're out of oat milk. Would you like soy milk or black coffee?",
+          "yue": "燕麥奶賣晒，想改用豆奶定飲黑咖啡？"
+        }
+      },
+      {
+        "title": "拎錯早餐",
+        "brief": "店員畀錯早餐你。先指出邊樣有問題，再請佢更正。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-cafe-2-a-ask",
+              "text": "It's the drink.",
+              "yue": "係飲品。"
+            },
+            "goal": "你叫咗凍茶，唔要檸檬。",
+            "question": {
+              "id": "quest-cafe-2-a-reply",
+              "text": "What did you order? Would you like lemon with that?",
+              "yue": "你原本叫咗咩？要唔要檸檬？"
+            },
+            "hint": "iced tea 係凍茶，without lemon 係唔加檸檬。",
+            "replies": [
+              {
+                "id": "quest-cafe-2-a-one",
+                "text": "I ordered iced tea without lemon.",
+                "yue": "我叫咗凍茶，唔加檸檬。"
+              },
+              {
+                "id": "quest-cafe-2-a-two",
+                "text": "Iced tea, please. No lemon.",
+                "yue": "唔該，凍茶，唔要檸檬。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "I ordered iced tea.",
+                "feedback": "飲品講啱咗，仲要講埋要唔要檸檬。"
+              },
+              {
+                "text": "Hot tea without lemon, please.",
+                "feedback": "呢杯係熱茶，留意你想要嘅溫度。"
+              }
+            ],
+            "repair": {
+              "id": "quest-cafe-2-a-check",
+              "text": "Which tea was it? Did you want lemon?",
+              "yue": "原本係邊款茶？要唔要檸檬？"
+            },
+            "result": "店員換返一杯冇檸檬嘅凍茶畀你。"
+          },
+          {
+            "choice": {
+              "id": "quest-cafe-2-b-ask",
+              "text": "It's the sandwich.",
+              "yue": "係三文治。"
+            },
+            "goal": "你要芝士三文治，唔加番茄。",
+            "question": {
+              "id": "quest-cafe-2-b-reply",
+              "text": "Which sandwich did you want? Should I add tomato?",
+              "yue": "想要邊款三文治？要唔要加番茄？"
+            },
+            "hint": "用 cheese sandwich 講款式，no tomato 講要求。",
+            "replies": [
+              {
+                "id": "quest-cafe-2-b-one",
+                "text": "A cheese sandwich with no tomato, please.",
+                "yue": "唔該，芝士三文治，唔加番茄。"
+              },
+              {
+                "id": "quest-cafe-2-b-two",
+                "text": "I ordered a cheese sandwich without tomato.",
+                "yue": "我叫咗芝士三文治，唔加番茄。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "A cheese sandwich, please.",
+                "feedback": "講咗餡料，仲要話畀店員知邊樣唔要。"
+              },
+              {
+                "text": "A chicken sandwich without tomato, please.",
+                "feedback": "呢句係雞肉三文治，餡料唔啱。"
+              }
+            ],
+            "repair": {
+              "id": "quest-cafe-2-b-check",
+              "text": "Which filling would you like, and do you want tomato?",
+              "yue": "你想要咩餡，要唔要番茄？"
+            },
+            "result": "店員重新整咗一份冇番茄嘅芝士三文治。"
+          }
+        ],
+        "opening": {
+          "id": "quest-cafe-2-open",
+          "text": "I'm sorry about the mix-up. Was it the drink or the sandwich?",
+          "yue": "唔好意思，搞亂咗。係飲品定三文治出錯？"
+        }
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "level": "A2",
+    "title": "旅途應變",
+    "badge": "識改行程",
+    "lesson": "T1",
+    "actor": "kim",
+    "speaker": "Kim",
+    "variants": [
+      {
+        "title": "班機取消",
+        "brief": "你要另揀班機，再確認可以接受嘅安排。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-travel-1-a-ask",
+              "text": "I'd like to leave tonight.",
+              "yue": "我想今晚出發。"
+            },
+            "goal": "接受轉一次機，要求行李直掛到目的地。",
+            "question": {
+              "id": "quest-travel-1-a-reply",
+              "text": "There's one stop. Will you need to check a bag through to your final destination?",
+              "yue": "中途要停一站。要唔要將行李直掛到目的地？"
+            },
+            "hint": "one stop 表示中途停一站，check my bag through 表示行李直掛。",
+            "replies": [
+              {
+                "id": "quest-travel-1-a-one",
+                "text": "One stop is fine. Please check my bag through.",
+                "yue": "停一站冇問題，請將我嘅行李直掛。"
+              },
+              {
+                "id": "quest-travel-1-a-two",
+                "text": "I can make one connection. Could you check my bag through?",
+                "yue": "我可以轉一次機。可唔可以幫我直掛行李？"
+              }
+            ],
+            "misses": [
+              {
+                "text": "One stop is fine.",
+                "feedback": "答咗轉機安排，未講點處理行李。"
+              },
+              {
+                "text": "I need a direct flight. Please check my bag through.",
+                "feedback": "你要求直航，今晚提供嘅班機要轉機。"
+              }
+            ],
+            "repair": {
+              "id": "quest-travel-1-a-check",
+              "text": "Can you make one connection? Should I check your bag through?",
+              "yue": "轉一次機得唔得？要唔要直掛行李？"
+            },
+            "result": "你確認咗今晚轉機一次，行李會直掛到目的地。"
+          },
+          {
+            "choice": {
+              "id": "quest-travel-1-b-ask",
+              "text": "Tomorrow would be better.",
+              "yue": "聽日會好啲。"
+            },
+            "goal": "想要朝早直航班機，揀靠窗位。",
+            "question": {
+              "id": "quest-travel-1-b-reply",
+              "text": "We have a direct flight in the morning. Which seat would you like?",
+              "yue": "朝早有直航班機。想坐邊個位？"
+            },
+            "hint": "用 morning flight 確認班次，再講 window seat。",
+            "replies": [
+              {
+                "id": "quest-travel-1-b-one",
+                "text": "I'll take the morning flight and a window seat, please.",
+                "yue": "我搭朝早嗰班，想坐靠窗位。"
+              },
+              {
+                "id": "quest-travel-1-b-two",
+                "text": "That morning flight works. Could I sit by the window?",
+                "yue": "朝早嗰班可以。我可以坐窗邊嗎？"
+              }
+            ],
+            "misses": [
+              {
+                "text": "The morning flight is fine.",
+                "feedback": "確認咗班次，記得講埋想坐邊個位。"
+              },
+              {
+                "text": "The morning flight and an aisle seat, please.",
+                "feedback": "aisle seat 係走廊位，今次想坐窗邊。"
+              }
+            ],
+            "repair": {
+              "id": "quest-travel-1-b-check",
+              "text": "Does the morning flight work? Which seat do you prefer?",
+              "yue": "朝早嗰班得唔得？你想坐邊個位？"
+            },
+            "result": "你改到聽朝直航嘅班機，仲揀到靠窗位。"
+          }
+        ],
+        "opening": {
+          "id": "quest-travel-1-open",
+          "text": "Your flight has been canceled. Would you prefer tonight or tomorrow?",
+          "yue": "班機取消咗。想今晚定聽日飛？"
+        }
+      },
+      {
+        "title": "酒店接送",
+        "brief": "你要由酒店去機場。揀交通工具，再安排出發時間同人數。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-travel-2-a-ask",
+              "text": "We'd like to take the shuttle.",
+              "yue": "我哋想搭穿梭巴士。"
+            },
+            "goal": "預訂朝早七點嘅穿梭巴士，兩位。",
+            "question": {
+              "id": "quest-travel-2-a-reply",
+              "text": "How many seats do you need, and which departure would you like?",
+              "yue": "想要幾多個位，同埋搭邊一班？"
+            },
+            "hint": "two seats 表示兩個位，seven in the morning 係朝早七點。",
+            "replies": [
+              {
+                "id": "quest-travel-2-a-one",
+                "text": "Two seats on the seven o'clock morning shuttle, please.",
+                "yue": "唔該，朝早七點嗰班，要兩個位。"
+              },
+              {
+                "id": "quest-travel-2-a-two",
+                "text": "There are two of us. Can we leave at seven in the morning?",
+                "yue": "我哋兩個人。可以朝早七點出發嗎？"
+              }
+            ],
+            "misses": [
+              {
+                "text": "Two seats, please.",
+                "feedback": "人數啱，仲要講想搭邊班車。"
+              },
+              {
+                "text": "Three seats at seven in the morning, please.",
+                "feedback": "你訂咗三個位，多咗一個。"
+              }
+            ],
+            "repair": {
+              "id": "quest-travel-2-a-check",
+              "text": "How many people are going, and what time would you like to leave?",
+              "yue": "有幾多人，想幾點出發？"
+            },
+            "result": "酒店留咗朝早七點班車嘅兩個位畀你。"
+          },
+          {
+            "choice": {
+              "id": "quest-travel-2-b-ask",
+              "text": "Could you book a taxi for us?",
+              "yue": "可唔可以幫我哋叫的士？"
+            },
+            "goal": "朝早六點出發，帶三件大行李。",
+            "question": {
+              "id": "quest-travel-2-b-reply",
+              "text": "When should the taxi arrive? How many large bags do you have?",
+              "yue": "的士要幾點到？有幾多件大行李？"
+            },
+            "hint": "at six 講時間，three large bags 講行李。",
+            "replies": [
+              {
+                "id": "quest-travel-2-b-one",
+                "text": "At six in the morning, please. We have three large bags.",
+                "yue": "唔該，朝早六點。我哋有三件大行李。"
+              },
+              {
+                "id": "quest-travel-2-b-two",
+                "text": "We need a taxi at six tomorrow morning for three large bags.",
+                "yue": "我哋要聽朝六點嘅的士，載三件大行李。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "At six tomorrow morning, please.",
+                "feedback": "時間啱，仲要講清楚行李數目。"
+              },
+              {
+                "text": "At six tomorrow morning. We have two large bags.",
+                "feedback": "你少講咗一件大行李，架車可能唔夠位。"
+              }
+            ],
+            "repair": {
+              "id": "quest-travel-2-b-check",
+              "text": "What time should I book it for, and how many bags are there?",
+              "yue": "要訂幾點？有幾多件行李？"
+            },
+            "result": "酒店安排咗朝早六點到、放得落三件大行李嘅的士。"
+          }
+        ],
+        "opening": {
+          "id": "quest-travel-2-open",
+          "text": "Would you like the hotel shuttle or a taxi to the airport?",
+          "yue": "想坐酒店穿梭巴士，定搭的士去機場？"
+        }
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "level": "B1",
+    "title": "職場溝通",
+    "badge": "識協調工作",
+    "lesson": "W1",
+    "actor": "nia",
+    "speaker": "Nia",
+    "variants": [
+      {
+        "title": "客戶改期",
+        "brief": "客戶想傾報價。揀一種聯絡方法，再安排跟進。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-work-1-a-ask",
+              "text": "Let's talk tomorrow.",
+              "yue": "我哋聽日傾。"
+            },
+            "goal": "約聽朝十點，請對方先發報價。",
+            "question": {
+              "id": "quest-work-1-a-reply",
+              "text": "What time works for you? Is there anything you need before the call?",
+              "yue": "你幾點方便？通話前有冇嘢要我準備？"
+            },
+            "hint": "用 ten tomorrow morning 約時間，再請對方 send the quote beforehand。",
+            "replies": [
+              {
+                "id": "quest-work-1-a-one",
+                "text": "Let's talk at ten tomorrow morning. Please send the quote before we speak.",
+                "yue": "聽朝十點傾，請先發報價。"
+              },
+              {
+                "id": "quest-work-1-a-two",
+                "text": "Could we speak at ten tomorrow morning? I'd like the quote in advance.",
+                "yue": "聽朝十點可以傾嗎？我想預先收到報價。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "Could we speak at ten tomorrow morning?",
+                "feedback": "約好時間，未講通話前要收到報價。"
+              },
+              {
+                "text": "Ten tomorrow morning works. Please send the quote after the call.",
+                "feedback": "after 代表之後，咁你就冇時間預先睇報價。"
+              }
+            ],
+            "repair": {
+              "id": "quest-work-1-a-check",
+              "text": "Can you confirm the time and what I should send in advance?",
+              "yue": "可唔可以確認時間，同埋我要預先發咩？"
+            },
+            "result": "客戶會喺聽朝十點通話之前發報價畀你。"
+          },
+          {
+            "choice": {
+              "id": "quest-work-1-b-ask",
+              "text": "Let's handle it by email.",
+              "yue": "我哋用電郵處理。"
+            },
+            "goal": "要求對方今日中午前發報價，並抄送畀團隊。",
+            "question": {
+              "id": "quest-work-1-b-reply",
+              "text": "When do you need the quote? Who else should I copy in?",
+              "yue": "幾時要份報價？要抄送畀邊個？"
+            },
+            "hint": "by noon today 係今日中午或之前，copy in 講抄送對象。",
+            "replies": [
+              {
+                "id": "quest-work-1-b-one",
+                "text": "Please send it by noon today and copy in my team.",
+                "yue": "請喺今日中午前發出，並抄送畀我團隊。"
+              },
+              {
+                "id": "quest-work-1-b-two",
+                "text": "Could you send the quote before noon today and copy my team?",
+                "yue": "可以今日中午之前發報價，並抄送畀我團隊嗎？"
+              }
+            ],
+            "misses": [
+              {
+                "text": "Please send it by noon today.",
+                "feedback": "有期限，但冇講要抄送畀邊個。"
+              },
+              {
+                "text": "Please send it by noon tomorrow and copy my team.",
+                "feedback": "對象啱，但日期遲咗一日。"
+              }
+            ],
+            "repair": {
+              "id": "quest-work-1-b-check",
+              "text": "What is the deadline, and who needs a copy?",
+              "yue": "截止時間係幾時，邊個要收到副本？"
+            },
+            "result": "客戶答應今日中午前將報價發畀你同團隊。"
+          }
+        ],
+        "opening": {
+          "id": "quest-work-1-open",
+          "text": "I can't make our meeting today. Could we talk tomorrow or handle this by email?",
+          "yue": "我今日開唔到會。可以聽日傾，定改用電郵處理？"
+        }
+      },
+      {
+        "title": "同事請假",
+        "brief": "同事請假，兩項工作都要有人接手。先揀你負責嘅部分，再交代安排。",
+        "paths": [
+          {
+            "choice": {
+              "id": "quest-work-2-a-ask",
+              "text": "I can cover the morning shift.",
+              "yue": "我可以頂早更。"
+            },
+            "goal": "講明你八點到，請同事先將鎖匙留喺接待處。",
+            "question": {
+              "id": "quest-work-2-a-reply",
+              "text": "When can you get here, and where should I leave the keys?",
+              "yue": "你幾點可以到？我應該將鎖匙放喺邊？"
+            },
+            "hint": "先講 at eight，再用 leave the keys at reception。",
+            "replies": [
+              {
+                "id": "quest-work-2-a-one",
+                "text": "I'll be there at eight. Please leave the keys at reception.",
+                "yue": "我八點到，請將鎖匙留喺接待處。"
+              },
+              {
+                "id": "quest-work-2-a-two",
+                "text": "I can start at eight. Could you leave the keys at the front desk?",
+                "yue": "我八點可以開工。可唔可以將鎖匙留喺前台？"
+              }
+            ],
+            "misses": [
+              {
+                "text": "I'll be there at eight.",
+                "feedback": "有到達時間，但同事仲未知道鎖匙放邊。"
+              },
+              {
+                "text": "I'll be there at eight. Please leave the keys in the office.",
+                "feedback": "時間啱，但你要求將鎖匙放喺辦公室。"
+              }
+            ],
+            "repair": {
+              "id": "quest-work-2-a-check",
+              "text": "Could you confirm your arrival time and where to leave the keys?",
+              "yue": "可唔可以確認到達時間同放鎖匙嘅地方？"
+            },
+            "result": "你安排好八點返到公司，去接待處攞鎖匙。"
+          },
+          {
+            "choice": {
+              "id": "quest-work-2-b-ask",
+              "text": "I can finish the sales report.",
+              "yue": "我可以完成銷售報告。"
+            },
+            "goal": "承諾星期五或之前交報告，請同事今日發最新數字。",
+            "question": {
+              "id": "quest-work-2-b-reply",
+              "text": "When can you finish it? What do you need from me today?",
+              "yue": "你幾時可以完成？今日要我畀你咩？"
+            },
+            "hint": "by Friday 講交付期限，latest figures 係最新數字。",
+            "replies": [
+              {
+                "id": "quest-work-2-b-one",
+                "text": "I'll finish it by Friday. Please send me the latest figures today.",
+                "yue": "我會喺星期五或之前完成，請今日發最新數字畀我。"
+              },
+              {
+                "id": "quest-work-2-b-two",
+                "text": "I can deliver it by Friday if you send me the latest numbers today.",
+                "yue": "你今日畀我最新數字，我就可以喺星期五或之前交報告。"
+              }
+            ],
+            "misses": [
+              {
+                "text": "I'll finish the report by Friday.",
+                "feedback": "講咗交報告嘅期限，仲要講今日需要咩資料。"
+              },
+              {
+                "text": "I'll finish it by Friday. Please send the figures next week.",
+                "feedback": "下星期先收到數字就趕唔切交報告。"
+              }
+            ],
+            "repair": {
+              "id": "quest-work-2-b-check",
+              "text": "When will it be ready, and what should I send you today?",
+              "yue": "幾時會完成，同埋今日要我發咩畀你？"
+            },
+            "result": "你定好星期五或之前交報告，同事今日會先發最新數字。"
+          }
+        ],
+        "opening": {
+          "id": "quest-work-2-open",
+          "text": "Could you cover the morning shift or finish the sales report?",
+          "yue": "你可以頂早更，定係完成銷售報告？"
+        }
+      }
+    ]
+  }
+]

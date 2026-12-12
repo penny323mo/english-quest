@@ -2352,6 +2352,33 @@ PATH = {
 }
 
 
+def mission_lines():
+    """Build practice recordings from the same scripts the learner sees."""
+    def line(clip, learner=False):
+        stem = "assets/audio/lines/" + clip["id"]
+        return {
+            "id": clip["id"],
+            "speaker": "ling" if learner else scene["actor"],
+            "speakerLabel": "{{learner}}" if learner else scene["speaker"],
+            "text": clip["text"],
+            "glossYue": clip["yue"],
+            "audio": stem + ".mp3",
+            "audioSlow": stem + "-slow.mp3",
+            "say": clip["text"],
+            "kokoroSpeaker": 5 if learner else 0,
+        }
+
+    for scene in json.loads((OUT / "missions.json").read_text(encoding="utf-8")):
+        for variant in scene["variants"]:
+            yield line(variant["opening"])
+            for branch in variant["paths"]:
+                yield line(branch["choice"], learner=True)
+                yield line(branch["question"])
+                for reply in branch["replies"]:
+                    yield line(reply, learner=True)
+                yield line(branch["repair"])
+
+
 def main() -> None:
     if not CMU_PATH.exists():
         raise SystemExit("missing /tmp/cmudict.dict")
@@ -2421,6 +2448,7 @@ def main() -> None:
             continue
         seen_lines.add(row["id"])
         manifest_lines.append(row)
+    manifest_lines.extend(mission_lines())
     (OUT / "lines.json").write_text(json.dumps(manifest_lines, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "path.json").write_text(json.dumps(PATH, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "decks.json").write_text(json.dumps(decks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

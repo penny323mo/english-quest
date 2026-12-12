@@ -427,6 +427,28 @@ async function runBrowser(browserType) {
     await page.getByRole("button", {name: "聽問題"}).waitFor();
     log(browserName, `persisted xp ${after.profile.xp} audioTaps ${audioTaps}`);
     await checkCourse(page, origin, after);
+    if (testOffline) {
+      await page.goto(origin + "#/review/cafe");
+      const [cafe] = JSON.parse(fs.readFileSync(path.join(root, "content/missions.json")));
+      const opening = await page.locator(".speaker-turn h2").innerText();
+      const variant = cafe.variants.find(v => v.opening.text === opening);
+      assert.ok(variant);
+      async function playOffline(selector, clip, slow) {
+        const before = await page.evaluate(() => window.__audioStats.playOk);
+        await page.locator(selector).getByRole("button", {name: slow ? "慢速聽" : "聽原句"}).click();
+        await page.waitForFunction(n => window.__audioStats.playOk > n, before);
+        assert.ok((await page.evaluate(() => window.__lastAudio)).endsWith(clip.id + (slow ? "-slow.mp3" : ".mp3")));
+      }
+      for (const slow of [false, true]) await playOffline(".speaker-turn", variant.opening, slow);
+      const branch = variant.paths[0];
+      await page.getByRole("button", {name:branch.choice.text, exact:true}).click();
+      await playOffline(".player-turn", branch.choice, false);
+      await playOffline(".speaker-turn", branch.question, true);
+      await page.getByRole("button", {name:branch.replies[0].text, exact:true}).click();
+      await page.getByText(branch.result, {exact:true}).waitFor();
+      await playOffline(".round-done", branch.replies[0], false);
+      log(browserName, "offline cafe branch and both playback speeds passed");
+    }
     if (crashed) throw new Error(`${browserName} crashed`);
   } finally {
     disconnected = false;

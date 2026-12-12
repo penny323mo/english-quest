@@ -9,6 +9,8 @@ export type Profile = {
   level: Level;
   jyutping: boolean;
   sound?: boolean;
+  retries?: import("./rounds.mjs").RetryQueue;
+  missions?: Record<string, import("./rounds.mjs").MissionRecord>;
   starterScores?: Record<string, { listen: [number, number]; read: [number, number] }>;
   xp: number;
   streak: number;
@@ -176,7 +178,7 @@ export type Route =
   | { name: "path" }
   | { name: "onboarding" }
   | { name: "lesson"; id: string }
-  | { name: "review" }
+  | { name: "review"; round?: string }
   | { name: "words" }
   | { name: "word"; id: string }
   | { name: "profile" }

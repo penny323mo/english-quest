@@ -2,6 +2,7 @@ import { beginnerLesson } from "./unlock.mjs";
 import { wordAudio } from "./word-audio";
 import { OfflinePack } from "./offline-pack";
 import { isTrial } from "./course-worker";
+import { PracticeHub, PracticeLink } from "./PracticeRounds";
 import { PracticeAgain } from "./learning-steps";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Rating, type Grade } from "ts-fsrs";
@@ -199,6 +200,7 @@ export function PathHome() {
           </a>
           <a className="review-entry" href="#/vocab">生字回顧 <span aria-hidden="true">›</span></a>
         </div>
+        <PracticeLink />
       </header>
       {pathData.units.map((unit) => (
         <section key={unit.id} className="unit band">
@@ -311,9 +313,9 @@ export function Review() {
 
   return (
     <section className="screen stack">
-      <p className="eyebrow">練習</p>
-      <h1>到期先再睇</h1>
-      <p className="lede">用 FSRS 排期。再來、難、好、易都只係記住你幾熟，唔會罰你。</p>
+      <PracticeHub dueWords={due.length} />
+      <h2 className="review-heading" tabIndex={-1} id="review-words">到期先再睇</h2>
+      <p className="fine">按你上次揀嘅難度安排生字重溫時間。</p>
       <a className="btn ghost block" href="#/vocab">生字回顧</a>
       {!item && (
         <p className="note">

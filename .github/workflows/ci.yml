@@ -81,6 +81,8 @@ jobs:
         run: node e2e/learning-quality.mjs
       - name: Beginner path, unobstructed lesson labels and keyboard controls
         run: node e2e/path-layout.mjs
+      - name: Mistake review and weekly conversations across Macau dates
+        run: node e2e/practice-rounds.mjs
       - name: 每日抽卡 at 390px in WebKit and Chromium
         run: node e2e/daily.mjs
         env:

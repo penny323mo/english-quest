@@ -68,9 +68,13 @@ async function run(browserType, name) {
     await seed(page, { "fee-noun": card("fee-noun", now) });
     const fee = page.getByRole("heading", { name: "fee", exact: true });
     await fee.waitFor();
+    const jump = page.getByRole("button", {name:/溫習生字.*到期 1 張/});
+    await jump.click();
+    assert.equal(await page.evaluate(() => document.activeElement.id), "review-words");
     await page.getByRole("button", { name: "揭曉意思" }).click();
     await page.getByRole("button", { name: "再來", exact: true }).click();
     await page.getByText(/今次溫完 1 張/).waitFor();
+    assert.equal(await jump.count(), 0);
     const afterGrade = await saved(page);
     assert.equal(afterGrade.cards["fee-noun"].reps, 1);
     const delay = Date.parse(afterGrade.cards["fee-noun"].due) - await page.evaluate(() => Date.now());

@@ -1,4 +1,5 @@
 import { keywordHits, shadowKeywords } from "./speech-match.mjs";
+import { retryKey } from "./rounds.mjs";
 import { useListening } from "./listening";
 import { wordAudio } from "./word-audio";
 import { StarterListening, TransferPractice } from "./learning-steps";
@@ -255,8 +256,9 @@ function Player({ lesson }: { lesson: Lesson }) {
             key={sub}
             item={lesson.quiz[sub]}
             lesson={lesson}
-            onScore={() => setQuizScore((n) => n + 1)}
-            onAnswered={() => {
+            onResult={(correct) => {
+              useStore.getState().recordQuiz(retryKey(lesson.id, sub, lesson.quiz[sub]), correct);
+              if (correct) setQuizScore(n => n + 1);
               setQuizAnswered((n) => n + 1);
               setAnsweredAt(sub);
             }}
@@ -660,18 +662,16 @@ function RoleBeat({
   );
 }
 
-function QuizStep({
+export function QuizStep({
   item,
   lesson,
-  onScore,
-  onAnswered,
+  onResult,
   onNext,
   onSkip,
 }: {
   item: QuizItem;
   lesson: Lesson;
-  onScore: () => void;
-  onAnswered: () => void;
+  onResult: (correct: boolean) => void;
   onNext: () => void;
   onSkip: () => void;
 }) {
@@ -706,8 +706,7 @@ function QuizStep({
         explain={explain}
         onResult={(ok) => {
           setAnswered(true);
-          onAnswered();
-          if (ok) onScore();
+          onResult(ok);
         }}
         onSkip={() => { audio.reset(); onSkip(); }}
         onNext={() => { audio.reset(); onNext(); }}

@@ -29,6 +29,32 @@ function bad(message) {
   return err;
 }
 
+// Additive practice records. A malformed optional row must not break a valid
+// profile or overwrite the rest of the learner's progress during migration.
+function practiceRecords(profile) {
+  const day = value => typeof value === "string" && value.length === 10 && validDate(value);
+  const retries = {};
+  for (const [key, row] of Object.entries(profile.retries ?? {})) {
+    if (/^[FJRTDW]\d{1,2}\.\d{1,2}\.[0-9a-z]{1,7}$/.test(key) && day(row?.due) && [0, 1].includes(row.step)) {
+      retries[key] = { due: row.due, step: row.step };
+    }
+  }
+  const missions = {};
+  for (const id of ["cafe", "travel", "work"]) {
+    const row = profile.missions?.[id];
+    if (!day(row?.date) || !["help", "guided", "solo"].includes(row.outcome)) continue;
+    const clean = { date: row.date, outcome: row.outcome };
+    if (row.outcome === "solo") clean.solo = row.date;
+    else if (day(row.solo) && row.solo < row.date) clean.solo = row.solo;
+    if (clean.solo && day(row.retained) && row.retained <= clean.solo) clean.retained = row.retained;
+    missions[id] = clean;
+  }
+  return {
+    ...(Object.keys(retries).length ? { retries } : {}),
+    ...(Object.keys(missions).length ? { missions } : {}),
+  };
+}
+
 function normalizeProfile(profile) {
   if (profile == null) return null;
   if (typeof profile !== "object" || Array.isArray(profile)) throw bad("進度格式唔啱。");
@@ -46,6 +72,7 @@ function normalizeProfile(profile) {
     })) starterScores[id] = { listen: score.listen, read: score.read };
   }
   return {
+    ...practiceRecords(profile),
     ...(Object.keys(starterScores).length ? { starterScores } : {}),
     name: profile.name,
     goal: GOALS.has(profile.goal) ? profile.goal : FALLBACK_GOAL,
