@@ -79,6 +79,10 @@ jobs:
           EQ_SHOTS: daily-shots
       - name: Listening, reading, speech matching and skipped scores
         run: node e2e/learning-quality.mjs
+      - name: Lesson milestones, word sheets and direct continuation
+        run: node e2e/journey.mjs
+      - name: Blind listening and field trial records
+        run: node e2e/trial.mjs
       - name: Beginner path, unobstructed lesson labels and keyboard controls
         run: node e2e/path-layout.mjs
       - name: Mistake review and weekly conversations across Macau dates

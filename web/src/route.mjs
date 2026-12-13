@@ -17,6 +17,8 @@ export function parseRoute(hash) {
   const path = (String(hash || "").replace(/^#/, "") || "/").split("?")[0];
   if (path === "/" || path === "") return { name: "path" };
   if (path === "/onboarding") return { name: "onboarding" };
+  const trial = path.match(/^\/trial(?:\/(study|listen|device|practice))?$/);
+  if (trial) return { name: "trial", section: trial[1] };
   if (path === "/review") return { name: "review" };
   const studio = path.match(/^\/review\/studio(?:\/([a-z]+))?$/);
   if (studio) return { name: "review", round: "studio", pair: studio[1] };

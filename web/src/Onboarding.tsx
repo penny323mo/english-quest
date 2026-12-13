@@ -89,6 +89,7 @@ export function Onboarding() {
         </>
       )}
       {isTrial && step === 0 && <a className="back" href="./listen.html">幫手盲聽錄音</a>}
+      {isTrial && step === 0 && <a className="back" href="#/trial">試學記錄</a>}
       <a className="back" href="#/attributions">出處同授權</a>
     </section>
   );

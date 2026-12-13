@@ -1,6 +1,8 @@
+import { WordButton } from "./WordSheet";
 import { CheckLink } from "./SoundCheck";
+import { Journey } from "./Milestones";
 import { beginnerLesson } from "./unlock.mjs";
-import { wordAudio } from "./word-audio";
+import { wordAudio, wordPronunciation } from "./word-audio";
 import { OfflinePack } from "./offline-pack";
 import { isTrial } from "./course-worker";
 import { PracticeHub, PracticeLink } from "./PracticeRounds";
@@ -145,6 +147,7 @@ export function PathHome() {
           <img className="mascot" src={asset("assets/art/mascot-wave.webp")} alt="小燈" width={72} height={72} />
         </div>
         <p className="fine">{done} / {SHIPPED.length} 課完成</p>
+        <Journey current={resumeOpen ? started : recommended} />
         {resumeOpen && lessonCursor && resumeLesson ? (
           <div className="resume-banner">
             <p>未完成：{resumeLesson.titleYue}。停喺{BEAT_LABELS[lessonCursor.atHook ? 0 : lessonCursor.beat]}。</p>
@@ -174,6 +177,7 @@ export function PathHome() {
           </div>
         ) : focus && recommended && (
           <div className="today-line" data-today={recommended}>
+            <img className="today-scene" alt="" src={asset(focus.hero)} />
             <div className="today-meta">
               <span>今日練習 · {recommended}</span>
               <span>{focus.cefr}</span>
@@ -204,9 +208,13 @@ export function PathHome() {
         </div>
         <PracticeLink />
       </header>
-      {pathData.units.map((unit) => (
-        <section key={unit.id} className="unit band">
-          <h2>{unit.title}</h2>
+      {pathData.units.map((unit) => {
+        const available = unit.lessons.filter(entry => !entry.soon && lessonById[entry.id]);
+        const count = available.filter(entry => progress[entry.id]).length;
+        return <details key={unit.id} className="unit band" id={"stage-" + unit.id}
+          open={available.some(entry => entry.id === recommended || entry.id === started ||
+            (!progress[entry.id] && isLessonOpen(entry.id, profile.goal, progress, started)))}>
+          <summary><h2>{unit.title}</h2><span>{count} / {available.length}</span></summary>
           <p className="lede">{unit.blurb}</p>
           <div className="path-rail">
             {unit.lessons.map((entry, index) => {
@@ -263,8 +271,8 @@ export function PathHome() {
               );
             })}
           </div>
-        </section>
-      ))}
+        </details>;
+      })}
     </section>
   );
 }
@@ -332,7 +340,7 @@ export function Review() {
         <>
           <p className="fine">{index + 1} / {due.length}</p>
           <h2 lang="en">{item.lemma}</h2>
-          <p className="ipa">{show ? item.ipa : " "}</p>
+          <p className="ipa">{show ? wordPronunciation(item) : " "}</p>
           <Syllables id={item.id} hidden={!show} />
           <div className="row-btns">
             <button className="btn quiet" type="button" onClick={() => playAsset(wordAudio[item.id].audio)}>聽單字</button>
@@ -386,20 +394,20 @@ export function Words() {
       <input className="field" value={q} placeholder="搜尋英文、粵語、音標" onChange={(e) => setQ(e.target.value)} />
       <div className="card-list">
         {items.map((item) => (
-          <a key={item.id} className="word-row" href={`#/word/${item.id}`}>
+          <WordButton key={item.id} className="word-row" id={item.id}>
             <span>
               <strong lang="en">{item.lemma}</strong>
               <em className="fine"> {item.glossYue}</em>
             </span>
-            <span className="ipa">{item.ipa}</span>
-          </a>
+            <span className="ipa">{wordPronunciation(item)}</span>
+          </WordButton>
         ))}
       </div>
     </section>
   );
 }
 
-export function WordDetail({ id }: { id: string }) {
+export function WordDetail({ id, embedded }: { id: string; embedded?: boolean }) {
   const item = lexById[id];
   const profile = useStore((s) => s.profile);
   const jyutping = profile?.jyutping;
@@ -414,10 +422,10 @@ export function WordDetail({ id }: { id: string }) {
   }
   return (
     <section className="screen plain stack">
-      <a className="back" href="#/words">返生字</a>
+      {!embedded && <a className="back" href="#/words">返生字</a>}
       <p className="eyebrow">{learnerEyebrow(item)}</p>
       <h1 lang="en">{item.lemma}</h1>
-      <p className="ipa">{item.ipa}</p>
+      <p className="ipa">{wordPronunciation(item)}</p>
       <Syllables id={item.id} />
       <div className="row-btns">
         <button className="btn quiet" type="button" onClick={() => playAsset(wordAudio[item.id].audio)}>聽單字</button>
@@ -450,7 +458,7 @@ export function WordDetail({ id }: { id: string }) {
           {item.related.map((relatedId) => {
             const related = lexById[relatedId];
             if (!related) return null;
-            return <a key={relatedId} href={`#/word/${relatedId}`} lang="en"> {related.lemma}</a>;
+            return <WordButton key={relatedId} id={relatedId} className="word-chip"><span lang="en">{related.lemma}</span></WordButton>;
           })}
         </p>
       )}
@@ -461,7 +469,7 @@ export function WordDetail({ id }: { id: string }) {
       {item.collocations.length > 0 && (
         <p className="fine" lang="en">搭配：{item.collocations.join(" · ")}</p>
       )}
-      <p className="fine">{item.stress === 0 ? "弱讀，冇重音。" : `重音喺第 ${item.stress} 個音節。`}來源：{item.sources.join("、")}。核對 {item.verified_at}。</p>
+      <p className="fine">{item.stress === 0 ? "句中弱讀，冇重音。" : `重音喺第 ${item.stress} 個音節。`}來源：{item.sources.join("、")}。核對 {item.verified_at}。</p>
     </section>
   );
 }
@@ -479,6 +487,7 @@ export function Profile() {
       <p className="kicker">連續 {profile.streak} 日 · {profile.xp} XP · {done} / {SHIPPED.length} 課</p>
       <p className="note">連續日數只係記低你有嚟。斷咗就由 1 再數，唔會扣你已經攞到嘅 XP。冇紅心。聽日再嚟都得。</p>
       <a className="btn block" href="#/settings">設定</a>
+      {isTrial && <a className="btn ghost" href="#/trial">試學記錄</a>}
       <PracticeAgain />
       <a className="btn ghost block" href="#/attributions">出處同授權</a>
     </section>
@@ -551,6 +560,7 @@ export function Settings() {
       <a className="back" href="#/profile">返我</a>
       <h1>設定</h1>
       {isTrial && <a href="./listen.html">幫手盲聽錄音</a>}
+      {isTrial && <a href="#/trial">試學記錄</a>}
       <OfflinePack />
       <label className="stack">
         <span>名字</span>

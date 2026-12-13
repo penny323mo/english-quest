@@ -8,6 +8,7 @@ import { hydrate, retryHydrate, useStore } from "./store";
 import type { Route } from "./types";
 
 const Shell = lazy(() => import("./shell"));
+const Trial = lazy(() => import("./Trial"));
 
 function useRoute(): Route {
   const [hash, setHash] = useState(() => location.hash || "#/");
@@ -48,6 +49,7 @@ export function App() {
   useEffect(() => {
     const titles: Record<string, string> = {
       path: "路徑",
+      trial: "試學記錄",
       onboarding: "開始",
       lesson: "課堂",
       review: "練習",
@@ -78,6 +80,12 @@ export function App() {
         </div>
       </div>
     );
+  }
+
+  if (route.name === "trial") {
+    return <div className="stage"><Suspense fallback={<Splash />}>
+      <Trial key={route.section} section={route.section} />
+    </Suspense></div>;
   }
 
   const showOnboarding = (!profile && route.name !== "attributions") || route.name === "onboarding";

@@ -454,6 +454,12 @@ async function runBrowser(browserType) {
       await page.getByRole("navigation", { name: "主要" }).getByRole("link", { name: "練習" }).click();
       await page.getByRole("heading", { name: "本週情境挑戰" }).waitFor();
       log(browserName, "offline listening page, recording and return to course passed");
+      await page.goto(origin + "?trial=1#/trial/listen");
+      await page.getByRole("button", { name: "播放錄音" }).click();
+      await page.getByText("已播完，可以記低答案。", { exact: true }).waitFor();
+      await page.getByRole("link", { name: "返去試玩課堂" }).click();
+      await page.getByRole("navigation", { name: "主要" }).getByRole("link", { name: "練習" }).click();
+      log(browserName, "offline field trial and full blind clip passed");
 
       await page.getByRole("link", {name:/聽講練習室/}).click();
       await page.getByRole("heading", {name:"聽講練習室"}).waitFor();

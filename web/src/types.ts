@@ -180,6 +180,7 @@ export type PathFile = {
 
 export type Route =
   | { name: "path" }
+  | { name: "trial"; section?: string }
   | { name: "onboarding" }
   | { name: "lesson"; id: string }
   | { name: "review"; round?: string; pair?: string }

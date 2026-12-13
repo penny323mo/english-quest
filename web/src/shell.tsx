@@ -1,3 +1,4 @@
+import { WordSheet } from "./WordSheet";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { preloadArt } from "./art";
 import { lessons, asset } from "./data";
@@ -57,7 +58,7 @@ export default function Shell({ route }: { route: Route }) {
         <p>裝置未能讀出你個名。錄音用 Alex 做示範，你可以用自己個名答。</p>
         <button className="btn quiet" onClick={() => setNameDemo(false)}>知道</button>
       </aside>}
-      {body}
+      <WordSheet detail={id => <WordDetail key={id} id={id} embedded />}>{body}</WordSheet>
       {tabbed && profile && <Tabs route={route} />}
     </div>
   );

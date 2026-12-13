@@ -1,0 +1,19 @@
+.trial { gap: 16px; }
+.trial progress { accent-color: var(--teal-deep); width: 100%; height: 10px; }
+.trial h1, .trial h2 { font-family: var(--sans); font-weight: 750; }
+.trial h1 { font-size: 1.75rem; }
+.trial h2 { font-size: 1.14rem; }
+.trial .eyebrow, .trial-meta { color: #225b64; font-weight: 700; letter-spacing: .02em; }
+.trial-paper { background: white; border-radius: 20px; border: 1px solid #c9dedd; box-shadow: 0 3px #c9dedd; padding: 16px; }
+.trial .trial-paper { gap: 16px; }
+.trial .field { display:block; margin: 5px 0 0; padding: 10px; font: inherit; border-color: #7c929b; }
+.trial textarea { resize: vertical; }
+.trial label { font-size: 1rem; font-weight: 600; min-width: 0; }
+.trial label .field { font-weight: 400; }
+.trial .row-btns .trial-choice { flex: 1 1 100px; min-width: 0; }
+.trial-link { display: flex; text-decoration: none; }
+.trial-link span { font: bold 1rem/2.25rem var(--sans); color: #115f58; background: #d7f6ed; text-align: center; min-width: 2.25rem; height: 2.25rem; border-radius: 50%; }
+.trial-link p { margin-top: 5px; font-size: 1rem; }
+.trial button.back { background: none; border: 0; text-decoration: underline; }
+.trial [role="alert"] { color: #862c20; background: #fff2e9; padding: 12px; }
+.trial > * { flex-shrink: 0; }

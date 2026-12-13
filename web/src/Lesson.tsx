@@ -1,7 +1,9 @@
+import { WordButton } from "./WordSheet";
 import { keywordHits, shadowKeywords } from "./speech-match.mjs";
 import { retryKey } from "./rounds.mjs";
 import { useListening } from "./listening";
-import { wordAudio } from "./word-audio";
+import { wordAudio, wordPronunciation } from "./word-audio";
+import { Milestone } from "./Milestones";
 import { StarterListening, TransferPractice } from "./learning-steps";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Mouth, mouthsFor } from "./components/Mouth";
@@ -118,6 +120,7 @@ function Player({ lesson }: { lesson: Lesson }) {
   const complete = useStore((s) => s.completeLesson);
   const heroProfile = useStore((s) => s.profile);
   const heroProgress = useStore((s) => s.progress);
+  const [repeat] = useState(() => !!heroProgress[lesson.id]);
   const saved = useRef(false);
   const sheetRef = useRef<HTMLDivElement>(null);
 
@@ -125,6 +128,15 @@ function Player({ lesson }: { lesson: Lesson }) {
     stopAudio();
     sheetRef.current?.scrollTo(0, 0);
   }, [beat, sub]);
+
+  // Keep the scroll container and its focus context across lesson steps.
+  useEffect(() => {
+    if (!beat || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const entry = sheetRef.current?.animate?.([
+      { opacity: .65, transform: "translateY(9px)" }, { opacity: 1, transform: "none" },
+    ], { duration: 200, easing: "ease-out" });
+    return () => entry?.cancel();
+  }, [beat]);
 
   useEffect(() => {
     if (gate !== "play") return;
@@ -267,7 +279,7 @@ function Player({ lesson }: { lesson: Lesson }) {
           />
         )}
         {gate === "play" && beat === 9 && <Sound lesson={lesson} onNext={advance} />}
-        {gate === "play" && beat === 10 && <Recap lesson={lesson} score={quizScore} answered={quizAnswered} onNext={advance} />}
+        {gate === "play" && beat === 10 && <Recap lesson={lesson} score={quizScore} answered={quizAnswered} repeat={repeat} onNext={advance} />}
         {gate === "play" && beat === 11 && <NextBeat lesson={lesson} />}
       </div>
     </div>
@@ -734,11 +746,11 @@ function Sound({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
           <div className="pair" key={`${pair.a}-${pair.b}`}>
             <button className="choice" type="button" onClick={() => playAsset(wordAudio[a.id].audio)}>
               <span lang="en">{a.lemma}</span>
-              <span className="ipa">{a.ipa}</span>
+              <span className="ipa">{wordPronunciation(a)}</span>
             </button>
             <button className="choice" type="button" onClick={() => playAsset(wordAudio[b.id].audio)}>
               <span lang="en">{b.lemma}</span>
-              <span className="ipa">{b.ipa}</span>
+              <span className="ipa">{wordPronunciation(b)}</span>
             </button>
           </div>
         );
@@ -759,19 +771,23 @@ function Sound({ lesson, onNext }: { lesson: Lesson; onNext: () => void }) {
   );
 }
 
-function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: number; answered: number; onNext: () => void }) {
+function Recap({ lesson, score, answered, repeat, onNext }: { lesson: Lesson; score: number; answered: number; repeat: boolean; onNext: () => void }) {
   const profile = useStore((s) => s.profile);
+  const progress = useStore(s => s.progress);
+  const next = nextLessonAfter(lesson, profile?.goal, progress, profile?.level, profile?.soundCheck?.scores);
   useEffect(() => {
     playSfx("complete");
   }, []);
   const tally = quizRecapLine(score, lesson.quiz.length, answered);
   return (
     <>
-      <div className="confetti" aria-hidden="true">
-        <span /><span /><span /><span /><span />
-      </div>
-      <img className="mascot cheer" src={asset("assets/art/mascot-cheer.webp")} alt="小燈" width={96} height={96} />
-      <p className="who">搞掂</p>
+      <Milestone id={lesson.id} repeat={repeat} />
+      {next && profile && !progress[next.id] && isLessonOpen(next.id, profile.goal, progress) &&
+        <a className="btn block onward" href={"#/lesson/" + next.id}>
+          <img src={asset(next.hero)} alt="" width={50} height={50} />
+          <span>直接開始 {next.id}<strong>{next.titleYue}</strong></span>
+          <span aria-hidden="true">›</span>
+        </a>}
       <p className="fine">今課練習目標</p>
       <h2>{lesson.canDoYue}</h2>
       <p className="note">完成課堂流程唔代表口語同發音已達標。可以再唔睇提示講一次，確認自己熟唔熟。</p>
@@ -787,10 +803,10 @@ function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: num
           const item = lexById[id];
           if (!item) return null;
           return (
-            <a key={id} className="word-row" href={`#/word/${id}`}>
+            <WordButton key={id} className="word-row" id={id}>
               <span lang="en">{item.lemma}</span>
-              <span className="ipa">{item.ipa}</span>
-            </a>
+              <span className="ipa">{wordPronunciation(item)}</span>
+            </WordButton>
           );
         })}
       </div>

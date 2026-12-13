@@ -1,4 +1,5 @@
-import { wordAudio } from "./word-audio";
+import { WordButton } from "./WordSheet";
+import { wordAudio, wordPronunciation } from "./word-audio";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Rating, type Grade } from "ts-fsrs";
 import { asset, deckById, decks, lexById } from "./data";
@@ -222,7 +223,7 @@ function WordCard({
           </div>
           <div className="word-sound">
             <StressChips item={item} />
-            <span className="ipa">{item.ipa}</span>
+            <span className="ipa">{wordPronunciation(item)}</span>
             <button className="word-play" type="button" aria-label={`聽單字 ${item.lemma}`} onClick={() => playAsset(wordAudio[item.id].audio)}>▶</button>
             <button className="word-play slow" type="button" aria-label={`慢速單字 ${item.lemma}`} onClick={() => playAsset(wordAudio[item.id].audioSlow)}>▶ 慢速</button>
           </div>
@@ -269,7 +270,7 @@ function WordCard({
                   {item.related.map((id) => {
                     const related = lexById[id];
                     if (!related) return null;
-                    return <a key={id} className="word-chip" href={`#/word/${id}`} lang="en">{related.lemma}</a>;
+                    return <WordButton key={id} id={id} className="word-chip"><span lang="en">{related.lemma}</span></WordButton>;
                   })}
                 </div>
               )}
