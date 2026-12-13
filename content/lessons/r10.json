@@ -65,7 +65,8 @@
       "audio": "assets/audio/lines/r10-l3.mp3",
       "audioSlow": "assets/audio/lines/r10-l3-slow.mp3",
       "say": "Iced, please. I'd like the small size.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r10-l4",
@@ -83,12 +84,13 @@
       "id": "r10-l5",
       "speaker": "cleo",
       "speakerLabel": "Cleo",
-      "text": "Yes, oat milk, please. The name is Cleo.",
-      "glossYue": "好，燕麥奶唔該。個名係 Cleo。",
+      "text": "Yes, oat milk, please. My name is Cleo.",
+      "glossYue": "好，燕麥奶唔該。我叫 Cleo。",
       "audio": "assets/audio/lines/r10-l5.mp3",
       "audioSlow": "assets/audio/lines/r10-l5-slow.mp3",
-      "say": "Yes, oat milk, please. The name is Cleo.",
-      "hideGloss": false
+      "say": "Yes, oat milk, please. My name is Cleo.",
+      "hideGloss": false,
+      "kokoroSpeaker": 3
     },
     {
       "id": "r10-l6",
@@ -202,7 +204,7 @@
       "type": "choice",
       "promptYue": "Mira 問你要唔要燕麥奶。你點答？",
       "choices": [
-        "Yes, oat milk, please. The name is Cleo.",
+        "Yes, oat milk, please. My name is Cleo.",
         "Iced, please. I'd like the small size.",
         "To go, please. Keep the small size for me, thanks."
       ],
@@ -254,7 +256,7 @@
         "line": "Would you like oat milk in the iced latte?",
         "audio": "assets/audio/lines/r10-l4.mp3",
         "audioSlow": "assets/audio/lines/r10-l4-slow.mp3",
-        "expect": "Yes, oat milk, please. The name is Cleo.",
+        "expect": "Yes, oat milk, please. My name is Cleo.",
         "keywords": [
           "oat",
           "name"

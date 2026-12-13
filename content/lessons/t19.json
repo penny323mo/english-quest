@@ -89,8 +89,9 @@
       "glossYue": "樓上有間靜啲嘅房，遠離走廊。",
       "audio": "assets/audio/lines/t19-l4.mp3",
       "audioSlow": "assets/audio/lines/t19-l4-slow.mp3",
-      "say": "There's a quieter room upstairs, away from the hallway.",
-      "hideGloss": false
+      "say": "There's [[ə]] quieter room upstairs, away from the hallway.",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t19-l5",
@@ -129,12 +130,13 @@
       "id": "t19-l8",
       "speaker": "kim",
       "speakerLabel": "Kim",
-      "text": "Maintenance finishes at noon, and we'll keep the harbour room for you.",
-      "glossYue": "維修中午完成，我哋會幫你留住嗰間海景房。",
+      "text": "Maintenance ends at noon. We will keep the harbour room for you.",
+      "glossYue": "維修中午完成。我哋會幫你留住嗰間海景房。",
       "audio": "assets/audio/lines/t19-l8.mp3",
       "audioSlow": "assets/audio/lines/t19-l8-slow.mp3",
-      "say": "Maintenance finishes at noon, and we'll keep the harbour room for you.",
-      "hideGloss": false
+      "say": "Maintenance ends at noon. We will keep the harbour room for you.",
+      "hideGloss": false,
+      "kokoroSpeaker": 3
     }
   ],
   "roleplay": {
@@ -269,29 +271,31 @@
       "promptYue": "排好呢句。",
       "tokens": [
         "Maintenance",
-        "will",
-        "finish",
+        "ends",
         "at",
-        "noon,",
-        "and",
+        "noon.",
+        "We",
+        "will",
+        "keep",
         "the",
         "harbour",
         "room",
-        "stays",
-        "held."
+        "for",
+        "you."
       ],
       "answer": [
         "Maintenance",
-        "will",
-        "finish",
+        "ends",
         "at",
-        "noon,",
-        "and",
+        "noon.",
+        "We",
+        "will",
+        "keep",
         "the",
         "harbour",
         "room",
-        "stays",
-        "held."
+        "for",
+        "you."
       ]
     }
   ],

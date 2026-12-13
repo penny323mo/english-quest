@@ -78,7 +78,7 @@ test("price, time, food and negation checks bind the actual lessons to the new t
     assert.ok(pairs[file], key);
   }
   for (const [file, pair] of Object.entries(pairs)) {
-    const match = file.match(/^assets\/audio\/lines\/([a-z]+\d+)-[lm]\d+\.mp3$/);
+    const match = file.match(/^assets\/audio\/lines\/([a-z]+\d+)-[lma]\d+\.mp3$/);
     if (!match) continue;
     const lesson = read("content/lessons/" + match[1] + ".json");
     const line = lesson.dialogue.find(turn => turn.audio === file);
@@ -106,4 +106,40 @@ test("the delivery question and checkout exchange teach usable requests", () => 
   for (const row of [office, total, ...total.examples, ...total.miniDialogue]) {
     assert.equal(pairs[row.audio]?.text, caption(row), row.audio);
   }
+});
+
+test("the address, flight and telephone examples model the intended word senses", () => {
+  const { pairs } = read("release-evidence/context-audio.json");
+  for (const key of ["lines/f1-l1", "lines/f3-l1", "lines/f5-l2", "lines/t1-m1", "words/from-prep",
+    "words/tourist-noun-ex2", "words/tourist-noun-md1", "words/hong-kong-noun-ex2",
+    "words/hong-kong-noun-ex3", "words/hong-kong-noun-md1", "words/destination-noun-ex3"]) {
+    const pair = pairs["assets/audio/" + key + ".mp3"];
+    assert.ok(pair, key);
+    if (key !== "lines/f1-l1" && key !== "lines/f3-l1") assert.match(pair.text, /Hong Kong/);
+  }
+  const f5 = read("content/lessons/f5.json");
+  const from = f5.dialogue.find(line => line.id === "f5-l2");
+  assert.equal(from.text, f5.shadow.hint);
+  assert.match(from.say, /Hong Kong.*\[\[lˈɪv\]\]/);
+  assert.ok(f5.roleplay.turns.some(t => t.expect === from.text && t.modelAudio === from.audio && t.modelSlow === from.audioSlow));
+  const call = lex.find(card => card.id === "transfer-verb").examples[2];
+  assert.match(call.en, /transfer my call to the front desk/);
+  assert.match(call.yue, /電話.*前台/);
+  assert.match(call.say, /tɹænsfˈɜːɹ/);
+  const shift = lex.find(card => card.id === "cover-my-shift-phrase").miniDialogue;
+  assert.ok(shift.every(t => /Monday morning/.test(t.en)));
+  assert.match(shift[1].en, /cover your shift/);
+});
+
+test("the hotel and buffet exercises practise the same sentence the learner hears", () => {
+  const hotel = read("content/lessons/t19.json");
+  const order = hotel.build.find(q => q.type === "order" && q.tokens.includes("Maintenance"));
+  const room = hotel.dialogue.find(line => line.id === "t19-l8");
+  assert.equal(order.answer.join(" "), room.text);
+  const meal = read("content/lessons/r15.json");
+  const fill = meal.chunks.find(q => q.answer === "buffet");
+  const buffet = meal.dialogue.find(line => line.id === "r15-l2");
+  assert.equal(fill.pattern.replace("___", fill.answer), buffet.text);
+  assert.equal(fill.example, buffet.text);
+  assert.equal(fill.glossYue, buffet.glossYue);
 });

@@ -87,11 +87,17 @@ def say_number(n: int) -> str:
 
 def norm(text: str) -> list[str]:
     t = text.lower().replace("’", "'").replace("{{learner}}", "learner").replace("{{learner-spell}}", "learner")
-    t = re.sub(r"\$(\d+)\.00\b", r"\1 dollars", t)
-    t = re.sub(r"\$(\d+)\.(\d\d)\b", r"\1 dollars \2", t)
-    t = re.sub(r"\$(\d+)", r"\1 dollars", t)
+    # A recogniser may write "$18,000". Expanding the currency first loses the thousands.
+    t = re.sub(r"\b\d{1,3}(?:,\d{3})+\b", lambda m: m.group().replace(",", ""), t)
+    t = re.sub(r"\bwi[- ]fi\b", "wifi", t)
+
+    def price(match):
+        amount, cents = match.groups()
+        unit = "dollar" if int(amount) == 1 else "dollars"
+        return f"{amount} {unit}" + (f" {cents}" if cents and cents != "00" else "")
+
+    t = re.sub(r"\$(\d+)(?:\.(\d{2})\b)?", price, t)
     t = re.sub(r"(\d+)%", r"\1 percent", t)
-    t = re.sub(r"(\d),(\d{3})", r"\1\2", t)
     t = re.sub(r"(\d+)(st|nd|rd|th)\b", r"\1", t)
     t = re.sub(r"(\d+):(\d\d)", lambda m: m.group(1) + ("" if m.group(2) == "00" else " " + m.group(2)), t)
     t = re.sub(r"\d+", lambda m: " " + say_number(int(m.group(0))) + " ", t)

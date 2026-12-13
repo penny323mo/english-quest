@@ -7,7 +7,8 @@
     "glossYue": "你好。我哋由一個慢呼吸開始。",
     "audio": "assets/audio/lines/f1-l1.mp3",
     "audioSlow": "assets/audio/lines/f1-l1-slow.mp3",
-    "say": "Hello. Let's begin with a slow breath."
+    "say": "Hello. Let's begin with [[ə]] slow breath.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "f1-l2",
@@ -49,7 +50,8 @@
     "glossYue": "放鬆。再講一次，慢慢嚟。",
     "audio": "assets/audio/lines/f1-l5.mp3",
     "audioSlow": "assets/audio/lines/f1-l5-slow.mp3",
-    "say": "Relax. Say it again, nice and slow."
+    "say": "Relax. Say it again, nice and slow.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "f2-l1",
@@ -109,7 +111,8 @@
     "glossYue": "你好。呢個幾多錢？",
     "audio": "assets/audio/lines/f3-l1.mp3",
     "audioSlow": "assets/audio/lines/f3-l1-slow.mp3",
-    "say": "Hello there. How much is this?"
+    "say": "Hello there. How much is this?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "f3-l2",
@@ -993,7 +996,8 @@
     "glossYue": "我飛去香港。",
     "audio": "assets/audio/lines/t1-m1.mp3",
     "audioSlow": "assets/audio/lines/t1-m1-slow.mp3",
-    "say": "I'm flying to Hong Kong."
+    "say": "I'm flying to Hong Kong.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t1-m2",
@@ -1290,7 +1294,8 @@
     "glossYue": "個醬好辣。",
     "audio": "assets/audio/lines/r3-a2.mp3",
     "audioSlow": "assets/audio/lines/r3-a2-slow.mp3",
-    "say": "The sauce is spicy."
+    "say": "The sauce is spicy.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r3-m1",
@@ -2270,7 +2275,8 @@
     "glossYue": "可唔可以再講個期限，同埋開返咪等我哋聽到？",
     "audio": "assets/audio/lines/w3-l3.mp3",
     "audioSlow": "assets/audio/lines/w3-l3-slow.mp3",
-    "say": "Could you expand on the deadline and unmute so we can hear you?"
+    "say": "Could you expand on the deadline and unmute so we can hear you?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "w3-l4",
@@ -2602,7 +2608,8 @@
     "glossYue": "租金係一萬八千蚊，水費包咗。",
     "audio": "assets/audio/lines/d3-l3.mp3",
     "audioSlow": "assets/audio/lines/d3-l3-slow.mp3",
-    "say": "The monthly rent is eighteen thousand dollars, and water is included."
+    "say": "The monthly rent is eighteen thousand dollars, and water is included.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "d3-l4",
@@ -3011,11 +3018,12 @@
     "id": "r6-l2",
     "speaker": "ana",
     "speakerLabel": "Ana",
-    "text": "Mei can have a window seat. The table is for four.",
-    "glossYue": "Mei 可以坐靠窗。張檯坐四個人。",
+    "text": "Yes, we have a window seat. The table is for four.",
+    "glossYue": "有，我哋有靠窗位。張檯坐四個人。",
     "audio": "assets/audio/lines/r6-l2.mp3",
     "audioSlow": "assets/audio/lines/r6-l2-slow.mp3",
-    "say": "Mei can have a window seat. The table is for four."
+    "say": "Yes, we have [[ə]] window seat. The table is for four.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r6-l3",
@@ -3104,11 +3112,12 @@
     "id": "w5-l3",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "The clasp broke last week. Could I get a clear update, please?",
-    "glossYue": "個扣上星期爛咗。可唔可以話我知而家進度？",
+    "text": "The clasp on my bracelet broke last week. Could I get an update, please?",
+    "glossYue": "我條手鏈個扣上星期爛咗。可唔可以話我知而家進度？",
     "audio": "assets/audio/lines/w5-l3.mp3",
     "audioSlow": "assets/audio/lines/w5-l3-slow.mp3",
-    "say": "The clasp broke last week. Could I get a clear update, please?"
+    "say": "The clasp on my bracelet broke last week. Could I get an update, please?",
+    "kokoroSpeaker": 1
   },
   {
     "id": "w5-l4",
@@ -3180,7 +3189,8 @@
     "glossYue": "我來自香港，而家住喺度。",
     "audio": "assets/audio/lines/f5-l2.mp3",
     "audioSlow": "assets/audio/lines/f5-l2-slow.mp3",
-    "say": "I'm from Hong Kong, and I live here now."
+    "say": "I'm from Hong Kong, and I [[lˈɪv]] here now.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "f5-l3",
@@ -4185,7 +4195,8 @@
     "glossYue": "我哋會留住你星期一櫃檯嘅更，我哋希望你快啲好返。",
     "audio": "assets/audio/lines/w7-l8.mp3",
     "audioSlow": "assets/audio/lines/w7-l8-slow.mp3",
-    "say": "We'll keep your Monday shift open at the counter, and we hope you feel better."
+    "say": "We'll keep your Monday shift open at the counter, and we hope you feel better.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t10-l1",
@@ -4467,7 +4478,8 @@
     "glossYue": "戒圈用白K金，定係黃K金更適合呢粒石？",
     "audio": "assets/audio/lines/j14-l3.mp3",
     "audioSlow": "assets/audio/lines/j14-l3-slow.mp3",
-    "say": "Could we use white gold for the band, or is yellow gold better for this stone?"
+    "say": "Could we [[jˈuːz]] white gold for the band, or is yellow gold better for this stone?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j14-l4",
@@ -4552,7 +4564,8 @@
     "glossYue": "要凍。我想要細杯。",
     "audio": "assets/audio/lines/r10-l3.mp3",
     "audioSlow": "assets/audio/lines/r10-l3-slow.mp3",
-    "say": "Iced, please. I'd like the small size."
+    "say": "Iced, please. I'd like the small size.",
+    "kokoroSpeaker": 1
   },
   {
     "id": "r10-l4",
@@ -4569,11 +4582,12 @@
     "id": "r10-l5",
     "speaker": "cleo",
     "speakerLabel": "Cleo",
-    "text": "Yes, oat milk, please. The name is Cleo.",
-    "glossYue": "好，燕麥奶唔該。個名係 Cleo。",
+    "text": "Yes, oat milk, please. My name is Cleo.",
+    "glossYue": "好，燕麥奶唔該。我叫 Cleo。",
     "audio": "assets/audio/lines/r10-l5.mp3",
     "audioSlow": "assets/audio/lines/r10-l5-slow.mp3",
-    "say": "Yes, oat milk, please. The name is Cleo."
+    "say": "Yes, oat milk, please. My name is Cleo.",
+    "kokoroSpeaker": 3
   },
   {
     "id": "r10-l6",
@@ -4916,7 +4930,8 @@
     "glossYue": "無線網絡密碼印喺呢張卡，你可以喺前台攞。",
     "audio": "assets/audio/lines/t12-l6.mp3",
     "audioSlow": "assets/audio/lines/t12-l6-slow.mp3",
-    "say": "The wifi password is printed on this card from the front desk."
+    "say": "The wifi password is printed on this card from the front desk.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t12-l7",
@@ -4946,7 +4961,8 @@
     "glossYue": "櫃員機食咗我張卡。",
     "audio": "assets/audio/lines/d9-l1.mp3",
     "audioSlow": "assets/audio/lines/d9-l1-slow.mp3",
-    "say": "The cash machine kept my card."
+    "say": "The cash machine kept my card.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d9-l2",
@@ -5814,7 +5830,8 @@
     "glossYue": "堂食定係拎走？",
     "audio": "assets/audio/lines/r13-l4.mp3",
     "audioSlow": "assets/audio/lines/r13-l4-slow.mp3",
-    "say": "For here or to go?"
+    "say": "For here or to go?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r13-l5",
@@ -6427,7 +6444,8 @@
     "glossYue": "一克拉。實驗室報告編號刻喺腰上。",
     "audio": "assets/audio/lines/j19-l4.mp3",
     "audioSlow": "assets/audio/lines/j19-l4-slow.mp3",
-    "say": "It's one carat. The lab report number is engraved on the girdle."
+    "say": "It's one carat. The lab report number is engraved on the girdle.",
+    "kokoroSpeaker": 1
   },
   {
     "id": "j19-l5",
@@ -6823,11 +6841,12 @@
     "id": "r15-l2",
     "speaker": "mira",
     "speakerLabel": "Mira",
-    "text": "The buffet is unlimited, but everything is for dine-in only.",
-    "glossYue": "呢度自助餐任食，不過所有嘢都只限堂食。",
+    "text": "The buffet is unlimited, but you have to eat here.",
+    "glossYue": "呢度自助餐任食，不過只限堂食。",
     "audio": "assets/audio/lines/r15-l2.mp3",
     "audioSlow": "assets/audio/lines/r15-l2-slow.mp3",
-    "say": "The buffet is unlimited, but everything is for dine-in only."
+    "say": "The [[bəfˈeɪ]] is unlimited, but you have to eat here.",
+    "kokoroSpeaker": 3
   },
   {
     "id": "r15-l3",
@@ -7521,7 +7540,8 @@
     "glossYue": "樓上有間靜啲嘅房，遠離走廊。",
     "audio": "assets/audio/lines/t19-l4.mp3",
     "audioSlow": "assets/audio/lines/t19-l4-slow.mp3",
-    "say": "There's a quieter room upstairs, away from the hallway."
+    "say": "There's [[ə]] quieter room upstairs, away from the hallway.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t19-l5",
@@ -7557,11 +7577,12 @@
     "id": "t19-l8",
     "speaker": "kim",
     "speakerLabel": "Kim",
-    "text": "Maintenance finishes at noon, and we'll keep the harbour room for you.",
-    "glossYue": "維修中午完成，我哋會幫你留住嗰間海景房。",
+    "text": "Maintenance ends at noon. We will keep the harbour room for you.",
+    "glossYue": "維修中午完成。我哋會幫你留住嗰間海景房。",
     "audio": "assets/audio/lines/t19-l8.mp3",
     "audioSlow": "assets/audio/lines/t19-l8-slow.mp3",
-    "say": "Maintenance finishes at noon, and we'll keep the harbour room for you."
+    "say": "Maintenance ends at noon. We will keep the harbour room for you.",
+    "kokoroSpeaker": 3
   },
   {
     "id": "t20-l1",

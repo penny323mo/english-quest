@@ -102,3 +102,21 @@ test("a failing sentence and a failing word both fail the run", () => {
   assert.equal(r.exit, 1);
   assert.deepEqual(r.json.summary, { total: 2, whisper: 0, parakeet: 0, dictionary: 0, acoustic: 0, waived: 0, failed: 2 });
 });
+
+test("currency grouping is removed before reading the amount and can't hide a wrong price", () => {
+  execFileSync("python3", ["-c", String.raw`
+import sys
+sys.path.insert(0, "scripts")
+from check_audio_asr import norm
+assert norm("$18,000") == norm("eighteen thousand dollars")
+assert norm("$18,000") != norm("$18")
+assert norm("$5,000.00") == norm("five thousand dollars")
+assert norm("$1,200.50") == norm("one thousand two hundred dollars fifty")
+assert norm("$1,200.50") != norm("$1,200.15")
+assert norm("$1") == norm("one dollar")
+assert norm("$1.00") != norm("$100")
+assert norm("five dollars") != norm("five dolls")
+assert norm("Wi-Fi") == norm("wifi") == norm("Wi Fi")
+assert norm("Wi-Fi") != norm("wife")
+`], { cwd: root });
+});

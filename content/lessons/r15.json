@@ -61,12 +61,13 @@
       "id": "r15-l2",
       "speaker": "mira",
       "speakerLabel": "Mira",
-      "text": "The buffet is unlimited, but everything is for dine-in only.",
-      "glossYue": "呢度自助餐任食，不過所有嘢都只限堂食。",
+      "text": "The buffet is unlimited, but you have to eat here.",
+      "glossYue": "呢度自助餐任食，不過只限堂食。",
       "audio": "assets/audio/lines/r15-l2.mp3",
       "audioSlow": "assets/audio/lines/r15-l2-slow.mp3",
-      "say": "The buffet is unlimited, but everything is for dine-in only.",
-      "hideGloss": false
+      "say": "The [[bəfˈeɪ]] is unlimited, but you have to eat here.",
+      "hideGloss": false,
+      "kokoroSpeaker": 3
     },
     {
       "id": "r15-l3",
@@ -146,7 +147,7 @@
       {
         "partner": "Mira",
         "partnerId": "mira",
-        "line": "The buffet is unlimited, but everything is for dine-in only.",
+        "line": "The buffet is unlimited, but you have to eat here.",
         "audio": "assets/audio/lines/r15-l2.mp3",
         "audioSlow": "assets/audio/lines/r15-l2-slow.mp3",
         "expect": "Are soft drinks included, or do I pay for each one?",
@@ -218,9 +219,9 @@
   ],
   "chunks": [
     {
-      "pattern": "Yes. This ___ is for here only.",
-      "example": "The buffet is unlimited, but everything is for dine-in only.",
-      "glossYue": "呢度自助餐任食，不過所有嘢都只限堂食。",
+      "pattern": "The ___ is unlimited, but you have to eat here.",
+      "example": "The buffet is unlimited, but you have to eat here.",
+      "glossYue": "呢度自助餐任食，不過只限堂食。",
       "answer": "buffet",
       "choices": [
         "buffet",

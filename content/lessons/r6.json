@@ -45,12 +45,13 @@
       "id": "r6-l2",
       "speaker": "ana",
       "speakerLabel": "Ana",
-      "text": "Mei can have a window seat. The table is for four.",
-      "glossYue": "Mei 可以坐靠窗。張檯坐四個人。",
+      "text": "Yes, we have a window seat. The table is for four.",
+      "glossYue": "有，我哋有靠窗位。張檯坐四個人。",
       "audio": "assets/audio/lines/r6-l2.mp3",
       "audioSlow": "assets/audio/lines/r6-l2-slow.mp3",
-      "say": "Mei can have a window seat. The table is for four.",
-      "hideGloss": true
+      "say": "Yes, we have [[ə]] window seat. The table is for four.",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r6-l3",
@@ -228,7 +229,7 @@
       {
         "partner": "Ana",
         "partnerId": "ana",
-        "line": "Mei can have a window seat. The table is for four.",
+        "line": "Yes, we have a window seat. The table is for four.",
         "audio": "assets/audio/lines/r6-l2.mp3",
         "audioSlow": "assets/audio/lines/r6-l2-slow.mp3",
         "expect": "Could we change the time and keep the reservation if we arrive later?",

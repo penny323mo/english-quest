@@ -6430,11 +6430,13 @@
           "audioTextSha256": "d082cd66e034c87d2dc5cbb2edede96a4d811f6d3ed5960e8ee659f1afb02cb9"
         },
         {
-          "en": "Yes. You may use fitting room two.",
-          "yue": "得，用二號試身室。",
+          "en": "Yes, you may use the fitting room on the left.",
+          "yue": "得，你可以用左手邊嗰間試身室。",
           "audio": "assets/audio/words/may-verb-md1.mp3",
           "audioSlow": "assets/audio/words/may-verb-md1-slow.mp3",
-          "audioTextSha256": "aae2ea01cb5811764925f7b51d5139e2267bfe722b3a11f1117b991895dfa79e"
+          "audioTextSha256": "012e95a4612de38b6b79a16e0797b6176786a37cdbb9e62c2a2c4ae25419114a",
+          "say": "Yes, you may [[jˈuːz]] the fitting room on the left.",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -24446,8 +24448,9 @@
           "yue": "離開香港之後你最後目的地係邊？",
           "audio": "assets/audio/words/destination-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/destination-noun-ex3-slow.mp3",
-          "say": "What's your final [[ˌdɛstəˈneɪʃən]] after Hong Kong?",
-          "audioTextSha256": "0aa953ff9136bf89804ed91bbbc0a4d079438a699b68890ac11086eecebef243"
+          "say": "What's your final destination after Hong Kong?",
+          "audioTextSha256": "3bb9bd1adaa33a35815f94c2d777c22b404d7d9eeff270cca2b3301c1747af9b",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -28231,7 +28234,9 @@
           "yue": "喺香港餐廳使唔使畀貼士？",
           "audio": "assets/audio/words/tip-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/tip-noun-ex3-slow.mp3",
-          "audioTextSha256": "d70496a71f940c3c497a343084fba61a0f5ccae8bc0d794c1435b29e5af610c3"
+          "audioTextSha256": "09c1f917d2290ee2ca3b780c244551520a0d9c0e3b6653c2255346c94a741fa6",
+          "say": "Do people leave [[ə]] tip in Hong Kong restaurants?",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -28908,7 +28913,7 @@
       ],
       "example": "I will transfer you to her line.",
       "exampleYue": "我會轉駁去佢條線。",
-      "say": "I will [[tɹænsfˈɜ]] you to her line.",
+      "say": "I will [[tɹænsfˈɜːɹ]] you to her line.",
       "variants": [],
       "note": "動詞重音喺第二節 /tɹæns.ˈfɝ/。錄音用 ɜ，因為呢個聲線冇 ɝ。",
       "sources": [
@@ -28919,7 +28924,7 @@
       "senseMismatch": false,
       "cmuLemma": "transfer",
       "phrase": false,
-      "audioSha256": "c1ea93072c957326c720ec5ea62c3ea1f3103355c9ae60336c5dcb880c4a6a52",
+      "audioSha256": "9f0fbdd8072261fa6211bbd8309761416c190b36534177118439d2e9b70d97fd",
       "register": "職場",
       "usageNotes": "動詞重音喺第二節。",
       "pitfallsYue": "",
@@ -28933,8 +28938,9 @@
           "yue": "我會轉駁去佢條線。",
           "audio": "assets/audio/words/transfer-verb.mp3",
           "audioSlow": "assets/audio/words/transfer-verb-slow.mp3",
-          "say": "I will [[tɹænsfˈɜ]] you to her line.",
-          "audioTextSha256": "8b8c81443c98562969b94ff89c9dff78ff4d67bce51455f6d1f606c0b79cabc3"
+          "say": "I will [[tɹænsfˈɜːɹ]] you to her line.",
+          "audioTextSha256": "f432b874ac7731051919fdf8ba3757001a9c568ea3881f72e17ceef66170fe9f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please transfer the call to Mei.",
@@ -28945,12 +28951,13 @@
           "audioTextSha256": "c47a77ae1c8bc6c9a8680f9b25b30a52cb87cee400f98af10efaebd7ad8904e3"
         },
         {
-          "en": "Transfer to the Tsuen Wan line at Admiralty.",
-          "yue": "喺金鐘轉荃灣綫。",
+          "en": "Could you transfer my call to the front desk?",
+          "yue": "可唔可以幫我將電話轉去前台？",
           "audio": "assets/audio/words/transfer-verb-ex3.mp3",
           "audioSlow": "assets/audio/words/transfer-verb-ex3-slow.mp3",
-          "say": "[[tɹænsfˈɜ]] to the Tsuen Wan line at Admiralty.",
-          "audioTextSha256": "89414360c51e3eddde98aee2a19e301c4e8f40cfe7128641fa07344337faeb5a"
+          "say": "Could you [[tɹænsfˈɜːɹ]] my call to the front desk?",
+          "audioTextSha256": "0a3daaa1d9afbfc7b7d78a0c0a3dda94898555c154973cb3bbc7edee39ce620f",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -28959,7 +28966,9 @@
           "yue": "我會轉駁去佢條線。",
           "audio": "assets/audio/words/transfer-verb-md0.mp3",
           "audioSlow": "assets/audio/words/transfer-verb-md0-slow.mp3",
-          "audioTextSha256": "90ade7c217f1108fc364d4615065b4f473a0de87f5e06b95776e3b827e8d0789"
+          "audioTextSha256": "f432b874ac7731051919fdf8ba3757001a9c568ea3881f72e17ceef66170fe9f",
+          "say": "I will [[tɹænsfˈɜːɹ]] you to her line.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please transfer the call to Mei.",
@@ -28968,7 +28977,8 @@
           "audioSlow": "assets/audio/words/transfer-verb-md1-slow.mp3",
           "audioTextSha256": "a59690aaea7ab7d1069dbd830833b3f4b0ef1234e6d05093933efcb99251dc50"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "message-noun",
@@ -36870,7 +36880,8 @@
           "audio": "assets/audio/words/tax-refund-phrase-ex3.mp3",
           "audioSlow": "assets/audio/words/tax-refund-phrase-ex3-slow.mp3",
           "audioTextSha256": "1681278a1634114574f04cd6d1e416a24abc3febdabba6fc6a00f98c136484a1",
-          "say": "There's no tax [[ɹˈiːfʌnd]] in Hong Kong, because there's no sales tax."
+          "say": "There's no tax [[ɹˈiːfʌnd]] in Hong Kong, because there's no sales tax.",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -38132,7 +38143,8 @@
           "audio": "assets/audio/words/stay-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/stay-noun-ex3-slow.mp3",
           "say": "Her stay in [[məkˈaʊ]] lasted ten quiet days with her aunt.",
-          "audioTextSha256": "07e729d251786ec79f1706cb0f34348263ebe63425044b0658bd223a82ca807e"
+          "audioTextSha256": "07e729d251786ec79f1706cb0f34348263ebe63425044b0658bd223a82ca807e",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -43172,7 +43184,7 @@
       "senseMismatch": false,
       "cmuLemma": "from",
       "phrase": false,
-      "audioSha256": "f0c76d0b649c23e6b96e6c54df1650cb5c8049cd64148411187f5d8ffb3de78b",
+      "audioSha256": "40f2446aaf5e9e8091e46ee62557ba32843dcd155d86b4ca375c8b53866fec6f",
       "register": "日常",
       "usageNotes": "from 係講自己來自邊度。",
       "pitfallsYue": "",
@@ -43184,15 +43196,17 @@
           "audio": "assets/audio/words/from-prep.mp3",
           "audioSlow": "assets/audio/words/from-prep-slow.mp3",
           "say": "I am from Hong Kong.",
-          "audioTextSha256": "b7fd69db7fd57f6aa47a3dd2d25c69dc627b1a8d48891831bea1b06363560b56"
+          "audioTextSha256": "b7fd69db7fd57f6aa47a3dd2d25c69dc627b1a8d48891831bea1b06363560b56",
+          "kokoroSpeaker": 0
         },
         {
-          "en": "My colleague is from Macau, but she lives in Sha Tin.",
-          "yue": "我同事係澳門人，不過佢住喺沙田。",
+          "en": "My colleague is from Macau, but she lives in Hong Kong now.",
+          "yue": "我同事來自澳門，不過佢而家住喺香港。",
           "audio": "assets/audio/words/from-prep-ex2.mp3",
           "audioSlow": "assets/audio/words/from-prep-ex2-slow.mp3",
-          "audioTextSha256": "0b9ed9b8ab846a97f69ceb8e43b6d215df8624195faf228ae1e6f61d90972bce",
-          "say": "My colleague is from [[məkˈaʊ]], but she lives in Sha Tin."
+          "audioTextSha256": "5e0994de5e98b76bfbb921d87e29153fad4b1d5213cdd1eb9c19877049de27aa",
+          "say": "My colleague is from [[məkˈaʊ]], but she lives in Hong Kong now.",
+          "kokoroSpeaker": 3
         },
         {
           "en": "The ferry from Macau arrives at six.",
@@ -43200,7 +43214,8 @@
           "audio": "assets/audio/words/from-prep-ex3.mp3",
           "audioSlow": "assets/audio/words/from-prep-ex3-slow.mp3",
           "audioTextSha256": "d96601f226ed5db7db1f9dd88365c6836f2aa2d1b07fdbae7aba1a5c427108de",
-          "say": "The ferry from [[məkˈaʊ]] arrives at six."
+          "say": "The ferry from [[məkˈaʊ]] arrives at six.",
+          "kokoroSpeaker": 3
         }
       ],
       "miniDialogue": [
@@ -43218,7 +43233,8 @@
           "audioSlow": "assets/audio/words/from-prep-md1-slow.mp3",
           "audioTextSha256": "bcfcc1b1e8487256ac0d087df1e49bd4a15304a9fea42472719f3aa48052d92a"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "work-verb",
@@ -43887,8 +43903,9 @@
           "yue": "呢位遊客來自香港。",
           "audio": "assets/audio/words/tourist-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/tourist-noun-ex2-slow.mp3",
-          "say": "The [[ˈtʊɹəst]] is from Hong Kong.",
-          "audioTextSha256": "5b66ee3f9aacdd24dc5884f2fe9b374c7c6e8fc4c085010527b59ad6006f809a"
+          "say": "The tourist is from Hong Kong.",
+          "audioTextSha256": "107e4f9fb42d51ab992031c52d29c956788e4a353c731aa75c7930de3b971d43",
+          "kokoroSpeaker": 0
         },
         {
           "en": "A tourist asked me how to get to the Peak.",
@@ -43912,7 +43929,8 @@
           "yue": "呢位遊客來自香港。",
           "audio": "assets/audio/words/tourist-noun-md1.mp3",
           "audioSlow": "assets/audio/words/tourist-noun-md1-slow.mp3",
-          "audioTextSha256": "107e4f9fb42d51ab992031c52d29c956788e4a353c731aa75c7930de3b971d43"
+          "audioTextSha256": "107e4f9fb42d51ab992031c52d29c956788e4a353c731aa75c7930de3b971d43",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -43975,15 +43993,17 @@
           "audio": "assets/audio/words/macau-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/macau-noun-ex2-slow.mp3",
           "audioTextSha256": "ecabb87ef2f9875d8c610fc731338d0f96d224a2f99e771a1a71815b70fa87c1",
-          "say": "Oh, I grew up in [[məkˈaʊ]] too."
+          "say": "Oh, I grew up in [[məkˈaʊ]] too.",
+          "kokoroSpeaker": 1
         },
         {
-          "en": "The old ferry pier in Macau is where my parents still live.",
-          "yue": "澳門舊碼頭就係我父母仲住嗰度。",
+          "en": "My parents live near the old port in Macau.",
+          "yue": "我父母住喺澳門舊港口附近。",
           "audio": "assets/audio/words/macau-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/macau-noun-ex3-slow.mp3",
-          "say": "The old ferry pier in [[məkˈaʊ]] is where my parents still live.",
-          "audioTextSha256": "fc64fc8ed38a3561494ff26ad9cb26467e4385acf3cb7e65c0b7123a372e8e5f"
+          "say": "My parents [[lˈɪv]] near [[ðˈi]] old port in [[məkˈaʊ]].",
+          "audioTextSha256": "b9bd4aa756523f14c77c12f1f31a71acf11121000e402d13ab6578769b11de69",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -43993,7 +44013,8 @@
           "audio": "assets/audio/words/macau-noun-md0.mp3",
           "audioSlow": "assets/audio/words/macau-noun-md0-slow.mp3",
           "audioTextSha256": "4fb3b2e389a2d79237f75a9fd1e1631e4bde1ed906590ab0ae02f2d649981dd7",
-          "say": "I live in [[məkˈaʊ]] with my family."
+          "say": "I live in [[məkˈaʊ]] with my family.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Oh, I grew up in Macau too.",
@@ -44001,7 +44022,8 @@
           "audio": "assets/audio/words/macau-noun-md1.mp3",
           "audioSlow": "assets/audio/words/macau-noun-md1-slow.mp3",
           "audioTextSha256": "ecabb87ef2f9875d8c610fc731338d0f96d224a2f99e771a1a71815b70fa87c1",
-          "say": "Oh, I grew up in [[məkˈaʊ]] too."
+          "say": "Oh, I grew up in [[məkˈaʊ]] too.",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -44064,16 +44086,18 @@
           "yue": "一位香港遊客需要一部電話。",
           "audio": "assets/audio/words/hong-kong-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/hong-kong-noun-ex2-slow.mp3",
-          "say": "A tourist from Hong Kong needs a phone.",
-          "audioTextSha256": "7f93dab77de441ae0bd8272d13bc79d896301a438fd98f0d519bd8e3382da93f"
+          "say": "[[ə]] tourist from Hong Kong needs [[ə]] phone.",
+          "audioTextSha256": "9dbb9ba92c60263b33581b04bd06323ad6e053de4189e00b8cd0a8bd308b5397",
+          "kokoroSpeaker": 0
         },
         {
           "en": "A teaching post last year brought her family to Hong Kong.",
           "yue": "舊年一份教職令佢一家人搬到香港。",
           "audio": "assets/audio/words/hong-kong-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/hong-kong-noun-ex3-slow.mp3",
-          "say": "A teaching post last year brought her family to Hong Kong.",
-          "audioTextSha256": "64bb5416145913f9b44de81c0393fffeb2fdc4d1b92c2efe28e9f8eef5b95ecd"
+          "say": "[[ə]] teaching post last year brought her family to Hong Kong.",
+          "audioTextSha256": "2e0db4ca01cc7f32f24be5400060c7d92121e77e7f9d3a0fa9a7a658f7f2b5de",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -44091,7 +44115,9 @@
           "yue": "一位香港遊客需要一部電話。",
           "audio": "assets/audio/words/hong-kong-noun-md1.mp3",
           "audioSlow": "assets/audio/words/hong-kong-noun-md1-slow.mp3",
-          "audioTextSha256": "7f93dab77de441ae0bd8272d13bc79d896301a438fd98f0d519bd8e3382da93f"
+          "audioTextSha256": "9dbb9ba92c60263b33581b04bd06323ad6e053de4189e00b8cd0a8bd308b5397",
+          "say": "[[ə]] tourist from Hong Kong needs [[ə]] phone.",
+          "kokoroSpeaker": 1
         }
       ],
       "kokoroSpeaker": 1
@@ -51338,11 +51364,13 @@
           "audioTextSha256": "4ac9940a6177ddd57e0534e90087a3e7f6177616cec2ba2898b0ff6d723377c5"
         },
         {
-          "en": "Mei can cover my shift if the afternoon stays busy.",
-          "yue": "如果下晝仲係咁忙，阿美可以頂我更。",
+          "en": "Yes, I can cover your shift on Monday morning.",
+          "yue": "得，星期一朝早我可以幫你頂更。",
           "audio": "assets/audio/words/cover-my-shift-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/cover-my-shift-phrase-md1-slow.mp3",
-          "audioTextSha256": "1f0ea1e0b2102f744e07e00ab7856297a12e7cee072a75a364016328f74d2d43"
+          "audioTextSha256": "6459f482a2f7aa8564bc129dfb31086cbc204ae9f84cba1a3a2b6dd72a7b508a",
+          "say": "Yes, I [[kən]] cover your shift on Monday morning.",
+          "kokoroSpeaker": 1
         }
       ]
     },

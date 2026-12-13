@@ -8167,6 +8167,784 @@
     "parakeet": "I would like to withdraw some cash here."
    },
    "stretch": 1.3
+  },
+  "assets/audio/lines/d3-l3.mp3": {
+   "text": "The monthly rent is eighteen thousand dollars, and water is included.",
+   "say": "The monthly rent is eighteen thousand dollars, and water is included.",
+   "speaker": 0,
+   "normal": {
+    "previous": "2a8e3ff9734139891e07f67aaa9c76ca2a6b318b52501b0a880ed099e14b2cad",
+    "sha256": "20d7724a40d98e1b92faf8e68bc66da5b22fef6f264c7c8aacfe32a4ef9cd7c3",
+    "whisper": "The monthly rent is $18,000 and water is included.",
+    "parakeet": "The monthly rent is eighteen thousand dollars, and water is included."
+   },
+   "slow": {
+    "previous": "1c5a125f3ceea8f1a8db3afc758b69615434b2ee1d3069852417ac3e35fb321a",
+    "sha256": "9808ba4812650ec2709e75c8b69f47643e59c680f80379d083f38be6228741cd",
+    "whisper": "The monthly rent is $18,000 and water is included.",
+    "parakeet": "The monthly rent is eighteen thousand dollars, and water is included."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/d9-l1.mp3": {
+   "text": "The cash machine kept my card.",
+   "say": "The cash machine kept my card.",
+   "speaker": 5,
+   "normal": {
+    "previous": "838606e3ee77275209a0edc23d0f075a62ecf5842e00a9e2843b50c171cdc0f6",
+    "sha256": "b24d98b960df99c817fbab9273f0a35b43b11e0396d79907276d24a2d70eacac",
+    "whisper": "The cash machine kept my card.",
+    "parakeet": "The cash machine kept my card."
+   },
+   "slow": {
+    "previous": "df59a5a30a13cb042dfc34b634f23aa562be93abe96f7dcb17882b3ee99ef061",
+    "sha256": "d9a808ea8e6d6fd2bff031925759bdb064a2f486692ec56b44e207be8e120905",
+    "whisper": "The cash machine kept my card.",
+    "parakeet": "The cash machine kept my card."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/f1-l1.mp3": {
+   "text": "Hello. Let's begin with a slow breath.",
+   "say": "Hello. Let's begin with [[ə]] slow breath.",
+   "speaker": 0,
+   "normal": {
+    "previous": "b401a1ea88773032c6e8f4bd6e187ac2df620e2b53dcfcb727d89d5fb3b688ce",
+    "sha256": "a72dc0793bbc0fe898ccd8cded1621dd8dd62376e8753bc61bc4d36c5ee077f4",
+    "whisper": "Hello, let's begin with a slow breath.",
+    "parakeet": "Hello, let's begin with a slow breath."
+   },
+   "slow": {
+    "previous": "65576c2f159db6c024cbb00eea3aeee6676eb914e5483170383f12bd8fded31f",
+    "sha256": "93e68e34c81332ba9cea7e28af0ec7ea57dba028e797b30655f049d08d7a1a23",
+    "whisper": "Hello, let's begin with a slow breath.",
+    "parakeet": "Hello, let's begin with a slow breath."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/f1-l5.mp3": {
+   "text": "Relax. Say it again, nice and slow.",
+   "say": "Relax. Say it again, nice and slow.",
+   "speaker": 0,
+   "normal": {
+    "previous": "7d406ba41c75555bc8442409a5caf35c5aa235ca8730228af05c79ba7edd7e83",
+    "sha256": "9a5caa72c4cee32c58c2c46dca4dc307711ff0ad151d63fa38c5b0d2d9fca62e",
+    "whisper": "Relax, say it again, nice and slow.",
+    "parakeet": "Relax, say it again, nice and slow."
+   },
+   "slow": {
+    "previous": "ca553bc7166ab9c09125d29943c7a8e559d9596f63827fcc1eb419ccb176adb9",
+    "sha256": "53784acb1eb378f59e13b745fdd2886304882772bc30b8ab1127d4f3532cef38",
+    "whisper": "Relax, say it again. Nice and slow.",
+    "parakeet": "Relax, say it again, nice and slow."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/f3-l1.mp3": {
+   "text": "Hello there. How much is this?",
+   "say": "Hello there. How much is this?",
+   "speaker": 0,
+   "normal": {
+    "previous": "33f77edc8507be25bd22f9c7650d2bd3e0f4ec5b98531f1e01cae6d584052835",
+    "sha256": "8dfc81b912b10510e04e3d0f28ecbbee311accd417232247da96de37d7163eb5",
+    "whisper": "Hello there, how much is this?",
+    "parakeet": "Hello there, how much is this?"
+   },
+   "slow": {
+    "previous": "8093f42a884f555257a98cc6aa604b80d826d0f7a76b25d1cc63eba7aa0098a6",
+    "sha256": "b5123c5c715027572c54f17a59bda4b4aee1adbe7f2624a63962ecd086f2a6de",
+    "whisper": "Hello there, how much is this?",
+    "parakeet": "Hello there, how much is this?"
+   },
+   "stretch": 1.25,
+   "lengthScale": 1.045
+  },
+  "assets/audio/lines/f5-l2.mp3": {
+   "text": "I'm from Hong Kong, and I live here now.",
+   "say": "I'm from Hong Kong, and I [[lˈɪv]] here now.",
+   "speaker": 5,
+   "normal": {
+    "previous": "145eb1c53ff83f379f712c42862801cf6fb13d3cc8349ce605020225ce11b0ce",
+    "sha256": "cd09c6c7a998afffc6abc4c5462f2c4ab82f97be33882b66ee17cca64b3012e3",
+    "whisper": "I'm from Hong Kong and I live here now.",
+    "parakeet": "I'm from Hong Kong and I live here now."
+   },
+   "slow": {
+    "previous": "57b184f1a7a2e12de7f1c4d73f4f3510e30bd3460edf560f49b3f997b9d394b4",
+    "sha256": "3e2fcd02997f2fcf1a2f2ab9c326eb43f4dcfd9e9a21475bf5e91dde20925332",
+    "whisper": "I'm from Hong Kong and I live here now.",
+    "parakeet": "I'm from Hong Kong and I live here now."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/j14-l3.mp3": {
+   "text": "Could we use white gold for the band, or is yellow gold better for this stone?",
+   "say": "Could we [[jˈuːz]] white gold for the band, or is yellow gold better for this stone?",
+   "speaker": 5,
+   "normal": {
+    "previous": "184e66b20231b699437a2d308fb4dde069d916767ca8b6096dfbca6df6397a0c",
+    "sha256": "3bd0c4b92048dccba5f82a3e478b65117a74608884e33a8369fedad3cde2ce93",
+    "whisper": "Could we use white gold for the band, or is yellow gold better for this stone?",
+    "parakeet": "Could we use white gold for the band, or is yellow gold better for this stone?"
+   },
+   "slow": {
+    "previous": "5836db1688baec014caf3c77a498008cc74c65941683bc764bc5174c38d2403c",
+    "sha256": "15da52ea8a617c430554c968af676fca89bd2b11fe6bd72eb628e61079192ae0",
+    "whisper": "Could we use white gold for the band, or is yellow gold better for this stone?",
+    "parakeet": "Could we use white gold for the band, or is yellow gold better for this stone?"
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/j19-l4.mp3": {
+   "text": "It's one carat. The lab report number is engraved on the girdle.",
+   "say": "It's one carat. The lab report number is engraved on the girdle.",
+   "speaker": 1,
+   "normal": {
+    "previous": "abf919ce8e3d2ff0af981206a32d52bdc7e3f0666aa1bfa1432c1ac68bb26fd2",
+    "sha256": "f145452d70302f9ad79838ac9e2895b40a95609d9ded4a21069c8e7afba912d8",
+    "whisper": "It's one carat, the lab report number is engraved on the girdle.",
+    "parakeet": "It's one carat. The lab report number is engraved on the girdle."
+   },
+   "slow": {
+    "previous": "0ac0b1097cd38e32631d24b33a4056ae1551b76e2e01269fc85fea18e64e3095",
+    "sha256": "f69a2a82eee451eb4c39beeace69901bf736619c22d4562fba6c1dbce70f68a5",
+    "whisper": "It's one carat, the lab report number is engraved on the girdle.",
+    "parakeet": "It's one carat. The lab report number is engraved on the girdle."
+   },
+   "stretch": 1.35,
+   "lengthScale": 0.965
+  },
+  "assets/audio/lines/r10-l3.mp3": {
+   "text": "Iced, please. I'd like the small size.",
+   "say": "Iced, please. I'd like the small size.",
+   "speaker": 1,
+   "normal": {
+    "previous": "3c46d6217f04bdc62be8d0adb65c55055f9e0e7ea346df474ecd4745360f2297",
+    "sha256": "52043ed7a3bea7088c0bafbde446433d112f49d342f14078ec9738ef52bf84d2",
+    "whisper": "iced please I'd like the small size",
+    "parakeet": "Iced, please. I'd like the small size."
+   },
+   "slow": {
+    "previous": "6d30036d2f0ccf1d21073d5085d7eabe6314889d5e2cbaef26712cbded17c4a2",
+    "sha256": "f433ed8f2a6966b26e34c9c22ff224b099e645f4f7dfee1c9bbfe066e9574511",
+    "whisper": "Iced, please. I'd like the small size.",
+    "parakeet": "Iced, please. I'd like the small size."
+   },
+   "stretch": 1.25,
+   "lengthScale": 1.045
+  },
+  "assets/audio/lines/r10-l5.mp3": {
+   "text": "Yes, oat milk, please. My name is Cleo.",
+   "say": "Yes, oat milk, please. My name is Cleo.",
+   "speaker": 3,
+   "normal": {
+    "previous": "f3734cf9f81e91541855faa553b91126bd51c4e80c7d745c3d2d363a8b841446",
+    "sha256": "3a2450a4fc75e1f95e0f0f33966f2e34d5261b5abe89e3bdea8d6548c51231e7",
+    "whisper": "Yes, oat milk, please. My name is Cleo.",
+    "parakeet": "Yes oat milk please. My name is Cleo."
+   },
+   "slow": {
+    "previous": "f3442c4b7318fc6140317208f9c48b4703b53be2dd352b913615d1dc24901222",
+    "sha256": "644ffe5c334ff6781fa4320a5926d86b52318fb49929429823ca82023a60a7fb",
+    "whisper": "Yes, oat milk, please. My name is Cleo.",
+    "parakeet": "Yes oat milk please. My name is Cleo."
+   },
+   "previousText": "Yes, oat milk, please. The name is Cleo.",
+   "stretch": 1.32,
+   "lengthScale": 1.03
+  },
+  "assets/audio/lines/r13-l4.mp3": {
+   "text": "For here or to go?",
+   "say": "For here or to go?",
+   "speaker": 0,
+   "normal": {
+    "previous": "5faf8249ae7002502258b3666fb1cd90381def017181c45ef9ebdd35e8e1f472",
+    "sha256": "9617f3ac3f085661c6895749aa89df7f4d449c8e3b9090eea31a09b8d6bedb12",
+    "whisper": "for here or to go.",
+    "parakeet": "For here or to go."
+   },
+   "slow": {
+    "previous": "b65e176139f1482f33ead52f84e5904a25d13661d1970c1c73f504604f11be14",
+    "sha256": "a70c039dd8976dc96b5aabf8843699c111c349c0f2189979e7c47d3d8db4c714",
+    "whisper": "for here or to go",
+    "parakeet": "For here or to go."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/r15-l2.mp3": {
+   "text": "The buffet is unlimited, but you have to eat here.",
+   "say": "The [[bəfˈeɪ]] is unlimited, but you have to eat here.",
+   "speaker": 3,
+   "normal": {
+    "previous": "194bb8b41994862881ef8c18d3fa4640a144201c085130c18b2b7e7dee27f474",
+    "sha256": "4ae4000a95d67046fb7da9607c9f072d1bc3287ac4f659442d5e3baa834560c5",
+    "whisper": "The buffet is unlimited, but you have to eat here.",
+    "parakeet": "The buffet is unlimited but you have to eat here."
+   },
+   "slow": {
+    "previous": "7f98861fd5d6d10d89a0352f97929e6e00353141c7c0563fd0c3a6b26b1e4552",
+    "sha256": "a5613cc1bcf74fbef61c8f33fa4347ae4d83078d66bf9f6702eab4e3d5e145a0",
+    "whisper": "The buffet is unlimited, but you have to eat here.",
+    "parakeet": "The buffet is unlimited, but you have to eat here."
+   },
+   "previousText": "The buffet is unlimited, but everything is for dine-in only.",
+   "stretch": 1.32,
+   "lengthScale": 1.03
+  },
+  "assets/audio/lines/r3-a2.mp3": {
+   "text": "The sauce is spicy.",
+   "say": "The sauce is spicy.",
+   "speaker": 0,
+   "normal": {
+    "previous": "921c1a5b2c4606737033d89ff2fa0c021ac1f00d046a99e96588e200f28e90a3",
+    "sha256": "e15fc1982fd4bb09e148c3aade313838ce5a3a94754f1041e209effd829b95e8",
+    "whisper": "The sauce is spicy.",
+    "parakeet": "The sauce is spicy."
+   },
+   "slow": {
+    "previous": "4966c8c0a528de765cb05f0b2ebd4658668052d6392ca9aeec34a21147f26b71",
+    "sha256": "b919d394da2220d0d0f3921e0bdaa3a3a54e8797ac6b13d29294d5c0ec75a580",
+    "whisper": "The sauce is spicy.",
+    "parakeet": "The sauce is spicy."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/r6-l2.mp3": {
+   "text": "Yes, we have a window seat. The table is for four.",
+   "say": "Yes, we have [[ə]] window seat. The table is for four.",
+   "speaker": 0,
+   "normal": {
+    "previous": "6548579bf84a586039bde5d52ce371c03eddd3856d511a817aa12fdbaa8a1575",
+    "sha256": "1d246c086fa576973881acdf099c6bef4f70630825a46be04806a66506100705",
+    "whisper": "Yes, we have a window seat. The table is for four.",
+    "parakeet": "Yes, we have a window seat. The table is for four."
+   },
+   "slow": {
+    "previous": "5180fa30f0fe0ef000b6946f1de6afc9ead1df2cc5e8f0065b1fcc8e6edfbece",
+    "sha256": "09930ffdc80abd8399d351a48ea4f538530bddf99732a54e082dbbf087a982d7",
+    "whisper": "Yes, we have a window seat. The table is for four.",
+    "parakeet": "Yes, we have a window seat. The table is for four."
+   },
+   "previousText": "Mei can have a window seat. The table is for four.",
+   "stretch": 1.3
+  },
+  "assets/audio/lines/t1-m1.mp3": {
+   "text": "I'm flying to Hong Kong.",
+   "say": "I'm flying to Hong Kong.",
+   "speaker": 0,
+   "normal": {
+    "previous": "534459217523fa177fa3fc9a15b08d3691230272c14a9094ae2bfad8a674133d",
+    "sha256": "f7d52836e85c53a7bd6e4ff704c81efce971d354cdfeff67ae68f290628b59fa",
+    "whisper": "I'm flying to Hong Kong.",
+    "parakeet": "I'm flying to Hong Kong."
+   },
+   "slow": {
+    "previous": "a91240d41771bbfcbf7c78dbe67494f2b81fd9a7c5e975de7922d675521df155",
+    "sha256": "721ed0ac0f1a90a8df8609d474ed17d6da7fc92f60691ebea94d0497362e9b2b",
+    "whisper": "I'm flying to Hong Kong.",
+    "parakeet": "I'm flying to Hong Kong."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/t12-l6.mp3": {
+   "text": "The wifi password is printed on this card from the front desk.",
+   "say": "The wifi password is printed on this card from the front desk.",
+   "speaker": 0,
+   "normal": {
+    "previous": "7aebf03d686e42b072e8a6cd7e6928be7790bc3b0e042b166e15aa265c4bc5a0",
+    "sha256": "44f142503b6239e0d60628bfc40e3345467eb00857123e55cd06389941bcc79c",
+    "whisper": "The Wi-Fi password is printed on this card from the front desk.",
+    "parakeet": "The WiFi password is printed on this card from the front desk."
+   },
+   "slow": {
+    "previous": "1cd483f47dd97ee2230a74e22678cac3575fabac138fc5167046efbec964ea34",
+    "sha256": "d158dfb9958df66fe2e2a3dde296b7e518ea98e3bf36d6b26d97407c06d192e8",
+    "whisper": "The Wi-Fi password is printed on this card from the front desk.",
+    "parakeet": "The Wi Fi password is printed on this card from the front desk."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/t19-l4.mp3": {
+   "text": "There's a quieter room upstairs, away from the hallway.",
+   "say": "There's [[ə]] quieter room upstairs, away from the hallway.",
+   "speaker": 0,
+   "normal": {
+    "previous": "dea02ee3f6ed2e1f4533a0b48e32da9ddd69ef22f448b1448473c4baebdae4c9",
+    "sha256": "0bcdc6721beaa645c80f47e0091c39186b33aa5b94e787c2fbc25ed356127715",
+    "whisper": "There's a quieter room upstairs, away from the hallway.",
+    "parakeet": "There's a quieter room upstairs, away from the hallway."
+   },
+   "slow": {
+    "previous": "ed070dcf8502de57a66a8c73dca54f9d1cb06868baa5b3e0df17be1fb33eecb3",
+    "sha256": "091a84963a989f88d9bbb338063df5404a404bd059550e0f652f92f714dfb3ba",
+    "whisper": "There's a quieter room upstairs, away from the hallway.",
+    "parakeet": "There's a quieter room upstairs, away from the hallway."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/lines/t19-l8.mp3": {
+   "text": "Maintenance ends at noon. We will keep the harbour room for you.",
+   "say": "Maintenance ends at noon. We will keep the harbour room for you.",
+   "speaker": 3,
+   "normal": {
+    "previous": "15657604252e2d92a120ab0220763ba9a2ee2af42921c13aab187d510c6a5301",
+    "sha256": "096a79b4d2aaca7bd699d4f738459b326db5cdb6680d3abfa7ad3eb47762956c",
+    "whisper": "Maintenance ends at noon. We will keep the harbor room for you.",
+    "parakeet": "Maintenance ends at noon. We will keep the harbor room for you."
+   },
+   "slow": {
+    "previous": "94363e76fc412b1c6c0a454bfbb8b0cd89820f959e9334696d99a48ffc4941a2",
+    "sha256": "04c01cdd51899702b1b5a982c3790a22e4d2d7e8694c5cd7ec9dd809a02e322d",
+    "whisper": "Maintenance ends at noon. We will keep the harbor room for you.",
+    "parakeet": "Maintenance ends at noon. We will keep the harbor room for you."
+   },
+   "previousText": "Maintenance finishes at noon, and we'll keep the harbour room for you.",
+   "stretch": 1.32,
+   "lengthScale": 1.03
+  },
+  "assets/audio/lines/w3-l3.mp3": {
+   "text": "Could you expand on the deadline and unmute so we can hear you?",
+   "say": "Could you expand on the deadline and unmute so we can hear you?",
+   "speaker": 6,
+   "normal": {
+    "previous": "535ff24ad1bc09d599c59e24b47d37651f1369eb398b0bd4d0b10def4ae7f2e7",
+    "sha256": "2ad64b3210bc8d91ca37ef54b7034e3d22ff4a5655ff2ea907dfa12bdf531169",
+    "whisper": "Could you expand on the deadline and unmute so we can hear you?",
+    "parakeet": "Could you expand on the deadline and unmute so we can hear you?"
+   },
+   "slow": {
+    "previous": "c5df888a7ce06b8bc8365e925508ebbb775ec5966141d8d3fb3d1d8be8f9d64f",
+    "sha256": "f311188ce934b08643267d3ec843c85e5e44316da9f2d55cf660640af5f12b9e",
+    "whisper": "Could you expand on the deadline and unmute so we can hear you?",
+    "parakeet": "Could you expand on the deadline and unmute so we can hear you?"
+   },
+   "stretch": 1.25,
+   "lengthScale": 1.045
+  },
+  "assets/audio/lines/w5-l3.mp3": {
+   "text": "The clasp on my bracelet broke last week. Could I get an update, please?",
+   "say": "The clasp on my bracelet broke last week. Could I get an update, please?",
+   "speaker": 1,
+   "normal": {
+    "previous": "c82ae0d267938777bbd4134afbad871b1b1d1ccf2346fb2f5220c340d2b619a3",
+    "sha256": "88d0a599af556259161ad403382a8381903afc61261f8c56c0231bc78b62a813",
+    "whisper": "The clasp on my bracelet broke last week. Could I get an update? Please.",
+    "parakeet": "The clasp on my bracelet broke last week. Could I get an update, please?"
+   },
+   "slow": {
+    "previous": "fdcbe0bce090ee91603516051f84aac8dfa5f3feeb42e17e476085de364a331c",
+    "sha256": "f2690e2fcb4169268558fb1db124f2d5266d5f0a38cc5b97a6ed2aee46069b8e",
+    "whisper": "The clasp on my bracelet broke last week. Could I get an update? Please.",
+    "parakeet": "The clasp on my bracelet broke last week. Could I get an update? Please."
+   },
+   "previousText": "The clasp broke last week. Could I get a clear update, please?",
+   "stretch": 1.35,
+   "lengthScale": 0.965
+  },
+  "assets/audio/lines/w7-l8.mp3": {
+   "text": "We'll keep your Monday shift open at the counter, and we hope you feel better.",
+   "say": "We'll keep your Monday shift open at the counter, and we hope you feel better.",
+   "speaker": 5,
+   "normal": {
+    "previous": "50fcc7abc16049e5aaa25cd4f0f06a1905870bce978b902b269ee942031fcd09",
+    "sha256": "538880efc2c6e8a0029050eb7921ec36e2591aefb2549741fa2b7e5a98e7eec7",
+    "whisper": "We'll keep your Monday shift open at the counter, and we hope you feel better.",
+    "parakeet": "We'll keep your Monday shift open at the counter, and we hope you feel better."
+   },
+   "slow": {
+    "previous": "1b120b5a32b774645b75e472ccc94cbaa01bccbd69d0de9e873b4839cb07e5d4",
+    "sha256": "5befb03bd63aad126fe6a3c0756c672fcc9f6dca2af8c0aa49b9b52149df2c34",
+    "whisper": "We'll keep your Monday shift open at the counter, and we hope you feel better.",
+    "parakeet": "We'll keep your Monday shift open at the counter, and we hope you feel better."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/cover-my-shift-phrase-md1.mp3": {
+   "text": "Yes, I can cover your shift on Monday morning.",
+   "say": "Yes, I [[kən]] cover your shift on Monday morning.",
+   "speaker": 1,
+   "normal": {
+    "previous": "c7890762e3230d7156dd7c3df8acb8d027e09e1bf7fbf033608da04365b25cec",
+    "sha256": "6a60902001e13f17a5af26a142a05d69ff0f5f6f458bda00c7660ac334eb2cd0",
+    "whisper": "Yes, I can cover your shift on Monday morning.",
+    "parakeet": "Yes, I can cover your shift on Monday morning."
+   },
+   "slow": {
+    "previous": "04390bccbda3440ff4cf644a20ceac5747c93d6879f9f792ef53baf72c4ef5c9",
+    "sha256": "3f6f6d24bcb45e4d23407d4c8c9efefa741de844aecda54df364275974b11749",
+    "whisper": "Yes, I can cover your shift on Monday morning.",
+    "parakeet": "Yes, I can cover your shift on Monday morning."
+   },
+   "previousText": "Mei can cover my shift if the afternoon stays busy.",
+   "stretch": 1.3
+  },
+  "assets/audio/words/destination-noun-ex3.mp3": {
+   "text": "What's your final destination after Hong Kong?",
+   "say": "What's your final destination after Hong Kong?",
+   "speaker": 0,
+   "normal": {
+    "previous": "5c4bdde245bab9c8c3df74c04cae34f5a9c172c3f323f8e132c73c33073bcf46",
+    "sha256": "93a338540f4a066f6232dfc944bd08d51fc19dcf765b7ebe88c0355d0c494f66",
+    "whisper": "What's your final destination after Hong Kong?",
+    "parakeet": "What's your final destination after Hong Kong?"
+   },
+   "slow": {
+    "previous": "1dd3e854d5676ef227fd302ebb1903a535c36bfd79f270870e9873ec113f2a47",
+    "sha256": "de84cf71188dac11d2460928b33624d0fc37b9e1f7024723dc62d677800e11ca",
+    "whisper": "What's your final destination after Hong Kong?",
+    "parakeet": "What's your final destination after Hong Kong?"
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/from-prep-ex2.mp3": {
+   "text": "My colleague is from Macau, but she lives in Hong Kong now.",
+   "say": "My colleague is from [[məkˈaʊ]], but she lives in Hong Kong now.",
+   "speaker": 3,
+   "normal": {
+    "previous": "1626152d0756650aa9efa777e40362c142331428726d8342a1bc04a5bd68229f",
+    "sha256": "807bd718aa4718628e6d1b5593963216a97301a2be8293db95abf56543dcb07a",
+    "whisper": "My colleague is from Macau, but she lives in Hong Kong now.",
+    "parakeet": "My colleague is from Macau, but she lives in Hong Kong now."
+   },
+   "slow": {
+    "previous": "e422ac9a0ee64778fde478e9a3373f2b090be90038814659c889e734bd3983f1",
+    "sha256": "5cc5440d9c16f1adba02f0df8c09410e0908e835a0e08aff6e8464990e76d201",
+    "whisper": "My colleague is from Macau, but she lives in Hong Kong now.",
+    "parakeet": "My colleague is from Macau. But she lives in Hong Kong now."
+   },
+   "previousText": "My colleague is from Macau, but she lives in Sha Tin.",
+   "stretch": 1.32,
+   "lengthScale": 1.03
+  },
+  "assets/audio/words/from-prep-ex3.mp3": {
+   "text": "The ferry from Macau arrives at six.",
+   "say": "The ferry from [[məkˈaʊ]] arrives at six.",
+   "speaker": 3,
+   "normal": {
+    "previous": "da3c12c527b15747ab7d4427d762491bd81cf1527204220bbb8a030691cd88d6",
+    "sha256": "14f8c71f6c413a4cc65d2cf9bb7630a8689f8a3bc88fcbe2ef0d67092514b873",
+    "whisper": "The ferry from Macau arrives at 6.",
+    "parakeet": "The ferry from Macau arrives at six."
+   },
+   "slow": {
+    "previous": "dce63d7a2f3d4d6cb680964d5e47d8c8f45cb5fde9c567fd3a9c0d92d98b2208",
+    "sha256": "f02911bca13d6f9a717e407de3344357af0afc7c45aac6c2deb6a0fca5ae63d1",
+    "whisper": "The ferry from Macau arrives at 6.",
+    "parakeet": "The ferry from Macau arrives at six."
+   },
+   "stretch": 1.35,
+   "lengthScale": 0.975
+  },
+  "assets/audio/words/from-prep.mp3": {
+   "text": "I am from Hong Kong.",
+   "say": "I am from Hong Kong.",
+   "speaker": 0,
+   "normal": {
+    "previous": "f0c76d0b649c23e6b96e6c54df1650cb5c8049cd64148411187f5d8ffb3de78b",
+    "sha256": "40f2446aaf5e9e8091e46ee62557ba32843dcd155d86b4ca375c8b53866fec6f",
+    "whisper": "I am from Hong Kong.",
+    "parakeet": "I am from Hong Kong."
+   },
+   "slow": {
+    "previous": "c30bdb7e466d5e38c05d6da9f98c0e8e220a0822b8bf8320b57339ebec54f855",
+    "sha256": "8020ad50d7b5135e0a09c33f6c27bd8d4da6189474ba0095e8771c05a6bcf15a",
+    "whisper": "I am from Hong Kong.",
+    "parakeet": "I am from Hong Kong."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/hong-kong-noun-ex2.mp3": {
+   "text": "A tourist from Hong Kong needs a phone.",
+   "say": "[[ə]] tourist from Hong Kong needs [[ə]] phone.",
+   "speaker": 0,
+   "normal": {
+    "previous": "fcb3e70b3b1146f60c66b6a49198514539b6b58bce8e22630adc05ee6a689447",
+    "sha256": "88be398596aedf9db6810d5531c5bb3ea35e6966b9c89be7efdd3703014505c3",
+    "whisper": "A tourist from Hong Kong needs a phone.",
+    "parakeet": "A tourist from Hong Kong needs a phone."
+   },
+   "slow": {
+    "previous": "64758411e4fadfd1892e6f480ed9c7d82771de89343098b30b2e092cb590e723",
+    "sha256": "b04811e73346c858db9aef09e5d22db5a09a15076718cdd84d4877df2e584dfe",
+    "whisper": "A tourist from Hong Kong needs a phone.",
+    "parakeet": "A tourist from Hong Kong needs a phone."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/hong-kong-noun-ex3.mp3": {
+   "text": "A teaching post last year brought her family to Hong Kong.",
+   "say": "[[ə]] teaching post last year brought her family to Hong Kong.",
+   "speaker": 0,
+   "normal": {
+    "previous": "11a9de2703635a807ef88a75102f8f26386d16ef75dd13150bbcbbb4172faaae",
+    "sha256": "e562e823e6df92c45d8f105a9eff7c1d9c73ec8dcf734f49b0d86ea3301c252b",
+    "whisper": "A teaching post last year brought her family to Hong Kong.",
+    "parakeet": "A teaching post last year brought her family to Hong Kong."
+   },
+   "slow": {
+    "previous": "406efe13ee76ec0d7309006b7d8e3ee73e0e964c488bb8a47be88c5ad287e606",
+    "sha256": "8e76fdd9d0cc211096d77e3ba7ab63b70e319c9e9468626a0d4adf5de4e9fe7e",
+    "whisper": "A teaching post last year brought her family to Hong Kong.",
+    "parakeet": "A teaching post last year brought her family to Hong Kong."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/hong-kong-noun-md1.mp3": {
+   "text": "A tourist from Hong Kong needs a phone.",
+   "say": "[[ə]] tourist from Hong Kong needs [[ə]] phone.",
+   "speaker": 1,
+   "normal": {
+    "previous": "708b20fc0cc244c818c22d2523fc81a9d3b2a66dd6f11c83d4d3bfbad12cbbe8",
+    "sha256": "a37ccde4f783f3b44070f03985cd10291541d04c772fce30930bb8bc7f790b6c",
+    "whisper": "A tourist from Hong Kong needs a phone.",
+    "parakeet": "A tourist from Hong Kong needs a phone."
+   },
+   "slow": {
+    "previous": "53c28f8cbd70f9b5459f4b54668cfb6c8fcfddc37b117be44e0d7fb5cc7197ce",
+    "sha256": "bb89ef687a77add0d6ac3671c0805db938571e06d1686f5cb3e2ed40aba7d725",
+    "whisper": "A tourist from Hong Kong needs a phone.",
+    "parakeet": "A tourist from Hong Kong needs a phone"
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/macau-noun-ex2.mp3": {
+   "text": "Oh, I grew up in Macau too.",
+   "say": "Oh, I grew up in [[məkˈaʊ]] too.",
+   "speaker": 1,
+   "normal": {
+    "previous": "4ee2c154a457bfb73e3c6869e1c572c1298c1fe056f515475544023e9a2476ce",
+    "sha256": "07ae5450729a4f452f3afc64da661876b257caa310b033149fb65892112fd7ab",
+    "whisper": "Oh, I grew up in Macau too.",
+    "parakeet": "Oh, I grew up in Macau too."
+   },
+   "slow": {
+    "previous": "d96628b2da11f718535bdda3e358456d595b763c6132ec67943c4e47e0eb8a0a",
+    "sha256": "1eae23ac1df17809eb1c6c5a4bd092d39eade4d4700675e9f65cc1e071629889",
+    "whisper": "Oh, I grew up in Macau too.",
+    "parakeet": "Oh, I grew up in Macau too."
+   },
+   "stretch": 1.25,
+   "lengthScale": 1.045
+  },
+  "assets/audio/words/macau-noun-ex3.mp3": {
+   "text": "My parents live near the old port in Macau.",
+   "say": "My parents [[lˈɪv]] near [[ðˈi]] old port in [[məkˈaʊ]].",
+   "speaker": 0,
+   "normal": {
+    "previous": "5f1a47f0b285fd1536bc4ad03a61a356a6c5d91e093560e85433caca84dc09c5",
+    "sha256": "7ce293f929ab09083845f9905d0e6d4ce361194161e8b0fc5aa42f2bc25c3df4",
+    "whisper": "My parents live near the old port in Macau.",
+    "parakeet": "My parents live near the old port in Macau."
+   },
+   "slow": {
+    "previous": "94a60903321cf7a3dc0048206b6c023847c20ade7f018c614350842c98196c47",
+    "sha256": "af33ca7b5b197190d34dd3e7d549a6e681727c29f0c4d0cdf297afb923322bc0",
+    "whisper": "My parents live near the old port in Macau.",
+    "parakeet": "My parents live near the old port in Macau."
+   },
+   "previousText": "The old ferry pier in Macau is where my parents still live.",
+   "stretch": 1.29,
+   "lengthScale": 1.075
+  },
+  "assets/audio/words/macau-noun-md0.mp3": {
+   "text": "I live in Macau with my family.",
+   "say": "I live in [[məkˈaʊ]] with my family.",
+   "speaker": 0,
+   "normal": {
+    "previous": "861e99260925ce609d522cf1bf7bae9214510d8aaded1dda0090e58f844503c4",
+    "sha256": "2f8b8824553a8c5c05298d3b2c64f9841384e14768b0a9e6cfccc54ccac604ab",
+    "whisper": "I live in Macau with my family.",
+    "parakeet": "I live in Macau with my family."
+   },
+   "slow": {
+    "previous": "9dc4cbe059b2354e78546a9a5dd472e6abec07c18a666ec40d008a5bc565fd3e",
+    "sha256": "34d8cae548c26b7922cdceb5003c26e15f80c977f272803682dd7998148e3b4b",
+    "whisper": "I live in Macau with my family.",
+    "parakeet": "I live in Macau with my family."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/macau-noun-md1.mp3": {
+   "text": "Oh, I grew up in Macau too.",
+   "say": "Oh, I grew up in [[məkˈaʊ]] too.",
+   "speaker": 1,
+   "normal": {
+    "previous": "011154db956063a63da83b8be3a980c569535285c9af74f9344fe3184d2e4691",
+    "sha256": "855d4edf88d9e7fde1bc0689749bb1a0915770e652e8f38067ed4028c5316535",
+    "whisper": "Oh, I grew up in Macau too.",
+    "parakeet": "Oh, I grew up in Macau too."
+   },
+   "slow": {
+    "previous": "60a29d9abf6fc3b9b803e0fab710216ca8edfcd8e85c04f8a6b2fbfdd8aaaa2a",
+    "sha256": "41651d48ef04729f887162d1c0a9237de7da9f9b831b626e015d232ced1bde7d",
+    "whisper": "Oh, I grew up in Macau too.",
+    "parakeet": "Oh, I grew up in Macau too."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/may-verb-md1.mp3": {
+   "text": "Yes, you may use the fitting room on the left.",
+   "say": "Yes, you may [[jˈuːz]] the fitting room on the left.",
+   "speaker": 1,
+   "normal": {
+    "previous": "022a9cc59c352349251004cf03297d100bc7ccb14fa45ffb1292fc61032728de",
+    "sha256": "9be9eb207f4e5845b12b9a040cd8c43e40104439215f16c2a0f586ca4a075a2d",
+    "whisper": "Yes, you may use the fitting room on the left.",
+    "parakeet": "Yes, you may use the fitting room on the left."
+   },
+   "slow": {
+    "previous": "ec0defb4f23c3cf2745113ff56bfbe222cebf33bfc229b4133db4f1a29b6d827",
+    "sha256": "6f84bb074524defb0a08e41b839fb260baf3f052b2c15b09d7027cf3d2e569ed",
+    "whisper": "Yes, you may use the fitting room on the left.",
+    "parakeet": "Yes, you may use the fitting room on the left"
+   },
+   "previousText": "Yes. You may use fitting room two.",
+   "stretch": 1.3
+  },
+  "assets/audio/words/stay-noun-ex3.mp3": {
+   "text": "Her stay in Macau lasted ten quiet days with her aunt.",
+   "say": "Her stay in [[məkˈaʊ]] lasted ten quiet days with her aunt.",
+   "speaker": 0,
+   "normal": {
+    "previous": "23345a0342a68a4c7b1b2bb295bc2096dc405eff6cf94c955b185b2c996f37ef",
+    "sha256": "e837f57e2b4a2d3b9c25891fe5f07bd61f25292ba4dfa2a38f7df9e5458eaefe",
+    "whisper": "Her stay in Macau lasted 10 quiet days with her aunt.",
+    "parakeet": "Her stay in Macau lasted ten quiet days with her aunt."
+   },
+   "slow": {
+    "previous": "3836a14a65971dc3b74b1679befcee25978b65f855d4da2b603753647c815bb2",
+    "sha256": "6f54af5e55355f99ed64635e18ba68db26f1db736448fdfb5949d310cdba1ea5",
+    "whisper": "Her stay in Macau lasted 10 quiet days with her aunt.",
+    "parakeet": "Her stay in Macau lasted ten quiet days with her aunt."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/tax-refund-phrase-ex3.mp3": {
+   "text": "There's no tax refund in Hong Kong, because there's no sales tax.",
+   "say": "There's no tax [[ɹˈiːfʌnd]] in Hong Kong, because there's no sales tax.",
+   "speaker": 0,
+   "normal": {
+    "previous": "1bedefa7da9164b46431f2dddd1f9771b3d6ad4f59172c044471820e43e65c89",
+    "sha256": "3b47bc3c91eefcb8542b088b6196924afe127bfeead470ef831242ca7e8ebf29",
+    "whisper": "There's no tax refund in Hong Kong, because there's no sales tax.",
+    "parakeet": "There's no tax refund in Hong Kong because there's no sales tax."
+   },
+   "slow": {
+    "previous": "5f53b24bb6213667fcf900b9da0e8699ae4006e16c140421be5e0b21c5958d68",
+    "sha256": "0cf309e6934209361964aa5c8270d2bdd3116491536ab3ca0a209e6f8857fb69",
+    "whisper": "There's no tax refund in Hong Kong because there's no sales tax.",
+    "parakeet": "There's no tax refund in Hong Kong because there's no sales tax."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/tip-noun-ex3.mp3": {
+   "text": "Do people leave a tip in Hong Kong restaurants?",
+   "say": "Do people leave [[ə]] tip in Hong Kong restaurants?",
+   "speaker": 0,
+   "normal": {
+    "previous": "07d51652a001b7197c2f8f086094bc42d1b747ab5fcb047e65ef6110c5705f3c",
+    "sha256": "ec2bed9a9198372d77249ce689b4a91c847e6a2d54c7efd0c18f8354edf0adc3",
+    "whisper": "Do people leave a tip in Hong Kong restaurants?",
+    "parakeet": "Do people leave a tip in Hong Kong restaurants?"
+   },
+   "slow": {
+    "previous": "959e2c6ff03ff012e0c048348942b3fc36e43ed5819b51bbfe72e98024f0e8da",
+    "sha256": "5ca01d2cd4fd4415027bc5680697b54018694b37d710cf316517b6b1b1087cef",
+    "whisper": "Do people leave a tip in Hong Kong restaurants?",
+    "parakeet": "Do people leave a tip in Hong Kong restaurants?"
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/tourist-noun-ex2.mp3": {
+   "text": "The tourist is from Hong Kong.",
+   "say": "The tourist is from Hong Kong.",
+   "speaker": 0,
+   "normal": {
+    "previous": "4f1a3fc0875071e7bb5927ec47541a635ad541ba4d385a5ad1a642e7c5c4a67d",
+    "sha256": "87f5ee61ab04028358476a46cd9fb1cc52a8a408e58199e6c7c0628613efa1f1",
+    "whisper": "The tourist is from Hong Kong.",
+    "parakeet": "The tourist is from Hong Kong."
+   },
+   "slow": {
+    "previous": "ffbac6755f52ccd09ecf6be545d3edec0defead8b2039d5df72916dfb120324d",
+    "sha256": "1ed300740b15893ed9ee70811fb7203e758f383391b3b20a237597b6d67a65b0",
+    "whisper": "The tourist is from Hong Kong.",
+    "parakeet": "The tourist is from Hong Kong."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/tourist-noun-md1.mp3": {
+   "text": "The tourist is from Hong Kong.",
+   "say": "The tourist is from Hong Kong.",
+   "speaker": 1,
+   "normal": {
+    "previous": "28f071734b371344c77e8b2579a8761b1a6339dd0017aa58fd5c7f00e942963a",
+    "sha256": "c163958aca292481b2be8170d0ed62c06d506daec16844d004093eb76a6dedb8",
+    "whisper": "The tourist is from Hong Kong.",
+    "parakeet": "The tourist is from Hong Kong."
+   },
+   "slow": {
+    "previous": "8f06dd3c5f46c6d9b5659116d84bdf33eca6cedcd033bd7ca5640619c1239eed",
+    "sha256": "919d46c3b081f400088e738841901dffe3bb087935cce03d8560e785e68247a2",
+    "whisper": "The tourist is from Hong Kong.",
+    "parakeet": "The tourist is from Hong Kong."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/transfer-verb-ex3.mp3": {
+   "text": "Could you transfer my call to the front desk?",
+   "say": "Could you [[tɹænsfˈɜːɹ]] my call to the front desk?",
+   "speaker": 0,
+   "normal": {
+    "previous": "bd9e7b0974b0bacdb440adc0b85d7d69e9b6bdb185ac1649e93057d9ff2a7f8f",
+    "sha256": "55143a42967e625236caf24c6e73db2e958417ae0f232cd4bb41781e783b4ebe",
+    "whisper": "Could you transfer my call to the front desk?",
+    "parakeet": "Could you transfer my call to the front desk?"
+   },
+   "slow": {
+    "previous": "1b5a0c50b8acde5c2c0457590a63c4f7b0dbd7a459a94320322fc44d9edb0cf1",
+    "sha256": "7d9734a7d103389512890fb47187bd5c87c53b8bc4e7199b2e709f7755e0f16b",
+    "whisper": "Could you transfer my call to the front desk?",
+    "parakeet": "Could you transfer my call to the front desk?"
+   },
+   "previousText": "Transfer to the Tsuen Wan line at Admiralty.",
+   "stretch": 1.3
+  },
+  "assets/audio/words/transfer-verb-md0.mp3": {
+   "text": "I will transfer you to her line.",
+   "say": "I will [[tɹænsfˈɜːɹ]] you to her line.",
+   "speaker": 0,
+   "normal": {
+    "previous": "e4a94dc94f2bb74525cd021a6b5bc809e2ab412aec09d9c7fe5628238b0c2a0d",
+    "sha256": "0df8b83391ad2da9b9a426f0cc41b43a35533830debffd4e9d7abc217642f87f",
+    "whisper": "I will transfer you to her line.",
+    "parakeet": "I will transfer you to her line."
+   },
+   "slow": {
+    "previous": "72cfaba7135792fd4ce7233429512efff7cd4e55e0578a9ab84bf670027be30f",
+    "sha256": "5c1cd10af8f3a187c5d416fcf158a9c2d1918e02cd85ab804b4032ab376ab910",
+    "whisper": "I will transfer you to her line.",
+    "parakeet": "I will transfer you to her line."
+   },
+   "stretch": 1.3
+  },
+  "assets/audio/words/transfer-verb.mp3": {
+   "text": "I will transfer you to her line.",
+   "say": "I will [[tɹænsfˈɜːɹ]] you to her line.",
+   "speaker": 0,
+   "normal": {
+    "previous": "c1ea93072c957326c720ec5ea62c3ea1f3103355c9ae60336c5dcb880c4a6a52",
+    "sha256": "9f0fbdd8072261fa6211bbd8309761416c190b36534177118439d2e9b70d97fd",
+    "whisper": "I will transfer you to her line.",
+    "parakeet": "I will transfer you to her line."
+   },
+   "slow": {
+    "previous": "66f5f7161ecd1075e0916e8cf061a83afb2edad9550c350f2f3e9d08a9e70e13",
+    "sha256": "3520ebde918a2ee9a075a7719669df186571e0e761f6f51d4ed93c2abdeed769",
+    "whisper": "I will transfer you to her line.",
+    "parakeet": "I will transfer you to her line."
+   },
+   "stretch": 1.3
   }
  }
 }

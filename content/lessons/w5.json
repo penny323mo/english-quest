@@ -55,12 +55,13 @@
       "id": "w5-l3",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "The clasp broke last week. Could I get a clear update, please?",
-      "glossYue": "個扣上星期爛咗。可唔可以話我知而家進度？",
+      "text": "The clasp on my bracelet broke last week. Could I get an update, please?",
+      "glossYue": "我條手鏈個扣上星期爛咗。可唔可以話我知而家進度？",
       "audio": "assets/audio/lines/w5-l3.mp3",
       "audioSlow": "assets/audio/lines/w5-l3-slow.mp3",
-      "say": "The clasp broke last week. Could I get a clear update, please?",
-      "hideGloss": true
+      "say": "The clasp on my bracelet broke last week. Could I get an update, please?",
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "w5-l4",
@@ -232,7 +233,7 @@
         "line": "I'm sorry about the delay. Let me look into the broken clasp.",
         "audio": "assets/audio/lines/w5-l2.mp3",
         "audioSlow": "assets/audio/lines/w5-l2-slow.mp3",
-        "expect": "The clasp broke last week. Could I get a clear update, please?",
+        "expect": "The clasp on my bracelet broke last week. Could I get an update, please?",
         "keywords": [
           "clasp",
           "update"
