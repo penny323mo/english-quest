@@ -624,7 +624,7 @@ def build_items() -> None:
         cmu="jewelry",
         variants=["/ˈdʒu.əl.ɹi/"],
         piper="Welcome to our [[dʒˈulɹi]] store.",
-        note="教學用兩音節 /ˈdʒul.ɹi/。錄音強制 [[dʒˈulɹi]]，唔會讀出中間嘅 ə。三音節 /ˈdʒu.əl.ɹi/ 只係備註。澳門店面常見串法係 jewellery。")
+        note="跟住示範讀兩音節 /ˈdʒul.ɹi/。聽到三音節 /ˈdʒu.əl.ɹi/ 都係同一個字。")
     add("jewelry-noun", "jewelry", "noun", "ornaments-us-spelling", "JH UW1 L . R IY0", ["jewel", "ry"],
         "珠寶（美式串法）", "珠宝", "zyu1 bou2", ["jewelry store"],
         "Jewelry and jewellery sound the same.", "兩種串法讀音一樣。",

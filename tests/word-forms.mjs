@@ -8,6 +8,36 @@ const read = file => JSON.parse(readFileSync(file, "utf8"));
 const cards = read("content/word-audio.json").items;
 const lex = read("content/lexicon.json").items.filter(item => !item.hidden);
 
+test("published dictionary comparisons quote the current teaching IPA", () => {
+  const items = new Map(read("content/lexicon.json").items.map(item => [item.id, item.ipa]));
+  const rows = readFileSync("release-evidence/dictionary-crosscheck.tsv", "utf8").trimEnd().split(/\r?\n/).slice(1);
+  assert.ok(rows.length > 0);
+  for (const line of rows) {
+    const [id, , ipa] = line.split("\t");
+    assert.equal(ipa, items.get(id), id);
+  }
+});
+
+test("the recorded address noun uses second stress and teaches both noun variants", () => {
+  const card = lex.find(item => item.id === "address-noun");
+  assert.equal(card.ipa, "/ə.ˈdɹɛs/");
+  assert.deepEqual(card.syllableIpa, ["ə", "ˈdɹɛs"]);
+  assert.equal(card.stress, 2);
+  assert.equal(card.arpabet, "AH0 D R EH1 S");
+  assert.ok(card.variants.includes("/ˈæ.dɹɛs/"));
+  assert.match(card.usageNotes, /名詞.*第一節/);
+  assert.doesNotMatch(card.usageNotes + card.pitfallsYue, /動詞先係|動詞重音唔同/);
+});
+
+test("learner notes distinguish the jewellery variant and hide synthesis controls", () => {
+  const card = lex.find(item => item.id === "jewellery-noun");
+  assert.match(card.note, /兩音節.*三音節/);
+  assert.doesNotMatch(card.pitfallsYue, /唔好讀出/);
+  for (const item of lex) {
+    assert.doesNotMatch([item.note, item.usageNotes, item.pitfallsYue].join(" "), /\[\[|\]\]/, item.id);
+  }
+});
+
 test("standalone US word prompts preserve the stressed rhotic vowel and strong forms", () => {
   const missing = lex.filter(item => item.ipa.includes("ɝ") && cards[item.id].say.includes("[[")
     && !/ɝ|ɜː?ɹ/.test(cards[item.id].say));

@@ -7134,7 +7134,7 @@
       "variants": [
         "/ˈdʒu.əl.ɹi/"
       ],
-      "note": "教學用兩音節 /ˈdʒul.ɹi/。錄音強制 [[dʒˈulɹi]]，唔會讀出中間嘅 ə。三音節 /ˈdʒu.əl.ɹi/ 只係備註。澳門店面常見串法係 jewellery。",
+      "note": "跟住示範讀兩音節 /ˈdʒul.ɹi/。聽到三音節 /ˈdʒu.əl.ɹi/ 都係同一個字。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -7147,7 +7147,7 @@
       "audioSha256": "df3a639fffd50a98f4c08025326bd0d45b7bfdfe12a7061e062410375badb903",
       "register": "櫃檯",
       "usageNotes": "店面常見串法係 jewellery。句式：a jewellery store。",
-      "pitfallsYue": "唔好讀出中間嘅 ə。兩種串法讀音一樣。",
+      "pitfallsYue": "jewellery 同 jewelry 係同一個字嘅兩種串法。跟讀時留意第一節重音。",
       "related": [
         "necklace-noun",
         "ring-noun"
@@ -24476,17 +24476,17 @@
       "lemma": "address",
       "pos": "noun",
       "senseId": "street-location",
-      "ipa": "/ˈæ.dɹɛs/",
+      "ipa": "/ə.ˈdɹɛs/",
       "syllables": [
         "ad",
         "dress"
       ],
       "syllableIpa": [
-        "ˈæ",
-        "dɹɛs"
+        "ə",
+        "ˈdɹɛs"
       ],
-      "stress": 1,
-      "arpabet": "AE1 D R EH0 S",
+      "stress": 2,
+      "arpabet": "AH0 D R EH1 S",
       "audio": "assets/audio/words/address-noun.mp3",
       "audioSlow": "assets/audio/words/address-noun-slow.mp3",
       "glossYue": "地址",
@@ -24499,20 +24499,23 @@
       "example": "Please say the address slowly.",
       "exampleYue": "唔該慢慢講個地址。",
       "say": "Please say [[ðˈi]] address slowly.",
-      "variants": [],
-      "note": "",
-      "sources": [
-        "CMUdict 0.7b"
+      "variants": [
+        "/ˈæ.dɹɛs/"
       ],
-      "verified_at": "2026-10-30",
+      "note": "單字示範重讀第二節 /ə.ˈdɹɛs/。講地址時，亦會聽到 /ˈæ.dɹɛs/。",
+      "sources": [
+        "CMUdict 0.7b",
+        "Collins English Dictionary (American English, address, 2026-12-13)"
+      ],
+      "verified_at": "2026-12-13",
       "status": "IPA_OK",
       "senseMismatch": false,
       "cmuLemma": "address",
       "phrase": false,
       "audioSha256": "0471a9bbf7192dc834542ffbb6b2ef854dd28583113ec0cde7ca2c5b122010d4",
       "register": "出行",
-      "usageNotes": "名詞重音喺第一節。動詞先係 /ə.ˈdrɛs/。",
-      "pitfallsYue": "動詞重音唔同，動詞係 /ə.ˈdrɛs/。",
+      "usageNotes": "名詞解「地址」，重音可以喺第一節或者第二節。問地址可以講 What's your address?",
+      "pitfallsYue": "聽到第二節重音，仍然可以係講地址。留意前面有冇 your 或者 the。",
       "related": [
         "destination-noun",
         "corner-noun"

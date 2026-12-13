@@ -151,7 +151,7 @@ def _meta(register, usage, pitfall, related, ex2, ex2_yue, ex2_say=None, mini=No
 META = {
     "jewellery-noun": _meta(
         "櫃檯", "店面常見串法係 jewellery。句式：a jewellery store。",
-        "唔好讀出中間嘅 ə。兩種串法讀音一樣。",
+        "jewellery 同 jewelry 係同一個字嘅兩種串法。跟讀時留意第一節重音。",
         ["necklace-noun", "ring-noun"],
         "This jewellery is for a gift.", "呢份珠寶係送禮。",
         "This [[dʒˈulɹi]] is for a gift.",

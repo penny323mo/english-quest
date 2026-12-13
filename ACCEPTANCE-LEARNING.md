@@ -100,3 +100,8 @@
 - transfer 教轉駁電話嘅詞義時，例句要示範轉去另一條電話線。頂更情境嘅回答要回應原本要求嘅日子同時段。角色扮演、字幕、翻譯同兩個速度同步核對。
 - R15 保留 buffet、任食同只限堂食三個教學重點。原句 dine-in only 喺多個版本都容易聽錯，改用 you have to eat here。一併更新 R15 第二句嘅審核稿，繼續逐句比對全部對話、字數上限同前後重複。
 - T19 講維修結束時間同保留海景房，廣東話同英文都拆開兩句，砌句用實際對白。金額比較先處理千位逗號，$18 同 $18,000 一定要分得開。
+
+## 生字卡同示範重音
+
+- [address 解作地址](https://www.collinsdictionary.com/us/dictionary/english/address) 時兩個重音位置都可以。單字原速同慢速示範重讀第二節，詞卡主音標、分音節同提示要一致，另外保留第一節重讀嘅名詞讀法。
+- [jewellery / jewelry](https://dictionary.cambridge.org/pronunciation/english/jewelry) 嘅示範用兩音節。保留三音節變體，避免將合法讀法當錯。所有公開詞卡嘅學員提示都唔應該顯示合成語音用嘅控制字串。
