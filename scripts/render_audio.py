@@ -201,8 +201,8 @@ def placeholder_word(n: int) -> str:
 class WordVoice:
     """Kokoro through sherpa-onnx for word-only clips. sherpa-onnx needs a lexicon for
     Kokoro, so one is built from espeak-ng (en-us, the phonemes Kokoro v0.19 was
-    trained on) for every word it will be asked to say. A `[[phonemes]]` say (a
-    heteronym's reading) gets a placeholder word mapped to exactly those phonemes."""
+    trained on) for every word it will be asked to say. Each `[[phonemes]]` block, standalone
+    or inside a sentence, gets its own word with that exact pronunciation."""
 
     def __init__(self, folder: Path, speaker: int, says: list[str], threads: int = os.cpu_count() or 2):
         import sherpa_onnx
@@ -218,16 +218,21 @@ class WordVoice:
             kept = [c for c in phonemes if c in tokens and c not in " .,!?"]
             return " ".join(kept)
 
+        overrides: dict[str, str] = {}
+
+        def substitute(match: re.Match) -> str:
+            phones = match.group(1)
+            if phones not in overrides:
+                word = placeholder_word(len(overrides))
+                lexicon[word] = spell(phones)
+                overrides[phones] = word
+            return overrides[phones]
+
         for say in says:
-            forced = re.fullmatch(r"\[\[([^\]]+)\]\]", say.strip())
-            if forced:
-                if say in self.placeholder:
-                    continue  # two cards share these phonemes (jewellery, jewelry): one entry
-                word = placeholder_word(len(self.placeholder))
-                self.placeholder[say] = word
-                lexicon[word] = spell(forced.group(1))
-                continue
-            for word in re.findall(r"[A-Za-z']+", say):
+            spoken = PHONEME_BLOCK.sub(substitute, say)
+            if spoken != say:
+                self.placeholder[say] = spoken
+            for word in re.findall(r"[A-Za-z']+", spoken):
                 key = word.lower()
                 if key not in lexicon:
                     lexicon[key] = spell("".join("".join(s) for s in espeak.phonemize("en-us", key)))

@@ -112,7 +112,7 @@
       "speaker": "tom",
       "speakerLabel": "Tom",
       "text": "I'll read it tonight and reply if the price and the three weeks suit us.",
-      "glossYue": "我今晚會睇，如果價錢同三個星期都啱我就覆你。",
+      "glossYue": "我今晚會睇份報價，如果價錢同三個星期嘅交貨期都啱我哋，我就覆你。",
       "audio": "assets/audio/lines/j13-l8.mp3",
       "audioSlow": "assets/audio/lines/j13-l8-slow.mp3",
       "say": "I'll read it tonight and reply if the price and the three weeks suit us.",
@@ -178,9 +178,9 @@
   ],
   "chunks": [
     {
-      "pattern": "Are you looking for a bulk ___ of gifts with a logo?",
+      "pattern": "Are you looking for a bulk ___ of gifts with your own logo?",
       "example": "Are you looking for a bulk quantity of gifts with your own logo?",
-      "glossYue": "你係咪想訂一批細禮品？",
+      "glossYue": "你係咪想訂一大批印有你哋自己標誌嘅禮品？",
       "answer": "quantity",
       "choices": [
         "quantity",
@@ -200,9 +200,9 @@
       ]
     },
     {
-      "pattern": "Please email that written ___ straight to our office this week.",
+      "pattern": "Please email that written ___ straight to our office.",
       "example": "Please email that written quote straight to our office.",
-      "glossYue": "請將報價電郵過嚟。",
+      "glossYue": "請將嗰份書面報價直接電郵到我哋公司。",
       "answer": "quote",
       "choices": [
         "quote",

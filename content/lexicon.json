@@ -2943,7 +2943,7 @@
       "exampleYue": "我叫 {{learner}}。",
       "say": "My name is {{learner}}.",
       "variants": [],
-      "note": "",
+      "note": "my 後面接名詞。This is my bag.（呢個係我嘅袋。）已經知講緊個袋，可以話 It’s mine.（係我嘅。）",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -3155,7 +3155,7 @@
       "exampleYue": "多謝。",
       "say": "Thank you.",
       "variants": [],
-      "note": "",
+      "note": "you 可以指你，亦可以指你哋。You can sit here.（你哋可以坐呢度。）I can help you.（我可以幫你。）前後都用 you。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -3172,7 +3172,8 @@
           "yue": "你係唔係當值經理？",
           "audio": "assets/audio/words/you-pron-md0.mp3",
           "audioSlow": "assets/audio/words/you-pron-md0-slow.mp3",
-          "audioTextSha256": "dea247358b92ba0641755d10bcb86e240e9f2e2e6b028a265487934b8e81a454"
+          "audioTextSha256": "dea247358b92ba0641755d10bcb86e240e9f2e2e6b028a265487934b8e81a454",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Yes. How can I help you?",
@@ -3195,7 +3196,8 @@
           "yue": "你係唔係當值經理？",
           "audio": "assets/audio/words/you-pron-md0.mp3",
           "audioSlow": "assets/audio/words/you-pron-md0-slow.mp3",
-          "audioTextSha256": "dea247358b92ba0641755d10bcb86e240e9f2e2e6b028a265487934b8e81a454"
+          "audioTextSha256": "dea247358b92ba0641755d10bcb86e240e9f2e2e6b028a265487934b8e81a454",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -4235,7 +4237,7 @@
       "exampleYue": "我睇吓先。",
       "say": "I'm just looking.",
       "variants": [],
-      "note": "",
+      "note": "講自己做咩，用 I 做主語。I can help.（我可以幫手。）請人幫自己就講 Please help me.（請幫吓我。）",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -4396,7 +4398,8 @@
           "yue": "呢條頸鏈近睇好靚。",
           "audio": "assets/audio/words/this-det-md0.mp3",
           "audioSlow": "assets/audio/words/this-det-md0-slow.mp3",
-          "audioTextSha256": "9b08ec4e172a7ca99d553c9722430cd5a8302fe8c4983f9b0dd454d9066b1f08"
+          "audioTextSha256": "9b08ec4e172a7ca99d553c9722430cd5a8302fe8c4983f9b0dd454d9066b1f08",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I agree. This clasp is smooth too.",
@@ -4419,9 +4422,11 @@
           "yue": "呢條頸鏈近睇好靚。",
           "audio": "assets/audio/words/this-det-md0.mp3",
           "audioSlow": "assets/audio/words/this-det-md0-slow.mp3",
-          "audioTextSha256": "9b08ec4e172a7ca99d553c9722430cd5a8302fe8c4983f9b0dd454d9066b1f08"
+          "audioTextSha256": "9b08ec4e172a7ca99d553c9722430cd5a8302fe8c4983f9b0dd454d9066b1f08",
+          "kokoroSpeaker": 0
         }
-      ]
+      ],
+      "usageNotes": "指住一隻戒指講 this ring，指住幾隻就講 these rings。比較 This is nice. 同 These are nice."
     },
     {
       "id": "our-det",
@@ -4468,7 +4473,8 @@
           "yue": "我哋嘅首飾喺呢個玻璃櫃入面。",
           "audio": "assets/audio/words/our-det-md0.mp3",
           "audioSlow": "assets/audio/words/our-det-md0-slow.mp3",
-          "audioTextSha256": "bb61b45fef645f1cbb28fe83e7593f003c4c09a540ce5be5215435e283893c6b"
+          "audioTextSha256": "bb61b45fef645f1cbb28fe83e7593f003c4c09a540ce5be5215435e283893c6b",
+          "kokoroSpeaker": 5
         },
         {
           "en": "Beautiful. Our friend likes thin chains.",
@@ -4492,9 +4498,11 @@
           "yue": "我哋嘅首飾喺呢個玻璃櫃入面。",
           "audio": "assets/audio/words/our-det-md0.mp3",
           "audioSlow": "assets/audio/words/our-det-md0-slow.mp3",
-          "audioTextSha256": "bb61b45fef645f1cbb28fe83e7593f003c4c09a540ce5be5215435e283893c6b"
+          "audioTextSha256": "bb61b45fef645f1cbb28fe83e7593f003c4c09a540ce5be5215435e283893c6b",
+          "kokoroSpeaker": 5
         }
-      ]
+      ],
+      "usageNotes": "講我哋嘅枱，可以話 our table。如果已經指住張枱，就可以講 This table is ours.（呢張枱係我哋嘅。）"
     },
     {
       "id": "your-det",
@@ -4542,14 +4550,16 @@
           "yue": "可唔可以睇吓你嘅登機證？",
           "audio": "assets/audio/words/your-det-md0.mp3",
           "audioSlow": "assets/audio/words/your-det-md0-slow.mp3",
-          "audioTextSha256": "8d2d759fcd6485af129771f21a6785dbd5d3baf500f1055cd35e292cb92c6990"
+          "audioTextSha256": "8d2d759fcd6485af129771f21a6785dbd5d3baf500f1055cd35e292cb92c6990",
+          "kokoroSpeaker": 5
         },
         {
           "en": "Here it is. Is your lane for this flight?",
           "yue": "喺呢度。你呢條隊係咪呢班機？",
           "audio": "assets/audio/words/your-det-md1.mp3",
           "audioSlow": "assets/audio/words/your-det-md1-slow.mp3",
-          "audioTextSha256": "01663f207eb8ab756205e573a819a1f2a6d9d7186abf1f8cfc1d0ad5c3d80cd6"
+          "audioTextSha256": "01663f207eb8ab756205e573a819a1f2a6d9d7186abf1f8cfc1d0ad5c3d80cd6",
+          "kokoroSpeaker": 2
         }
       ],
       "examples": [
@@ -4565,9 +4575,11 @@
           "yue": "可唔可以睇吓你嘅登機證？",
           "audio": "assets/audio/words/your-det-md0.mp3",
           "audioSlow": "assets/audio/words/your-det-md0-slow.mp3",
-          "audioTextSha256": "8d2d759fcd6485af129771f21a6785dbd5d3baf500f1055cd35e292cb92c6990"
+          "audioTextSha256": "8d2d759fcd6485af129771f21a6785dbd5d3baf500f1055cd35e292cb92c6990",
+          "kokoroSpeaker": 5
         }
-      ]
+      ],
+      "usageNotes": "講你嘅登機證，用 your boarding pass。對方指住一張登機證問 Is this yours?，就係問「呢張係咪你嘅？」"
     },
     {
       "id": "we-pron",
@@ -4595,7 +4607,7 @@
       "exampleYue": "我哋有一隻好靚嘅戒指。",
       "say": "We have a very nice ring.",
       "variants": [],
-      "note": "",
+      "note": "We need two seats.（我哋要兩個位。）we 係提出要求嘅人。Can you help us?（可唔可以幫我哋？）us 係接受幫忙嘅人。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -4612,14 +4624,16 @@
           "yue": "我哋要兩個連位。",
           "audio": "assets/audio/words/we-pron-md0.mp3",
           "audioSlow": "assets/audio/words/we-pron-md0-slow.mp3",
-          "audioTextSha256": "405097387cf58e881d3b3d06a8b2475e5c9096b05c1c501324a2314efb118f2d"
+          "audioTextSha256": "405097387cf58e881d3b3d06a8b2475e5c9096b05c1c501324a2314efb118f2d",
+          "kokoroSpeaker": 5
         },
         {
           "en": "We can move you to row five.",
-          "yue": "可以幫你哋調去第五行。",
+          "yue": "我哋可以幫你哋調去第五行。",
           "audio": "assets/audio/words/we-pron-md1.mp3",
           "audioSlow": "assets/audio/words/we-pron-md1-slow.mp3",
-          "audioTextSha256": "2eb86106d13c350d88f90860a641de66aec5bdc02aec0662c403fde54d044c29"
+          "audioTextSha256": "2eb86106d13c350d88f90860a641de66aec5bdc02aec0662c403fde54d044c29",
+          "kokoroSpeaker": 0
         }
       ],
       "examples": [
@@ -4635,7 +4649,8 @@
           "yue": "我哋要兩個連位。",
           "audio": "assets/audio/words/we-pron-md0.mp3",
           "audioSlow": "assets/audio/words/we-pron-md0-slow.mp3",
-          "audioTextSha256": "405097387cf58e881d3b3d06a8b2475e5c9096b05c1c501324a2314efb118f2d"
+          "audioTextSha256": "405097387cf58e881d3b3d06a8b2475e5c9096b05c1c501324a2314efb118f2d",
+          "kokoroSpeaker": 5
         }
       ]
     },
@@ -4663,10 +4678,10 @@
         "it is"
       ],
       "example": "Would you like to see it?",
-      "exampleYue": "想唔想睇吓？",
+      "exampleYue": "你想唔想睇吓佢？",
       "say": "Would you like to see it?",
       "variants": [],
-      "note": "",
+      "note": "講一件嘢可以用 it。I like it.（我鍾意佢。）講幾件嘢就用 them。I like them.（我鍾意佢哋。）問時間 What time is it? 入面嘅 it 唔使譯做「佢」。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -4683,20 +4698,22 @@
           "yue": "胸針準備好喇。你想唔想攞住佢？",
           "audio": "assets/audio/words/it-pron-md0.mp3",
           "audioSlow": "assets/audio/words/it-pron-md0-slow.mp3",
-          "audioTextSha256": "e970b038f8e46abcfdda67921134a59d3b4c6cc537df46321b65a3f94bff25a5"
+          "audioTextSha256": "e970b038f8e46abcfdda67921134a59d3b4c6cc537df46321b65a3f94bff25a5",
+          "kokoroSpeaker": 5
         },
         {
           "en": "Yes. It feels lighter than I thought.",
           "yue": "想。佢輕過我估。",
           "audio": "assets/audio/words/it-pron-md1.mp3",
           "audioSlow": "assets/audio/words/it-pron-md1-slow.mp3",
-          "audioTextSha256": "7a152f54eeaf01a612052559846ab3cde2ab591e1cebdf60116b9ccb1b37336a"
+          "audioTextSha256": "7a152f54eeaf01a612052559846ab3cde2ab591e1cebdf60116b9ccb1b37336a",
+          "kokoroSpeaker": 0
         }
       ],
       "examples": [
         {
           "en": "Would you like to see it?",
-          "yue": "想唔想睇吓？",
+          "yue": "你想唔想睇吓佢？",
           "audio": "assets/audio/words/it-pron.mp3",
           "audioSlow": "assets/audio/words/it-pron-slow.mp3",
           "audioTextSha256": "2b9f1f4397db3bc456460515e46d03962ddba237d4b6e26bee13839b6b8ffbac"
@@ -4706,7 +4723,8 @@
           "yue": "胸針準備好喇。你想唔想攞住佢？",
           "audio": "assets/audio/words/it-pron-md0.mp3",
           "audioSlow": "assets/audio/words/it-pron-md0-slow.mp3",
-          "audioTextSha256": "e970b038f8e46abcfdda67921134a59d3b4c6cc537df46321b65a3f94bff25a5"
+          "audioTextSha256": "e970b038f8e46abcfdda67921134a59d3b4c6cc537df46321b65a3f94bff25a5",
+          "kokoroSpeaker": 5
         }
       ]
     },
@@ -4881,7 +4899,7 @@
         "/wɔt/",
         "/wɑt/"
       ],
-      "note": "CMU 主條係 /wʌt/。Wiktionary 美式亦列 /wɔt/、/wɑnt/ 一類元音。卡片跟 CMU /wʌt/。",
+      "note": "what 嘅字尾係 /t/。對比 want，留意 want 嘅 /n/ 音。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -4891,7 +4909,7 @@
       "senseMismatch": false,
       "cmuLemma": "what",
       "phrase": false,
-      "audioSha256": "22b613185b1dab4de4a2166686a3d45dc0e47767498e1338e37d446bd384d67d",
+      "audioSha256": "eafbf8e4e382648f36c03dcd90eb1dcd17c47cbb88b3b7550552e96d3e32257b",
       "miniDialogue": [
         {
           "en": "What colour scarf would you like?",
@@ -4905,7 +4923,8 @@
           "yue": "灰色。長嗰條係咩碼？",
           "audio": "assets/audio/words/what-det-md1.mp3",
           "audioSlow": "assets/audio/words/what-det-md1-slow.mp3",
-          "audioTextSha256": "e792cbc18c3dbb376110cf7185c6f3f66d0e46b7ce47cb8eb87ce6465d04e08e"
+          "audioTextSha256": "e792cbc18c3dbb376110cf7185c6f3f66d0e46b7ce47cb8eb87ce6465d04e08e",
+          "kokoroSpeaker": 5
         }
       ],
       "examples": [
@@ -4914,7 +4933,8 @@
           "yue": "你需要幾大嘅袋？",
           "audio": "assets/audio/words/what-det.mp3",
           "audioSlow": "assets/audio/words/what-det-slow.mp3",
-          "audioTextSha256": "89895b1b7f30fcb894f86e8cd8e297ff469d2d6a43c33a61ed8cb24e36ef6239"
+          "audioTextSha256": "89895b1b7f30fcb894f86e8cd8e297ff469d2d6a43c33a61ed8cb24e36ef6239",
+          "kokoroSpeaker": 0
         },
         {
           "en": "What colour scarf would you like?",
@@ -4923,7 +4943,9 @@
           "audioSlow": "assets/audio/words/what-det-md0-slow.mp3",
           "audioTextSha256": "f42d605d785a27403195304895ae4319dd259bc518cafe94247d10548c176b1a"
         }
-      ]
+      ],
+      "usageNotes": "What size do you need?（你要咩尺碼？）如果眼前得兩個選擇，可以問 Which size do you want, small or large?",
+      "kokoroSpeaker": 0
     },
     {
       "id": "where-adv",
@@ -6751,7 +6773,8 @@
           "yue": "呢碟燉餸有冇你唔食嘅嘢？",
           "audio": "assets/audio/words/anything-pron-md0.mp3",
           "audioSlow": "assets/audio/words/anything-pron-md0-slow.mp3",
-          "audioTextSha256": "61fefae6f7dd34c8eaeea12cbd84f81ec35634c0c9665924c9824bb6288a2dad"
+          "audioTextSha256": "61fefae6f7dd34c8eaeea12cbd84f81ec35634c0c9665924c9824bb6288a2dad",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I avoid peanuts, but other foods are okay.",
@@ -6774,9 +6797,11 @@
           "yue": "呢碟燉餸有冇你唔食嘅嘢？",
           "audio": "assets/audio/words/anything-pron-md0.mp3",
           "audioSlow": "assets/audio/words/anything-pron-md0-slow.mp3",
-          "audioTextSha256": "61fefae6f7dd34c8eaeea12cbd84f81ec35634c0c9665924c9824bb6288a2dad"
+          "audioTextSha256": "61fefae6f7dd34c8eaeea12cbd84f81ec35634c0c9665924c9824bb6288a2dad",
+          "kokoroSpeaker": 0
         }
-      ]
+      ],
+      "usageNotes": "Is there anything I can do?（有冇嘢我幫到手？）想主動提議飲啲嘢，常用 Would you like something to drink?"
     },
     {
       "id": "something-pron",
@@ -6848,7 +6873,8 @@
           "audioSlow": "assets/audio/words/something-pron-md0-slow.mp3",
           "audioTextSha256": "976f4d7effcd7096539e43ee05c0fc2623a6dc850bfbe1a708d9162748482520"
         }
-      ]
+      ],
+      "usageNotes": "I need something to eat.（我想搵啲嘢食。）一般否定句常用 anything，例如 I don’t need anything.（我咩都唔使。）"
     },
     {
       "id": "course-noun",
@@ -8260,7 +8286,7 @@
       "senseMismatch": false,
       "cmuLemma": "these",
       "phrase": false,
-      "audioSha256": "860d7fe1f9d6a00f8b65a96016f8a90c94e1a614cf988e244e51ec0c0cab84fc",
+      "audioSha256": "95b82b6910e79fd22f62f7b998e35bcdeb6f3659fe60b679ebd8428168fa8a2a",
       "miniDialogue": [
         {
           "en": "Are these earrings on sale?",
@@ -8283,7 +8309,8 @@
           "yue": "呢啲耳環好靚。",
           "audio": "assets/audio/words/these-det.mp3",
           "audioSlow": "assets/audio/words/these-det-slow.mp3",
-          "audioTextSha256": "cba18745beaa7b5d7e867a24206f899685563c02201180ebcd2c36aaec854e9b"
+          "audioTextSha256": "cba18745beaa7b5d7e867a24206f899685563c02201180ebcd2c36aaec854e9b",
+          "kokoroSpeaker": 2
         },
         {
           "en": "Are these earrings on sale?",
@@ -8292,7 +8319,9 @@
           "audioSlow": "assets/audio/words/these-det-md0-slow.mp3",
           "audioTextSha256": "cdbbce7881c75391446f482eabb94ba740c41b71f06c3ae7a3a0b3fec8792693"
         }
-      ]
+      ],
+      "usageNotes": "these 配複數名詞，例如 these earrings。單數用 this，例如 this earring。比較 These are nice. 同 This is nice.",
+      "kokoroSpeaker": 2
     },
     {
       "id": "wife-noun",
@@ -12351,7 +12380,7 @@
       "exampleYue": "有咩需要就話我知。",
       "say": "Let me know if you need anything.",
       "variants": [],
-      "note": "",
+      "note": "比較 I can help you.（我可以幫你。）同 Can you help me?（你可唔可以幫我？）做主語用 I，跟喺 help 後面做賓語用 me。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -12368,7 +12397,8 @@
           "yue": "可唔可以幫我拎呢個袋？",
           "audio": "assets/audio/words/me-pron-md0.mp3",
           "audioSlow": "assets/audio/words/me-pron-md0-slow.mp3",
-          "audioTextSha256": "aa0b206ed142b97a4a8389f13f43e83bde9b6e7c370c06536b744a1026da2402"
+          "audioTextSha256": "aa0b206ed142b97a4a8389f13f43e83bde9b6e7c370c06536b744a1026da2402",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Sure. Pass it to me.",
@@ -12391,7 +12421,8 @@
           "yue": "可唔可以幫我拎呢個袋？",
           "audio": "assets/audio/words/me-pron-md0.mp3",
           "audioSlow": "assets/audio/words/me-pron-md0-slow.mp3",
-          "audioTextSha256": "aa0b206ed142b97a4a8389f13f43e83bde9b6e7c370c06536b744a1026da2402"
+          "audioTextSha256": "aa0b206ed142b97a4a8389f13f43e83bde9b6e7c370c06536b744a1026da2402",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -13064,7 +13095,7 @@
       "variants": [
         "/hwɪtʃ/"
       ],
-      "note": "美式多數讀 /wɪtʃ/。有人保留 /hw/。卡片教 /w/。",
+      "note": "which 讀 /wɪtʃ/，尾音 /tʃ/，好似 chair 嘅開頭。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -13088,7 +13119,8 @@
           "yue": "排藍色嗰條。邊個螢幕有我哋班機？",
           "audio": "assets/audio/words/which-det-md1.mp3",
           "audioSlow": "assets/audio/words/which-det-md1-slow.mp3",
-          "audioTextSha256": "52229e387efa60bd5436916c0d2dff5e18b6f3a66f06811238499f231b4510c3"
+          "audioTextSha256": "52229e387efa60bd5436916c0d2dff5e18b6f3a66f06811238499f231b4510c3",
+          "kokoroSpeaker": 6
         }
       ],
       "examples": [
@@ -13106,7 +13138,8 @@
           "audioSlow": "assets/audio/words/which-det-md0-slow.mp3",
           "audioTextSha256": "1ef5ccd84ecf3c26bfe485a64c84bc624e534690e0340f902201a035303de9a9"
         }
-      ]
+      ],
+      "usageNotes": "已經有幾個選擇，可以問 Which one do you want?（你想要邊個？）想開放咁問對方想要咩，可以講 What would you like?"
     },
     {
       "id": "left-adv",

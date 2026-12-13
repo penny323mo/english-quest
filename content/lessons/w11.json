@@ -74,44 +74,48 @@
       "speaker": "tom",
       "speakerLabel": "Tom",
       "text": "Yes, twelve hours. My manager approved them on the twenty-eighth.",
-      "glossYue": "係，十二個鐘。我上司二十八號批咗。",
+      "glossYue": "係，十二個鐘。我上司二十八號批咗呢啲加班鐘數。",
       "audio": "assets/audio/lines/w11-l3.mp3",
       "audioSlow": "assets/audio/lines/w11-l3-slow.mp3",
       "say": "Yes, twelve hours. My manager approved them on the twenty-eighth.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w11-l4",
       "speaker": "nina",
       "speakerLabel": "Nina",
       "text": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
-      "glossYue": "明白。計糧截數日係二十五號，所以冇計入。",
+      "glossYue": "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去。",
       "audio": "assets/audio/lines/w11-l4.mp3",
       "audioSlow": "assets/audio/lines/w11-l4-slow.mp3",
       "say": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 2
     },
     {
       "id": "w11-l5",
       "speaker": "tom",
       "speakerLabel": "Tom",
       "text": "Oh, OK. Will I get paid for them next month?",
-      "glossYue": "哦，好。下個月會唔會出呢筆？",
+      "glossYue": "哦，明白。咁我下個月會唔會收到嗰筆加班費？",
       "audio": "assets/audio/lines/w11-l5.mp3",
       "audioSlow": "assets/audio/lines/w11-l5-slow.mp3",
       "say": "Oh, OK. Will I get paid for them next month?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w11-l6",
       "speaker": "nina",
       "speakerLabel": "Nina",
       "text": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
-      "glossYue": "會，會出喺你四月嘅糧單。稅同強積金都會一齊調整。",
+      "glossYue": "會，嗰啲加班鐘數會列喺你四月嘅糧單。你嘅稅款同強積金都會一齊調整。",
       "audio": "assets/audio/lines/w11-l6.mp3",
       "audioSlow": "assets/audio/lines/w11-l6-slow.mp3",
       "say": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 2
     },
     {
       "id": "w11-l7",
@@ -140,18 +144,18 @@
     {
       "prompt": "Hi Nina, do you have a minute? I think my overtime is missing from this month's payslip. 呢句即係點？",
       "choices": [
-        "明白。計糧截數日係二十五號，所以冇計入",
+        "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去",
         "你好 Nina，得唔得閒？我覺得今個月糧單漏咗我嘅加班",
-        "會，會出喺你四月嘅糧單。稅同強積金都會一齊調整"
+        "會，嗰啲加班鐘數會列喺你四月嘅糧單。你嘅稅款同強積金都會一齊調整"
       ],
       "answer": 1
     },
     {
       "prompt": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included. 呢句即係點？",
       "choices": [
-        "明白。計糧截數日係二十五號，所以冇計入",
+        "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去",
         "你好 Nina，得唔得閒？我覺得今個月糧單漏咗我嘅加班",
-        "會，會出喺你四月嘅糧單。稅同強積金都會一齊調整"
+        "會，嗰啲加班鐘數會列喺你四月嘅糧單。你嘅稅款同強積金都會一齊調整"
       ],
       "answer": 0
     },
@@ -159,7 +163,7 @@
       "prompt": "Sure, I'll email you this afternoon. 呢句即係點？",
       "choices": [
         "等我查。你三月做咗十二個鐘加班，係咪？",
-        "明白。計糧截數日係二十五號，所以冇計入",
+        "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去",
         "可以，我今日下晝電郵畀你"
       ],
       "answer": 2
@@ -180,7 +184,7 @@
     {
       "pattern": "I see. That was after the ___ deadline on the twenty-fifth, so they weren't included.",
       "example": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
-      "glossYue": "明白。計糧截數日係二十五號，所以嗰啲鐘冇計入。",
+      "glossYue": "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去。",
       "answer": "payroll",
       "choices": [
         "payroll",
@@ -191,7 +195,7 @@
     {
       "pattern": "Yes, they'll be on your April payslip. Your tax and ___ will be adjusted too.",
       "example": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
-      "glossYue": "會，會出喺你四月嘅糧單。稅同強積金都會一齊調整。",
+      "glossYue": "會，嗰啲加班鐘數會列喺你四月嘅糧單。你嘅稅款同強積金都會一齊調整。",
       "answer": "MPF",
       "choices": [
         "MPF",
@@ -203,7 +207,7 @@
   "build": [
     {
       "type": "choice",
-      "promptYue": "你想講「係，十二個鐘。我上司二十八號批咗」，你點講？",
+      "promptYue": "你想講「係，十二個鐘。我上司二十八號批咗呢啲加班鐘數」，你點講？",
       "choices": [
         "Hi Nina, do you have a minute? I think my overtime is missing from this month's payslip.",
         "Yes, twelve hours. My manager approved them on the twenty-eighth.",

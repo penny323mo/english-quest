@@ -84,29 +84,32 @@
       "audio": "assets/audio/lines/w10-l3.mp3",
       "audioSlow": "assets/audio/lines/w10-l3-slow.mp3",
       "say": "Should we offer her a full [[ɹˈiːfʌnd]]?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w10-l4",
       "speaker": "ren",
       "speakerLabel": "Ren",
       "text": "No, offer a partial refund of twenty percent, or store credit if she prefers.",
-      "glossYue": "唔好，畀兩成部分退款，或者如果佢想要，就畀店內購物金。",
+      "glossYue": "唔好，退兩成畀佢，或者按佢嘅意願改畀店內購物金。",
       "audio": "assets/audio/lines/w10-l4.mp3",
       "audioSlow": "assets/audio/lines/w10-l4-slow.mp3",
       "say": "No, offer a partial [[ɹˈiːfʌnd]] of twenty percent, or store credit if she prefers.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "w10-l5",
       "speaker": "tom",
       "speakerLabel": "Tom",
       "text": "How much store credit should we offer her?",
-      "glossYue": "應該畀佢幾多購物金？",
+      "glossYue": "我哋應該畀佢幾多店內購物金？",
       "audio": "assets/audio/lines/w10-l5.mp3",
       "audioSlow": "assets/audio/lines/w10-l5-slow.mp3",
       "say": "How much store credit should we offer her?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w10-l6",
@@ -135,7 +138,7 @@
       "speaker": "ren",
       "speakerLabel": "Ren",
       "text": "Say we'll call her tomorrow to follow up, and thank her for her patience.",
-      "glossYue": "話我哋聽日會打電話跟進，同埋多謝佢耐心等候。",
+      "glossYue": "話畀佢知我哋聽日會打電話畀佢跟進，仲要多謝佢耐心等候。",
       "audio": "assets/audio/lines/w10-l8.mp3",
       "audioSlow": "assets/audio/lines/w10-l8-slow.mp3",
       "say": "Say we'll call her tomorrow to follow up, and thank her for her patience.",
@@ -146,7 +149,7 @@
     {
       "prompt": "The customer is angry because her order arrived a week late. How should I start the reply? 即係問緊咩？",
       "choices": [
-        "唔好，畀兩成部分退款，或者如果佢想要，就畀店內購物金",
+        "唔好，退兩成畀佢，或者按佢嘅意願改畀店內購物金",
         "客人好嬲，因為佢嘅貨遲咗一個星期先到。我應該點樣開始回覆？",
         "我哋應唔應該畀佢全額退款？"
       ],
@@ -155,8 +158,8 @@
     {
       "prompt": "No, offer a partial refund of twenty percent, or store credit if she prefers. 呢句即係點？",
       "choices": [
-        "唔好，畀兩成部分退款，或者如果佢想要，就畀店內購物金",
-        "話我哋聽日會打電話跟進，同埋多謝佢耐心等候",
+        "唔好，退兩成畀佢，或者按佢嘅意願改畀店內購物金",
+        "話畀佢知我哋聽日會打電話畀佢跟進，仲要多謝佢耐心等候",
         "先誠懇道歉。跟住講延誤出喺我哋倉庫"
       ],
       "answer": 0
@@ -165,8 +168,8 @@
       "prompt": "Say we'll call her tomorrow to follow up, and thank her for her patience. 呢句即係點？",
       "choices": [
         "我哋應唔應該畀佢全額退款？",
-        "應該畀佢幾多購物金？",
-        "話我哋聽日會打電話跟進，同埋多謝佢耐心等候"
+        "我哋應該畀佢幾多店內購物金？",
+        "話畀佢知我哋聽日會打電話畀佢跟進，仲要多謝佢耐心等候"
       ],
       "answer": 2
     }
@@ -175,7 +178,7 @@
     {
       "pattern": "No, offer a partial ___ of twenty percent, or store credit if she prefers.",
       "example": "No, offer a partial refund of twenty percent, or store credit if she prefers.",
-      "glossYue": "唔好。畀兩成部分退款，或者如果佢想要，就畀店內購物金。",
+      "glossYue": "唔好，退兩成畀佢，或者按佢嘅意願改畀店內購物金。",
       "answer": "refund",
       "choices": [
         "refund",

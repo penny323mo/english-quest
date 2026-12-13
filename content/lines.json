@@ -1602,7 +1602,8 @@
     "glossYue": "如果工場修緊你嗰件，畀件暫時頂住，會唔會好啲？",
     "audio": "assets/audio/lines/j9-l7.mp3",
     "audioSlow": "assets/audio/lines/j9-l7-slow.mp3",
-    "say": "Would it help if we gave you a replacement while the workshop repairs yours?"
+    "say": "Would it help if we gave you a replacement while the workshop repairs yours?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j9-l8",
@@ -1804,7 +1805,8 @@
     "glossYue": "佢而家冇空，唔該等陣，我試吓另一條線。",
     "audio": "assets/audio/lines/w1-l3.mp3",
     "audioSlow": "assets/audio/lines/w1-l3-slow.mp3",
-    "say": "She is not available, so please hold while I try the other line."
+    "say": "She is not available, so please hold while I try the other line.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "w1-l4",
@@ -2237,7 +2239,8 @@
     "glossYue": "同意。開完電話會議我會問佢。我哋傾下一項好唔好？",
     "audio": "assets/audio/lines/w3-l6.mp3",
     "audioSlow": "assets/audio/lines/w3-l6-slow.mp3",
-    "say": "Agreed. I'll ask her after the call. Shall we move on to the next item?"
+    "say": "Agreed. I'll ask her after the call. Shall we move on to the next item?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "w3-l7",
@@ -2257,7 +2260,8 @@
     "glossYue": "我哋收科，佢星期五會話我哋知。",
     "audio": "assets/audio/lines/w3-l8.mp3",
     "audioSlow": "assets/audio/lines/w3-l8-slow.mp3",
-    "say": "Let's wrap up, and she'll let us know on Friday."
+    "say": "Let's wrap up, and she'll let us know on Friday.",
+    "kokoroSpeaker": 6
   },
   {
     "id": "d1-l1",
@@ -3864,7 +3868,7 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "I'll read it tonight and reply if the price and the three weeks suit us.",
-    "glossYue": "我今晚會睇，如果價錢同三個星期都啱我就覆你。",
+    "glossYue": "我今晚會睇份報價，如果價錢同三個星期嘅交貨期都啱我哋，我就覆你。",
     "audio": "assets/audio/lines/j13-l8.mp3",
     "audioSlow": "assets/audio/lines/j13-l8-slow.mp3",
     "say": "I'll read it tonight and reply if the price and the three weeks suit us.",
@@ -3945,7 +3949,7 @@
     "speaker": "nori",
     "speakerLabel": "Nori",
     "text": "Yes, we can split it and show both amounts.",
-    "glossYue": "可以分開，我會顯示兩個數。",
+    "glossYue": "得，我哋可以分開埋單，列明兩份各自嘅銀碼。",
     "audio": "assets/audio/lines/r9-l4.mp3",
     "audioSlow": "assets/audio/lines/r9-l4-slow.mp3",
     "say": "Yes, we can split it and show both amounts."
@@ -4300,7 +4304,8 @@
     "glossYue": "呢項工作我負責，我星期五會打畀客戶。",
     "audio": "assets/audio/lines/w8-l7.mp3",
     "audioSlow": "assets/audio/lines/w8-l7-slow.mp3",
-    "say": "That task is mine, and I'll call the client on Friday."
+    "say": "That task is mine, and I'll call the client on Friday.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w8-l8",
@@ -4920,7 +4925,8 @@
     "glossYue": "麵入面有冇豬肉？",
     "audio": "assets/audio/lines/r11-l5.mp3",
     "audioSlow": "assets/audio/lines/r11-l5-slow.mp3",
-    "say": "Do they have any pork in them?"
+    "say": "Do they have any pork in them?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r11-l6",
@@ -5464,27 +5470,30 @@
     "glossYue": "我哋應唔應該畀佢全額退款？",
     "audio": "assets/audio/lines/w10-l3.mp3",
     "audioSlow": "assets/audio/lines/w10-l3-slow.mp3",
-    "say": "Should we offer her a full [[ɹˈiːfʌnd]]?"
+    "say": "Should we offer her a full [[ɹˈiːfʌnd]]?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w10-l4",
     "speaker": "ren",
     "speakerLabel": "Ren",
     "text": "No, offer a partial refund of twenty percent, or store credit if she prefers.",
-    "glossYue": "唔好，畀兩成部分退款，或者如果佢想要，就畀店內購物金。",
+    "glossYue": "唔好，退兩成畀佢，或者按佢嘅意願改畀店內購物金。",
     "audio": "assets/audio/lines/w10-l4.mp3",
     "audioSlow": "assets/audio/lines/w10-l4-slow.mp3",
-    "say": "No, offer a partial [[ɹˈiːfʌnd]] of twenty percent, or store credit if she prefers."
+    "say": "No, offer a partial [[ɹˈiːfʌnd]] of twenty percent, or store credit if she prefers.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "w10-l5",
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "How much store credit should we offer her?",
-    "glossYue": "應該畀佢幾多購物金？",
+    "glossYue": "我哋應該畀佢幾多店內購物金？",
     "audio": "assets/audio/lines/w10-l5.mp3",
     "audioSlow": "assets/audio/lines/w10-l5-slow.mp3",
-    "say": "How much store credit should we offer her?"
+    "say": "How much store credit should we offer her?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w10-l6",
@@ -5511,7 +5520,7 @@
     "speaker": "ren",
     "speakerLabel": "Ren",
     "text": "Say we'll call her tomorrow to follow up, and thank her for her patience.",
-    "glossYue": "話我哋聽日會打電話跟進，同埋多謝佢耐心等候。",
+    "glossYue": "話畀佢知我哋聽日會打電話畀佢跟進，仲要多謝佢耐心等候。",
     "audio": "assets/audio/lines/w10-l8.mp3",
     "audioSlow": "assets/audio/lines/w10-l8-slow.mp3",
     "say": "Say we'll call her tomorrow to follow up, and thank her for her patience."
@@ -6049,40 +6058,44 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Yes, twelve hours. My manager approved them on the twenty-eighth.",
-    "glossYue": "係，十二個鐘。我上司二十八號批咗。",
+    "glossYue": "係，十二個鐘。我上司二十八號批咗呢啲加班鐘數。",
     "audio": "assets/audio/lines/w11-l3.mp3",
     "audioSlow": "assets/audio/lines/w11-l3-slow.mp3",
-    "say": "Yes, twelve hours. My manager approved them on the twenty-eighth."
+    "say": "Yes, twelve hours. My manager approved them on the twenty-eighth.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w11-l4",
     "speaker": "nina",
     "speakerLabel": "Nina",
     "text": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
-    "glossYue": "明白。計糧截數日係二十五號，所以冇計入。",
+    "glossYue": "明白。批嗰陣已經過咗二十五號嘅截數日，所以嗰啲加班鐘數冇計入去。",
     "audio": "assets/audio/lines/w11-l4.mp3",
     "audioSlow": "assets/audio/lines/w11-l4-slow.mp3",
-    "say": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included."
+    "say": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
+    "kokoroSpeaker": 2
   },
   {
     "id": "w11-l5",
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Oh, OK. Will I get paid for them next month?",
-    "glossYue": "哦，好。下個月會唔會出呢筆？",
+    "glossYue": "哦，明白。咁我下個月會唔會收到嗰筆加班費？",
     "audio": "assets/audio/lines/w11-l5.mp3",
     "audioSlow": "assets/audio/lines/w11-l5-slow.mp3",
-    "say": "Oh, OK. Will I get paid for them next month?"
+    "say": "Oh, OK. Will I get paid for them next month?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w11-l6",
     "speaker": "nina",
     "speakerLabel": "Nina",
     "text": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
-    "glossYue": "會，會出喺你四月嘅糧單。稅同強積金都會一齊調整。",
+    "glossYue": "會，嗰啲加班鐘數會列喺你四月嘅糧單。你嘅稅款同強積金都會一齊調整。",
     "audio": "assets/audio/lines/w11-l6.mp3",
     "audioSlow": "assets/audio/lines/w11-l6-slow.mp3",
-    "say": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too."
+    "say": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
+    "kokoroSpeaker": 2
   },
   {
     "id": "w11-l7",
@@ -6678,7 +6691,7 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Could we book half an hour for my performance review soon?",
-    "glossYue": "可唔可以快啲預約半個鐘嘅績效面談？",
+    "glossYue": "我哋可唔可以盡快約半個鐘，做我嘅績效面談？",
     "audio": "assets/audio/lines/w12-l1.mp3",
     "audioSlow": "assets/audio/lines/w12-l1-slow.mp3",
     "say": "Could we book half an hour for my performance review soon?"
@@ -6718,7 +6731,7 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Could our training budget cover a short sales course next month, please?",
-    "glossYue": "培訓預算可唔可以支付下個月一個短期銷售課程？",
+    "glossYue": "我哋嘅培訓預算夠唔夠支付下個月嘅短期銷售課程？",
     "audio": "assets/audio/lines/w12-l5.mp3",
     "audioSlow": "assets/audio/lines/w12-l5-slow.mp3",
     "say": "Could our training budget cover a short sales course next month, please?"
@@ -6738,7 +6751,7 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Will you email a written summary after we set the next goals?",
-    "glossYue": "我哋定咗下一批目標之後，你會唔會發電郵講份總結？",
+    "glossYue": "我哋定好下一輪目標之後，你會唔會電郵份書面總結畀我？",
     "audio": "assets/audio/lines/w12-l7.mp3",
     "audioSlow": "assets/audio/lines/w12-l7-slow.mp3",
     "say": "Will you email a written summary after we set the next goals?"
@@ -6748,7 +6761,7 @@
     "speaker": "nina",
     "speakerLabel": "Nina",
     "text": "Yes. I'll email you that summary once we agree the new goals.",
-    "glossYue": "會。新目標同意之後我會發電郵講嗰份總結。",
+    "glossYue": "會。我哋定好新目標之後，我會電郵份總結畀你。",
     "audio": "assets/audio/lines/w12-l8.mp3",
     "audioSlow": "assets/audio/lines/w12-l8-slow.mp3",
     "say": "Yes. I'll email you that summary once we agree the new goals."

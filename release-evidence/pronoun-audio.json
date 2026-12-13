@@ -1,0 +1,586 @@
+{
+  "prior_commit": "81f5dae139f8ab280cd3364dae1da9567ae6c87c",
+  "human_listened": false,
+  "pairs": {
+    "assets/audio/lines/w10-l5.mp3": {
+      "caption": "How much store credit should we offer her?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "c9f3bad95026aceeae6f3c3a71421e7a5df57d81721ff1b037a7cfb26b74d581",
+        "transcripts": {
+          "base.en": "How much store credit should we offer her? //",
+          "small.en": "How much store credit should we offer her?",
+          "parakeet": "How much store credit should we offer her?"
+        }
+      },
+      "slow": {
+        "sha256": "0184acfe3abd8782ce0355f39cdae4396fe60bce4dc4051771aa60a4355100c1",
+        "transcripts": {
+          "base.en": "How much store credit should we offer her?",
+          "small.en": "How much store credit should we offer her?",
+          "parakeet": "How much store credit should we offer her?"
+        }
+      }
+    },
+    "assets/audio/words/your-det-md0.mp3": {
+      "caption": "May I see your boarding pass?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "ea7363a3675aa12a7ecd3ed118d34faff8f4e16f80741e3c76385380a905dd52",
+        "transcripts": {
+          "base.en": "May I see your boarding pass?",
+          "small.en": "May I see your boarding pass?",
+          "parakeet": "May I see your boarding pass?"
+        }
+      },
+      "slow": {
+        "sha256": "b1f44a754880d38f65305da4770ba6f5f0829540fccf1b6e498081c329c898f4",
+        "transcripts": {
+          "base.en": "May I see your boarding pass?",
+          "small.en": "May I see your boarding pass?",
+          "parakeet": "May I see your boarding pass."
+        }
+      }
+    },
+    "assets/audio/words/which-det-word.mp3": {
+      "caption": "which",
+      "speaker": 1,
+      "normal": {
+        "sha256": "21bd815595d8e613e2802542e7f98389353a4195723383e72f2f9834a8e904df",
+        "transcripts": {
+          "base.en": "Which",
+          "small.en": "Witch",
+          "parakeet": "Which"
+        }
+      },
+      "slow": {
+        "sha256": "efe54bf39b1b6f93dd597926025a8f8bd6ad65bec6a967522fc247dee18f68cc",
+        "transcripts": {
+          "base.en": "Which",
+          "small.en": "witch",
+          "parakeet": "But which?"
+        }
+      }
+    },
+    "assets/audio/words/we-pron-md0.mp3": {
+      "caption": "We need two seats together.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "de836f17aa12d0fe01da18ba4e838f9a8c522c52b47829d890a6881ed5a8c3b3",
+        "transcripts": {
+          "base.en": "We need two seats together.",
+          "small.en": "We need two seats together.",
+          "parakeet": "We need two seats together."
+        }
+      },
+      "slow": {
+        "sha256": "9b261ae5eb0dfe879b7b6bb6432e7f2d0af4b3f083fb5ee281dcdaf9f5fbcb03",
+        "transcripts": {
+          "base.en": "We need two seats together",
+          "small.en": "We need two seats together.",
+          "parakeet": "We need two seats together."
+        }
+      }
+    },
+    "assets/audio/words/it-pron-md0.mp3": {
+      "caption": "The brooch is ready. Do you want to hold it?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "805a739331de1e0d49d328f5b8b4b5b868e656a9525d6918f7c554bfe260cf33",
+        "transcripts": {
+          "base.en": "The brooch is ready, do you want to hold it? //",
+          "small.en": "The brooch is ready, do you want to hold it?",
+          "parakeet": "The brooch is ready. Do you want to hold it?"
+        }
+      },
+      "slow": {
+        "sha256": "339c7504a5141e0b8288c85152ac4c7b84b7254f46fcf64267da959704aa5357",
+        "transcripts": {
+          "base.en": "The brooch is ready. Do you want to hold it? //",
+          "small.en": "The brooch is ready. Do you want to hold it?",
+          "parakeet": "The brooch is ready. Do you want to hold it?"
+        }
+      }
+    },
+    "assets/audio/words/it-pron-md1.mp3": {
+      "caption": "Yes. It feels lighter than I thought.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "2b02563969f20a188ef50fdd8054da234db5382a67c89c672dfbaf7e94e296b0",
+        "transcripts": {
+          "base.en": "Yes, it feels lighter than I thought.",
+          "small.en": "Yes, it feels lighter than I thought.",
+          "parakeet": "Yes, it feels lighter than I thought."
+        }
+      },
+      "slow": {
+        "sha256": "dbbe106486891bbff3b90e1c1f15a0beba2997c84a0980bf922e3987813654ee",
+        "transcripts": {
+          "base.en": "Yes, it feels lighter than I thought.",
+          "small.en": "Yes, it feels lighter than I thought.",
+          "parakeet": "Yes, it feels lighter than I thought."
+        }
+      }
+    },
+    "assets/audio/words/me-pron-md0.mp3": {
+      "caption": "Can you help me with this bag?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "3359b29658abdc8088ef660fcfb1accdefdd876d615fa70a955c6ba6e9e33535",
+        "transcripts": {
+          "base.en": "Can you help me with this bag?",
+          "small.en": "Can you help me with this bag?",
+          "parakeet": "Can you help me with this bag?"
+        }
+      },
+      "slow": {
+        "sha256": "42a9feb64bfbc8129f904a1311956a24bbb4b0a5b1b7b480e826812f970234ac",
+        "transcripts": {
+          "base.en": "Can you help me with this bag?",
+          "small.en": "Can you help me with this bag?",
+          "parakeet": "Can you help me with this bag?"
+        }
+      }
+    },
+    "assets/audio/words/you-pron-md0.mp3": {
+      "caption": "Are you the duty manager?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "12b0a9eab03dba70c1992430bd22546c226cda4b41d1dc9a3a3691e47ffa564a",
+        "transcripts": {
+          "base.en": "Are you the duty manager?",
+          "small.en": "Are you the duty manager?",
+          "parakeet": "Are you the duty manager?"
+        }
+      },
+      "slow": {
+        "sha256": "dcd7dbc2d150078732c2a1882336a77abb5d56b6ae80867f2237da98307c142b",
+        "transcripts": {
+          "base.en": "Are you the duty manager?",
+          "small.en": "Are you the duty manager?",
+          "parakeet": "Are you the duty manager?"
+        }
+      }
+    },
+    "assets/audio/words/anything-pron-md0.mp3": {
+      "caption": "Is there anything you cannot eat in this stew?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "b62718d1e0140a1fdd2b2fb06036a96b023184dd1b6df05a71a903dd47f2ed2a",
+        "transcripts": {
+          "base.en": "Is there anything you cannot eat in this stew?",
+          "small.en": "Is there anything you cannot eat in this stew?",
+          "parakeet": "Is there anything you cannot eat in this stew?"
+        }
+      },
+      "slow": {
+        "sha256": "9c90f5573f3e5e27c24fe6f66c518d0607d40200518be14a5816c5a34546d6f0",
+        "transcripts": {
+          "base.en": "Is there anything you cannot eat in this stew?",
+          "small.en": "Is there anything you cannot eat in this stew?",
+          "parakeet": "Is there anything you cannot eat in this stew?"
+        }
+      }
+    },
+    "assets/audio/words/this-det-md0.mp3": {
+      "caption": "This necklace looks lovely up close.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "747789877a731d6555203d95a64600ce62105b6bf356beec32d2af289fe7e399",
+        "transcripts": {
+          "base.en": "This necklace looks lovely up close.",
+          "small.en": "This necklace looks lovely up close.",
+          "parakeet": "This necklace looks lovely up close."
+        }
+      },
+      "slow": {
+        "sha256": "bf53c83564a6d8533150be18324d9cc7a63de54ed2d308b68bca1c0aa718f64f",
+        "transcripts": {
+          "base.en": "This necklace looks lovely up close.",
+          "small.en": "This necklace looks lovely up close.",
+          "parakeet": "This necklace looks lovely up close."
+        }
+      }
+    },
+    "assets/audio/words/what-det.mp3": {
+      "caption": "What size bag do you need?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "eafbf8e4e382648f36c03dcd90eb1dcd17c47cbb88b3b7550552e96d3e32257b",
+        "transcripts": {
+          "base.en": "What size bag do you need?",
+          "small.en": "What size bag do you need?",
+          "parakeet": "What size bag do you need?"
+        }
+      },
+      "slow": {
+        "sha256": "eb294039908f3c4e1751dd167e32ff89a49fa0669e3968f64a9edd9b3790f6b9",
+        "transcripts": {
+          "base.en": "What size bag do you need?",
+          "small.en": "What size bag do you need?",
+          "parakeet": "What size bag do you need?"
+        }
+      }
+    },
+    "assets/audio/words/what-det-md1.mp3": {
+      "caption": "Grey. What size is the long one?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "ca8fd11a512424b6dac2f03968799198c5ef02107c405cf7a75ddaa898b1f38b",
+        "transcripts": {
+          "base.en": "Gray, what size is the long one?",
+          "small.en": "Gray, what size is the long one?",
+          "parakeet": "Gray, what size is the long one?"
+        }
+      },
+      "slow": {
+        "sha256": "9413e4cc1ba4eb0ff81a85ff06dae8bac6312d9a8fb4718a8dd925231e769a67",
+        "transcripts": {
+          "base.en": "Gray, what size is the long one?",
+          "small.en": "Gray, what size is the long one?",
+          "parakeet": "Gray, what size is the long one?"
+        }
+      }
+    },
+    "assets/audio/lines/j9-l7.mp3": {
+      "caption": "Would it help if we gave you a replacement while the workshop repairs yours?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "c69d2711ccc376dd596568d2eec088ee7a1fed75b921b0e0e10da496dc51eec8",
+        "transcripts": {
+          "base.en": "Would it help if we gave you a replacement while the workshop repairs yours?",
+          "small.en": "Would it help if we gave you a replacement while the workshop repairs yours?",
+          "parakeet": "Would it help if we gave you a replacement while the workshop repairs yours?"
+        }
+      },
+      "slow": {
+        "sha256": "8d4555a4f0ff6949d6fe1939084ca3d5a2e5fef09c626d1d49dc5ed2ba6c9ad2",
+        "transcripts": {
+          "base.en": "Would it help if we gave you a replacement while the workshop repairs yours?",
+          "small.en": "Would it help if we gave you a replacement while the workshop repairs yours?",
+          "parakeet": "Would it help if we gave you a replacement while the workshop repairs yours?"
+        }
+      }
+    },
+    "assets/audio/lines/w3-l6.mp3": {
+      "caption": "Agreed. I'll ask her after the call. Shall we move on to the next item?",
+      "speaker": 6,
+      "normal": {
+        "sha256": "989ad7499b3346fac952c8050cd595906cfd21a67c3409414147813dd3c5ddc0",
+        "transcripts": {
+          "base.en": "Agreed, I'll ask her after the call. Shall we move on to the next item?",
+          "small.en": "Agreed. I'll ask her after the call. Shall we move on to the next item?",
+          "parakeet": "Agreed. I'll ask her after the call. Shall we move on to the next item?"
+        }
+      },
+      "slow": {
+        "sha256": "1068e626ea32458f5edcc7cd713c2e0c6700d0e9c7212c4be46285b69ac62037",
+        "transcripts": {
+          "base.en": "Agreed, I'll ask her after the call. Shall we move on to the next item?",
+          "small.en": "Agreed. I'll ask her after the call. Shall we move on to the next item?",
+          "parakeet": "Agreed. I'll ask her after the call. Shall we move on to the next item?"
+        }
+      }
+    },
+    "assets/audio/lines/w3-l8.mp3": {
+      "caption": "Let's wrap up, and she'll let us know on Friday.",
+      "speaker": 6,
+      "normal": {
+        "sha256": "41252308f18a7d590e650b8151122e234525fefb2f6610ce4c1fb7c767a897d5",
+        "transcripts": {
+          "base.en": "Let's wrap up and she'll let us know on Friday.",
+          "small.en": "Let's wrap up and she'll let us know on Friday.",
+          "parakeet": "Let's wrap up and she'll let us know on Friday."
+        }
+      },
+      "slow": {
+        "sha256": "024fc8ceebdf0ee2c0682655c3a7a6f0d112873a13c61836cbf3ac1ce9f635bd",
+        "transcripts": {
+          "base.en": "Let's wrap up and she'll let us know on Friday.",
+          "small.en": "Let's wrap up and she'll let us know on Friday.",
+          "parakeet": "Let's wrap up and she'll let us know on Friday."
+        }
+      }
+    },
+    "assets/audio/lines/w8-l7.mp3": {
+      "caption": "That task is mine, and I'll call the client on Friday.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "1e6eaccccdc59db7983c13b03edf542624276b048837eceb417401f8a2451a18",
+        "transcripts": {
+          "base.en": "That task is mine and I'll call the client on Friday.",
+          "small.en": "That task is mine and I'll call the client on Friday.",
+          "parakeet": "That task is mine, and I'll call the client on Friday."
+        }
+      },
+      "slow": {
+        "sha256": "b7636de05ff7b2063b0dc83e4c251ce58138a69bd9ca3c4bc7a9b9c9d0bfbcde",
+        "transcripts": {
+          "base.en": "That task is mine, and I'll call the client on Friday.",
+          "small.en": "That task is mine, and I'll call the client on Friday.",
+          "parakeet": "That task is mine, and I'll call the client on Friday."
+        }
+      }
+    },
+    "assets/audio/lines/w11-l3.mp3": {
+      "caption": "Yes, twelve hours. My manager approved them on the twenty-eighth.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "b396f4a227c633825fd8fee623fb33310ecd22a7fa34d3a77fcbb875cb845805",
+        "transcripts": {
+          "base.en": "Yes 12 hours, my manager approved them on the 28th.",
+          "small.en": "Yes, 12 hours. My manager approved them on the 28th.",
+          "parakeet": "Yes, twelve hours. My manager approved them on the twenty eighth."
+        }
+      },
+      "slow": {
+        "sha256": "11536a21b6bc9039bec5435e61af96882466ee542c1653f7a632223c3b3ab168",
+        "transcripts": {
+          "base.en": "Yes 12 hours, my manager approved them on the 28th.",
+          "small.en": "Yes, 12 hours. My manager approved them on the 28th.",
+          "parakeet": "Yes, twelve hours. My manager approved them on the twenty-eighth."
+        }
+      }
+    },
+    "assets/audio/lines/w11-l4.mp3": {
+      "caption": "I see. That was after the payroll deadline on the twenty-fifth, so they weren't included.",
+      "speaker": 2,
+      "normal": {
+        "sha256": "4144e7f6dcf2490824b16a1af9b238d59a24a9e4cbb1e2a290cc07e53e3e6acb",
+        "transcripts": {
+          "base.en": "I see that was after the payroll deadline on the 25th, so they weren't included.",
+          "small.en": "I see that was after the payroll deadline on the 25th, so they weren't included.",
+          "parakeet": "I see that was after the payroll deadline on the twenty fifth, so they weren't included."
+        }
+      },
+      "slow": {
+        "sha256": "d74367b48a3b5a5ac9d2499bd560a73467d4966b3d340c39b804ab5377f6a2ca",
+        "transcripts": {
+          "base.en": "I see that was after the payroll deadline on the 25th, so they weren't included.",
+          "small.en": "I see that was after the payroll deadline on the 25th, so they weren't included.",
+          "parakeet": "I see that was after the payroll deadline on the twenty fifth, so they weren't included."
+        }
+      }
+    },
+    "assets/audio/lines/w11-l5.mp3": {
+      "caption": "Oh, OK. Will I get paid for them next month?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "53decc27ef5c54fa7c401c54c02c14425f5956348ab8aed19d5fe186db248d0e",
+        "transcripts": {
+          "base.en": "Oh okay, will I get paid for them next month?",
+          "small.en": "Oh, okay. Will I get paid for them next month?",
+          "parakeet": "Oh okay will I get paid for them next month."
+        }
+      },
+      "slow": {
+        "sha256": "16d1f5fd528c5bc0170012e0ecb9cbffc4b921c509b6e6e652cea1d871f67c23",
+        "transcripts": {
+          "base.en": "Oh okay, will I get paid for them next month?",
+          "small.en": "Oh, okay. Will I get paid for them next month?",
+          "parakeet": "Oh, okay. Will I get paid for them next month?"
+        }
+      }
+    },
+    "assets/audio/lines/w11-l6.mp3": {
+      "caption": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
+      "speaker": 2,
+      "normal": {
+        "sha256": "1e1ca5bf857b1fbd221213601085964ea43d22e607452b93eea229e9e9166312",
+        "transcripts": {
+          "base.en": "Yes, they'll be on your April pay slip, your tax and MPF will be adjusted too.",
+          "small.en": "Yes, they'll be on your April payslip. Your tax and MPF will be adjusted too.",
+          "parakeet": "Yes, they'll be on your April pay slip. Your tax and MPF will be adjusted too."
+        }
+      },
+      "slow": {
+        "sha256": "b65b90474d4f157ae78bb2c08d8100064941d3d863067368896e004aadec4660",
+        "transcripts": {
+          "base.en": "Yes, they'll be on your April pay slip. Your tax and MPF will be adjusted too.",
+          "small.en": "Yes, they'll be on your April pay slip. Your tax and MPF will be adjusted too.",
+          "parakeet": "Yes, they'll be on your April pay slip. Your tax and MPF will be adjusted too."
+        }
+      }
+    },
+    "assets/audio/lines/w1-l3.mp3": {
+      "caption": "She is not available, so please hold while I try the other line.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "15c97d980276889d78fee94f645c4e51c5a9bc5f9cb1e5f11798f2c28ef35703",
+        "transcripts": {
+          "base.en": "She is not available, so please hold while I try the other line.",
+          "small.en": "She is not available, so please hold while I try the other line.",
+          "parakeet": "She is not available, so please hold while I try the other line."
+        }
+      },
+      "slow": {
+        "sha256": "e1b5446ae0bdca32d9445d72dd206dc5ae8970b35ff174924619ca4f4e5a4d18",
+        "transcripts": {
+          "base.en": "She is not available, so please hold while I try the other line.",
+          "small.en": "She is not available, so please hold while I try the other line.",
+          "parakeet": "She is not available, so please hold while I try the other line."
+        }
+      }
+    },
+    "assets/audio/words/these-det.mp3": {
+      "caption": "These earrings are beautiful.",
+      "speaker": 2,
+      "normal": {
+        "sha256": "95b82b6910e79fd22f62f7b998e35bcdeb6f3659fe60b679ebd8428168fa8a2a",
+        "transcripts": {
+          "base.en": "These earrings are beautiful.",
+          "small.en": "These earrings are beautiful.",
+          "parakeet": "These earrings are beautiful."
+        }
+      },
+      "slow": {
+        "sha256": "89e32acafd22bdcb287f65248d7c6099d63cd059de8f21afd57de4dd1aaff8a0",
+        "transcripts": {
+          "base.en": "These earrings are beautiful.",
+          "small.en": "These earrings are beautiful.",
+          "parakeet": "These earrings are beautiful."
+        }
+      }
+    },
+    "assets/audio/words/your-det-md1.mp3": {
+      "caption": "Here it is. Is your lane for this flight?",
+      "speaker": 2,
+      "normal": {
+        "sha256": "0ae92c1005f603ef4af952d640bd0b80af5c471b162f0f4e1f9cf2e8005aa0a3",
+        "transcripts": {
+          "base.en": "Here it is, is your lane for this flight.",
+          "small.en": "Here it is, is your lane for this flight.",
+          "parakeet": "Here it is, is your lane for this flight"
+        }
+      },
+      "slow": {
+        "sha256": "a96dc1a34c494e419bda39492457b7ffdcc81a4687bf72356ef6f58d05edb376",
+        "transcripts": {
+          "base.en": "Here it is, is your lane for this flight?",
+          "small.en": "Here it is, is your lane for this flight.",
+          "parakeet": "Here it is, is your lane for this flight."
+        }
+      }
+    },
+    "assets/audio/lines/w10-l3.mp3": {
+      "caption": "Should we offer her a full refund?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "26cc0ae2ae20e3a568e163ec7bb666d5a90759f82d6ed2b3aa9ed42f1e655340",
+        "transcripts": {
+          "base.en": "Should we offer her a full refund?",
+          "small.en": "Should we offer her a full refund?",
+          "parakeet": "should we offer her a full refund?"
+        }
+      },
+      "slow": {
+        "sha256": "9e0998260f0443108a8c2c8f6042dd6b86d15afb5af7d73fb6f10c621e2c5b19",
+        "transcripts": {
+          "base.en": "Should we offer her a full refund?",
+          "small.en": "Should we offer her a full refund?",
+          "parakeet": "should we offer her a full refund."
+        }
+      }
+    },
+    "assets/audio/lines/w10-l4.mp3": {
+      "caption": "No, offer a partial refund of twenty percent, or store credit if she prefers.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "4a13af4635020272a20a8f682737ae57c12ff98ab3a27848fa199b1a5c3ed947",
+        "transcripts": {
+          "base.en": "No, offer a partial refund of 20% or store credit if she prefers.",
+          "small.en": "No, offer a partial refund of 20 percent or store credit if she prefers.",
+          "parakeet": "No. Offer a partial refund of 20% or store credit if she prefers."
+        }
+      },
+      "slow": {
+        "sha256": "04bc029628bb249a974818a1222a695ccf6156c5b529d7bd5395f47b60f48b14",
+        "transcripts": {
+          "base.en": "No, offer a partial refund of 20% or store credit if she prefers.",
+          "small.en": "No, offer a partial refund of 20 percent or store credit if she prefers.",
+          "parakeet": "No. Offer a partial refund of twenty per cent or store credit if she prefers."
+        }
+      }
+    },
+    "assets/audio/words/which-det-md1.mp3": {
+      "caption": "The blue lane. Which screen lists our flight?",
+      "speaker": 6,
+      "normal": {
+        "sha256": "a43b72e3203af4fb0d9ce1698cc1c8a9a0790b6a0de1a664fa21e7ca9512a39a",
+        "transcripts": {
+          "base.en": "The blue lane, which screen lists our flight.",
+          "small.en": "The blue lane, which screen lists our flight.",
+          "parakeet": "the Blue Lane, which screen lists our flight."
+        }
+      },
+      "slow": {
+        "sha256": "6436e961671278ffd82266d7d44eca1ddfe5337994ab25547d6696595b4e299e",
+        "transcripts": {
+          "base.en": "The blue lane, which screen lists our flight.",
+          "small.en": "The blue lane, which screen lists our flight.",
+          "parakeet": "The Blue Lane, which screen lists our flight."
+        }
+      }
+    },
+    "assets/audio/words/our-det-md0.mp3": {
+      "caption": "Our jewellery is in this glass case.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "260809898bf3aad1c463be287cd946d37354ed9e882410432018d448e90bafa8",
+        "transcripts": {
+          "base.en": "Our jewelry is in this glass case.",
+          "small.en": "Our jewelry is in this glass case.",
+          "parakeet": "Our jewelry is in this glass case."
+        }
+      },
+      "slow": {
+        "sha256": "d6be91bb73d60db599f3a50ca8d33ca3ac66aa1c200ca77c978b3512a97970de",
+        "transcripts": {
+          "base.en": "Our jewelry is in this glass case.",
+          "small.en": "Our jewelry is in this glass case.",
+          "parakeet": "Our jewelry is in this glass case."
+        }
+      }
+    },
+    "assets/audio/words/we-pron-md1.mp3": {
+      "caption": "We can move you to row five.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "25fe6acb23a2a1aa3d84a7541945067c2119b324f716d0b249a6b5cc3aa9c56f",
+        "transcripts": {
+          "base.en": "We can move you to row 5",
+          "small.en": "We can move you to row 5.",
+          "parakeet": "We can move you to row 5."
+        }
+      },
+      "slow": {
+        "sha256": "8639ff487115b4c1b2033872cc9e463f9a91694f88a75adb0869322adf78fbdd",
+        "transcripts": {
+          "base.en": "We can move you to row 5.",
+          "small.en": "We can move you to row 5.",
+          "parakeet": "We can move you to row five."
+        }
+      }
+    },
+    "assets/audio/lines/r11-l5.mp3": {
+      "caption": "Do they have any pork in them?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "d51250b469347fa57731c8a99589c91fe036ef79d5aae774e1c962d5dca96930",
+        "transcripts": {
+          "base.en": "Do they have any pork in them?",
+          "small.en": "Do they have any pork in them?",
+          "parakeet": "Do they have any pork in them?"
+        }
+      },
+      "slow": {
+        "sha256": "07d6a31bcfd0b50231641a1e14e7c68628b3e582931203d62f6f197abd317600",
+        "transcripts": {
+          "base.en": "Do they have any pork in them?",
+          "small.en": "Do they have any pork in them?",
+          "parakeet": "Do they have any pork in them?"
+        }
+      }
+    }
+  }
+}
