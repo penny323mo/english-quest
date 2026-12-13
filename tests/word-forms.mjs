@@ -28,7 +28,7 @@ function active(file) {
 
 test("both takes match the reviewed transcripts and slow speech is audibly extended", () => {
   const report = read("release-evidence/word-forms.json");
-  const ids = ["to-prep", "your-det", "know-verb", "meter-noun", "certified-adj", "perfect-adj",
+  const ids = ["keep-verb", "to-prep", "your-det", "know-verb", "meter-noun", "certified-adj", "perfect-adj",
     "password-noun", "emergency-noun", "transfer-verb", "transfer-verb-bag"];
   assert.deepEqual(Object.keys(report.cards).sort(), ids.sort());
   for (const id of ids) {

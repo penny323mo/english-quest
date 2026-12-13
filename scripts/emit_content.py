@@ -320,8 +320,8 @@ def build_items() -> None:
         piper="The [[wˈɪnd]] is strong tonight.")
     add("wind-verb", "wind", "verb", "turn-or-coil", "W AY1 N D", ["wind"],
         "上緊（鐘錶）；繞", "上发条；绕", "soeng5 gan2", ["wind the clock", "wind the rope"],
-        "Wind the clock tonight.", "今晚記得上鐘。",
-        piper="[[wˈaɪnd]] the clock tonight.")
+        "Please wind the clock before bed.", "臨瞓前請幫個鐘上鍊。",
+        piper="Please [[wˈaɪnd]] the clock before bed.")
     add("bass-noun-fish", "bass", "noun", "fish", "B AE1 S", ["bass"],
         "鱸魚", "鲈鱼", "lou4 jyu4", ["a bass fish", "striped bass"],
         "We caught a bass in the river.", "我哋喺河捉到一條鱸魚。",
@@ -1264,7 +1264,7 @@ FLAGS = [
         "wiktionary": ["noun /wɪnd/ GA", "verb /waɪnd/"],
         "freeDictionary": "API returned only /waɪnd/",
         "disagreement": "API missed the noun. CMUdict and Wiktionary agree on the split.",
-        "resolution": "wind-noun /wɪnd/ with carrier 'The wind is strong tonight.' wind-verb /waɪnd/ with carrier 'Wind the clock tonight.' Audio is phoneme-forced so the sense cannot flip.",
+        "resolution": "wind-noun /wɪnd/ with carrier 'The wind is strong tonight.' wind-verb /waɪnd/ with carrier 'Please wind the clock before bed.' Audio is phoneme-forced so the sense cannot flip.",
         "resolved": True,
         "taughtIpa": "/wɪnd/ noun, /waɪnd/ verb",
         "resolvedBy": "night-1 lexicographer",

@@ -102,6 +102,7 @@ async function runBrowser(browserType, browserName) {
     const me = await page.locator("nav.tabs[aria-label=\"主要\"] a", { hasText: "我" }).boundingBox();
     const meIcon = await page.locator("nav.tabs[aria-label=\"主要\"] a", { hasText: "我" }).locator("svg").boundingBox();
     check(`${tag} the stamp sits in the tab bar's bottom-right`, box && tabs && box.y >= tabs.y && box.y + box.height <= tabs.y + tabs.height + 0.5 && box.x + box.width <= tabs.x + tabs.width && box.x + box.width > me.x + me.width / 2, JSON.stringify(box));
+    check(`${tag} stamp has space below the touch targets`, me.y + me.height <= box.y);
     const labels = await page.locator('nav.tabs[aria-label="主要"] a').evaluateAll((els) => els.map((el) => {
       const range = document.createRange();
       range.selectNodeContents(el.lastChild);
@@ -111,8 +112,8 @@ async function runBrowser(browserType, browserName) {
     const covered = labels.filter((l) => overlaps(box, l)).map((l) => l.text);
     check(`${tag} the stamp is below every tab label`, covered.length === 0, covered.join(","));
     check(`${tag} the stamp does not cover the 我 icon`, !overlaps(box, meIcon), JSON.stringify(meIcon));
-    const floatBox = await page.locator(".daily-float").boundingBox().catch(() => null);
-    check(`${tag} the stamp does not cover 每日任務`, !overlaps(box, floatBox));
+    const dailyBox = await page.locator(".daily-entry").boundingBox();
+    check(`${tag} the stamp does not cover 每日任務`, dailyBox && !overlaps(box, dailyBox));
     if (shots) await page.screenshot({ path: path.join(shots, `version-${tag}-path.png`) });
 
     // A lesson has no stamp, so it never covers the lesson's buttons.
@@ -131,6 +132,8 @@ async function runBrowser(browserType, browserName) {
     check(`${tag} a later build on the server shows 有新版本`, (await newer.count()) === 1 && (await newer.innerText()).includes("有新版本"));
     if (await newer.count()) {
       const nb = await newer.boundingBox();
+      const meTab = await page.getByRole("link", {name:"我",exact:true}).boundingBox();
+      check(`${tag} version button does not steal a tab tap`, meTab.y + meTab.height <= nb.y);
       const tabLabels = await page.locator('nav.tabs[aria-label="主要"] a').evaluateAll((els) => els.map((el) => {
         const range = document.createRange();
         range.selectNodeContents(el.lastChild);

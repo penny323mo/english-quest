@@ -515,6 +515,71 @@
     "sha256": "c61924288dd8f6e1455139b6d891bdeb6f82f27e476734f356be27f879db784f",
     "speaker": 0
    }
+  },
+  "keep-verb": {
+   "say": "keep",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Keep",
+     "Keep",
+     "Keep",
+     "Keep.",
+     "Keep.",
+     "Keep"
+    ],
+    "parakeet": "Keep",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "base": "Keep",
+    "phones": [
+     "k",
+     "iː",
+     "b"
+    ],
+    "ending": "",
+    "speaker": 1,
+    "sha256": "e49da00f6e6684857bfe2c0ad8f1a18896f8cc70db8bac9dd5a7374469aa30f0",
+    "method": "Kokoro"
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Keep",
+     "Keep",
+     "Keep",
+     "Keep",
+     "Keep",
+     "Keep"
+    ],
+    "parakeet": "Keep",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "base": "Keep",
+    "phones": [
+     "k",
+     "iː",
+     "b"
+    ],
+    "ending": "",
+    "speaker": 1,
+    "sha256": "837d418fe140ae7a1848d98796cb9b990ebad287db5beca0cf20d2022a434756",
+    "method": "atempo 1/1.3"
+   }
   }
  }
 }

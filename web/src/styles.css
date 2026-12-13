@@ -91,13 +91,14 @@ a { color: inherit; }
 .tabs {
   position: relative;
   flex-shrink: 0;
-  height: var(--tab-h);
+  min-height: var(--tab-h);
   display: flex;
   background: var(--white);
   border-top: 1px solid var(--line);
   box-shadow: 0 -4px 16px rgba(31, 42, 55, 0.06);
   z-index: 5;
-  padding-bottom: env(safe-area-inset-bottom);
+  /* Reserve a separate row for the build stamp and its update button. */
+  padding-bottom: calc(16px + env(safe-area-inset-bottom));
 }
 .tabs a {
   flex: 1;
@@ -1122,7 +1123,7 @@ button:focus-visible, a:focus-visible, .choice:focus-visible, .token:focus-visib
   white-space: nowrap;
   pointer-events: none;
 }
-.version-badge.at-tabs { bottom: 1px; }
+.version-badge.at-tabs { bottom: calc(2px + env(safe-area-inset-bottom)); }
 .version-badge.at-screen { bottom: calc(env(safe-area-inset-bottom) + 3px); }
 .version-badge .ok { color: var(--success); }
 .version-badge.newer {

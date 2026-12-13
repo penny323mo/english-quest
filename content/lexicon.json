@@ -64,8 +64,9 @@
           "yue": "睇，每次都睇。",
           "audio": "assets/audio/words/read-verb-present-md1.mp3",
           "audioSlow": "assets/audio/words/read-verb-present-md1-slow.mp3",
-          "audioTextSha256": "e20fd6a29103dfbaa7ed4346e4119d015cf0211521e6c02687021902e4b00f81",
-          "say": "Yes. I [[ɹˈid]] it every time."
+          "audioTextSha256": "e4c3454fad9ca6131b713a16d0e23de4b9f8e66d4e1fa869e263fe2870ccecb4",
+          "say": "Yes. I [[ɹˈiːd]] it every time.",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -132,7 +133,8 @@
           "audio": "assets/audio/words/read-verb-past-md0.mp3",
           "audioSlow": "assets/audio/words/read-verb-past-md0-slow.mp3",
           "audioTextSha256": "78a91a9a190c8902406feeea288c30991519ee4fca21cebc881c1c298bb83844",
-          "say": "Have you [[ɹˈɛd]] the notice?"
+          "say": "Have you [[ɹˈɛd]] the notice?",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Yes. I read it yesterday.",
@@ -158,7 +160,8 @@
           "audio": "assets/audio/words/read-verb-past-md0.mp3",
           "audioSlow": "assets/audio/words/read-verb-past-md0-slow.mp3",
           "audioTextSha256": "78a91a9a190c8902406feeea288c30991519ee4fca21cebc881c1c298bb83844",
-          "say": "Have you [[ɹˈɛd]] the notice?"
+          "say": "Have you [[ɹˈɛd]] the notice?",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -278,8 +281,9 @@
           "yue": "呢場演唱會係咪現場嘅，定係錄低嘅？",
           "audio": "assets/audio/words/live-adj-md0.mp3",
           "audioSlow": "assets/audio/words/live-adj-md0-slow.mp3",
-          "audioTextSha256": "b11029945336e2bcee4abfe22c351c5f5080eb2db8c8004c8cbc0cf33bb4ec57",
-          "say": "Is the concert [[lˈaɪv]], or is it a recording?"
+          "audioTextSha256": "677a84a87da9f0a3c8bfd3b6baf0d46618a0bf2def36d382180326ba4bad7f42",
+          "say": "Is the concert [[lˈaɪv]], or is it [[ə]] recording?",
+          "kokoroSpeaker": 0
         },
         {
           "en": "It's a live show with live music.",
@@ -304,8 +308,9 @@
           "yue": "呢場演唱會係咪現場嘅，定係錄低嘅？",
           "audio": "assets/audio/words/live-adj-md0.mp3",
           "audioSlow": "assets/audio/words/live-adj-md0-slow.mp3",
-          "audioTextSha256": "b11029945336e2bcee4abfe22c351c5f5080eb2db8c8004c8cbc0cf33bb4ec57",
-          "say": "Is the concert [[lˈaɪv]], or is it a recording?"
+          "audioTextSha256": "677a84a87da9f0a3c8bfd3b6baf0d46618a0bf2def36d382180326ba4bad7f42",
+          "say": "Is the concert [[lˈaɪv]], or is it [[ə]] recording?",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -502,7 +507,8 @@
           "audio": "assets/audio/words/wind-noun-md0.mp3",
           "audioSlow": "assets/audio/words/wind-noun-md0-slow.mp3",
           "audioTextSha256": "fbea4f01f248e000b95ede6ed5c88c4930732c41e6b9a3034c6fc8d95e40df25",
-          "say": "The [[wˈɪnd]] is strong on the pier."
+          "say": "The [[wˈɪnd]] is strong on the pier.",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Hold your hat. That wind is cold.",
@@ -528,7 +534,8 @@
           "audio": "assets/audio/words/wind-noun-md0.mp3",
           "audioSlow": "assets/audio/words/wind-noun-md0-slow.mp3",
           "audioTextSha256": "fbea4f01f248e000b95ede6ed5c88c4930732c41e6b9a3034c6fc8d95e40df25",
-          "say": "The [[wˈɪnd]] is strong on the pier."
+          "say": "The [[wˈɪnd]] is strong on the pier.",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -555,9 +562,9 @@
         "wind the clock",
         "wind the rope"
       ],
-      "example": "Wind the clock tonight.",
-      "exampleYue": "今晚記得幫個鐘上鍊。",
-      "say": "[[wˈaɪnd]] the clock tonight.",
+      "example": "Please wind the clock before bed.",
+      "exampleYue": "臨瞓前請幫個鐘上鍊。",
+      "say": "Please [[wˈaɪnd]] the clock before bed.",
       "variants": [],
       "note": "",
       "sources": [
@@ -569,7 +576,7 @@
       "senseMismatch": false,
       "cmuLemma": "wind",
       "phrase": false,
-      "audioSha256": "f5f0cd028e7379d94dc8ca13cf0e5ed86d78a15c8640520ebd0296d557872553",
+      "audioSha256": "4e9c55ad9e10dc9fd492c647b91c91cb2c0a6318d97bf67c93ec26d01d742e72",
       "miniDialogue": [
         {
           "en": "How do I wind this watch?",
@@ -590,12 +597,13 @@
       ],
       "examples": [
         {
-          "en": "Wind the clock tonight.",
-          "yue": "今晚記得幫個鐘上鍊。",
+          "en": "Please wind the clock before bed.",
+          "yue": "臨瞓前請幫個鐘上鍊。",
           "audio": "assets/audio/words/wind-verb.mp3",
           "audioSlow": "assets/audio/words/wind-verb-slow.mp3",
-          "audioTextSha256": "1e1a48626d81949a16c7019664c025dc121951eede5865bd359be5ac60ae68ae",
-          "say": "[[wˈaɪnd]] the clock tonight."
+          "audioTextSha256": "dc6991345a6e8912b5fb6feb74a36cd770079a582e788bd6216a7877e1948b74",
+          "say": "Please [[wˈaɪnd]] the clock before bed.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "How do I wind this watch?",
@@ -605,7 +613,8 @@
           "audioTextSha256": "63704d5b9e1ab10a8c9cc740dedebf36d22795030b611042c545ad267804347e",
           "say": "How do I [[wˈaɪnd]] this watch?"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "bass-noun-fish",
@@ -632,7 +641,7 @@
       ],
       "example": "We caught a bass in the river.",
       "exampleYue": "我哋喺河捉到一條鱸魚。",
-      "say": "We caught a [[bˈæs]] in the river.",
+      "say": "We caught [[ə]] [[bˈæs]] in the river.",
       "variants": [],
       "note": "",
       "sources": [
@@ -644,15 +653,16 @@
       "senseMismatch": false,
       "cmuLemma": "bass",
       "phrase": false,
-      "audioSha256": "272eb4ce40b1cb427cbd90a3ad15a3b23f3b4f038a1d7316cbb502d50a80b55b",
+      "audioSha256": "a4de3155d84a5af9901945d949f06300832aeda998716fc00243134bbeddf677",
       "miniDialogue": [
         {
           "en": "We caught a bass near the old pier.",
           "yue": "我哋喺舊碼頭釣到條鱸魚。",
           "audio": "assets/audio/words/bass-noun-fish-md0.mp3",
           "audioSlow": "assets/audio/words/bass-noun-fish-md0-slow.mp3",
-          "audioTextSha256": "031ce53df6f7caae2a8e7ed9a2a939442d917655d72780416e2ae94f6a05443f",
-          "say": "We caught a [[bˈæs]] near the old pier."
+          "audioTextSha256": "478f759c84095a3c002fdc155b9f6da7f32aaa82eff413dab25f0b29c707f7c7",
+          "say": "We caught [[ə]] [[bˈæs]] near [[ðˈi]] old pier.",
+          "kokoroSpeaker": 3
         },
         {
           "en": "Ginger and steam would suit that fish.",
@@ -668,18 +678,21 @@
           "yue": "我哋喺河捉到一條鱸魚。",
           "audio": "assets/audio/words/bass-noun-fish.mp3",
           "audioSlow": "assets/audio/words/bass-noun-fish-slow.mp3",
-          "audioTextSha256": "da82674dedde6b6a43956b821795193a07dbc77685fbeac46365d9ede2910ddf",
-          "say": "We caught a [[bˈæs]] in the river."
+          "audioTextSha256": "55ecd9e28b8140ce6468030ae0ad6b786578facc5b3538ee7eeb60e57450bb36",
+          "say": "We caught [[ə]] [[bˈæs]] in the river.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "We caught a bass near the old pier.",
           "yue": "我哋喺舊碼頭釣到條鱸魚。",
           "audio": "assets/audio/words/bass-noun-fish-md0.mp3",
           "audioSlow": "assets/audio/words/bass-noun-fish-md0-slow.mp3",
-          "audioTextSha256": "031ce53df6f7caae2a8e7ed9a2a939442d917655d72780416e2ae94f6a05443f",
-          "say": "We caught a [[bˈæs]] near the old pier."
+          "audioTextSha256": "478f759c84095a3c002fdc155b9f6da7f32aaa82eff413dab25f0b29c707f7c7",
+          "say": "We caught [[ə]] [[bˈæs]] near [[ðˈi]] old pier.",
+          "kokoroSpeaker": 3
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "bass-noun-pitch",
@@ -876,14 +889,16 @@
           "audio": "assets/audio/words/close-adj-md0.mp3",
           "audioSlow": "assets/audio/words/close-adj-md0-slow.mp3",
           "audioTextSha256": "95881a7f4e9bfbb45e44c1bff4a0c3de7b6a0f6a6ba7034802cf323c839adccd",
-          "say": "Is your flat [[klˈoʊs]] to the night market?"
+          "say": "Is your flat [[klˈoʊs]] to the night market?",
+          "kokoroSpeaker": 0
         },
         {
           "en": "It is about five minutes on foot from here.",
           "yue": "由呢度行大概五分鐘。",
           "audio": "assets/audio/words/close-adj-md1.mp3",
           "audioSlow": "assets/audio/words/close-adj-md1-slow.mp3",
-          "audioTextSha256": "3d57d79f1ce7210bf49094b2f07480fc6e0d524d7b9d5d73f9e7cb7c2e17e2ff"
+          "audioTextSha256": "3d57d79f1ce7210bf49094b2f07480fc6e0d524d7b9d5d73f9e7cb7c2e17e2ff",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -901,7 +916,8 @@
           "audio": "assets/audio/words/close-adj-md0.mp3",
           "audioSlow": "assets/audio/words/close-adj-md0-slow.mp3",
           "audioTextSha256": "95881a7f4e9bfbb45e44c1bff4a0c3de7b6a0f6a6ba7034802cf323c839adccd",
-          "say": "Is your flat [[klˈoʊs]] to the night market?"
+          "say": "Is your flat [[klˈoʊs]] to the night market?",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -1030,7 +1046,9 @@
           "yue": "哈囉。熱奶茶，唔該。",
           "audio": "assets/audio/words/hi-intj-md1.mp3",
           "audioSlow": "assets/audio/words/hi-intj-md1-slow.mp3",
-          "audioTextSha256": "fd3f910343f8f1a715a74e5db880f7512761db5fdb6ffa2520d3e61a8072cbe1"
+          "audioTextSha256": "501f1fcb81bc08b2c4b8badeb89bfec4297ff83411f8df766172622771c1ee7d",
+          "say": "Hi. [[ɐ]] hot milk tea, please.",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -1094,7 +1112,8 @@
           "yue": "你慢慢吸啖氣再答我。",
           "audio": "assets/audio/words/breath-noun-md0.mp3",
           "audioSlow": "assets/audio/words/breath-noun-md0-slow.mp3",
-          "audioTextSha256": "28e9e4bdba455691b47d2e4878922cc9e6af266833a3f5a23620af3d2fe4fa1b"
+          "audioTextSha256": "28e9e4bdba455691b47d2e4878922cc9e6af266833a3f5a23620af3d2fe4fa1b",
+          "kokoroSpeaker": 3
         },
         {
           "en": "Sorry, I was rushing my words just then.",
@@ -1117,7 +1136,8 @@
           "yue": "你慢慢吸啖氣再答我。",
           "audio": "assets/audio/words/breath-noun-md0.mp3",
           "audioSlow": "assets/audio/words/breath-noun-md0-slow.mp3",
-          "audioTextSha256": "28e9e4bdba455691b47d2e4878922cc9e6af266833a3f5a23620af3d2fe4fa1b"
+          "audioTextSha256": "28e9e4bdba455691b47d2e4878922cc9e6af266833a3f5a23620af3d2fe4fa1b",
+          "kokoroSpeaker": 3
         }
       ]
     },
@@ -1309,14 +1329,17 @@
           "yue": "你可唔可以拉住 sheep 嘅長元音？",
           "audio": "assets/audio/words/long-adj-md0.mp3",
           "audioSlow": "assets/audio/words/long-adj-md0-slow.mp3",
-          "audioTextSha256": "037f2ddb3737375f45011fdadb9c602951878b32643a873619a12980f5149f91"
+          "audioTextSha256": "d15c700004c7d9150b8fa4f9c31896b348b3ea50bb7caadab0733a952ebdbb04",
+          "say": "[[kən]] you hold the long vowel in sheep?",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I can. That long vowel glides out.",
           "yue": "得。嗰個長音會滑出去。",
           "audio": "assets/audio/words/long-adj-md1.mp3",
           "audioSlow": "assets/audio/words/long-adj-md1-slow.mp3",
-          "audioTextSha256": "6ec2067bb18a5c2306f044680f044a2b5886964137eb3fcf320d5918cf9100f8"
+          "audioTextSha256": "6ec2067bb18a5c2306f044680f044a2b5886964137eb3fcf320d5918cf9100f8",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -1333,7 +1356,9 @@
           "yue": "你可唔可以拉住 sheep 嘅長元音？",
           "audio": "assets/audio/words/long-adj-md0.mp3",
           "audioSlow": "assets/audio/words/long-adj-md0-slow.mp3",
-          "audioTextSha256": "037f2ddb3737375f45011fdadb9c602951878b32643a873619a12980f5149f91"
+          "audioTextSha256": "d15c700004c7d9150b8fa4f9c31896b348b3ea50bb7caadab0733a952ebdbb04",
+          "say": "[[kən]] you hold the long vowel in sheep?",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -1452,7 +1477,8 @@
           "yue": "你有冇見到羊？",
           "audio": "assets/audio/words/sheep-noun-md0.mp3",
           "audioSlow": "assets/audio/words/sheep-noun-md0-slow.mp3",
-          "audioTextSha256": "18d766c4f1653fa4bbee56590e27552fa8efa71b3f47064ba1c512a8725420d7"
+          "audioTextSha256": "18d766c4f1653fa4bbee56590e27552fa8efa71b3f47064ba1c512a8725420d7",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Yes, we saw one sheep on the farm.",
@@ -1475,7 +1501,8 @@
           "yue": "你有冇見到羊？",
           "audio": "assets/audio/words/sheep-noun-md0.mp3",
           "audioSlow": "assets/audio/words/sheep-noun-md0-slow.mp3",
-          "audioTextSha256": "18d766c4f1653fa4bbee56590e27552fa8efa71b3f47064ba1c512a8725420d7"
+          "audioTextSha256": "18d766c4f1653fa4bbee56590e27552fa8efa71b3f47064ba1c512a8725420d7",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -1748,7 +1775,8 @@
           "yue": "姓陳，同護照上面一樣。",
           "audio": "assets/audio/words/again-adv-md1.mp3",
           "audioSlow": "assets/audio/words/again-adv-md1-slow.mp3",
-          "audioTextSha256": "b5f1c70e0a894d3275daa8aa6534780ac74e59f5524ae09841926813feef5e14"
+          "audioTextSha256": "b5f1c70e0a894d3275daa8aa6534780ac74e59f5524ae09841926813feef5e14",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -1806,7 +1834,7 @@
       "senseMismatch": false,
       "cmuLemma": "about",
       "phrase": false,
-      "audioSha256": "f953619ca4d3c6e0f2af02d4d89c8064e69a7d56bc5af13f16721dc6e3108005",
+      "audioSha256": "7df5d0e7fdcae1ef5dbd395231a500f423acb8eff27a41c0eace0f5eadf9b580",
       "miniDialogue": [
         {
           "en": "What is this form about?",
@@ -1829,7 +1857,8 @@
           "yue": "我哋傾起嗰次旅行。",
           "audio": "assets/audio/words/about-prep.mp3",
           "audioSlow": "assets/audio/words/about-prep-slow.mp3",
-          "audioTextSha256": "27b8e4f86a857bf5df558fe724f271a8f8288e6baf3164c417d3bfbc9ebbbadc"
+          "audioTextSha256": "27b8e4f86a857bf5df558fe724f271a8f8288e6baf3164c417d3bfbc9ebbbadc",
+          "kokoroSpeaker": 1
         },
         {
           "en": "What is this form about?",
@@ -1838,7 +1867,8 @@
           "audioSlow": "assets/audio/words/about-prep-md0-slow.mp3",
           "audioTextSha256": "9c2ca5823e1ca86735ae84cc145fb75f0c21b18bc91467d5a8a9897ce4d268b5"
         }
-      ]
+      ],
+      "kokoroSpeaker": 1
     },
     {
       "id": "relax-verb",
@@ -1892,7 +1922,8 @@
           "yue": "得，放鬆到登機。",
           "audio": "assets/audio/words/relax-verb-md1.mp3",
           "audioSlow": "assets/audio/words/relax-verb-md1-slow.mp3",
-          "audioTextSha256": "780ac6f1cfbf2955536a2f5385aece5f47fb867d102f0c9ef2fd330fe10e44e9"
+          "audioTextSha256": "780ac6f1cfbf2955536a2f5385aece5f47fb867d102f0c9ef2fd330fe10e44e9",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -2099,7 +2130,8 @@
           "yue": "手提袋要夠輕先放得入櫃。",
           "audio": "assets/audio/words/light-adj-md0.mp3",
           "audioSlow": "assets/audio/words/light-adj-md0-slow.mp3",
-          "audioTextSha256": "71dcdac65171bed8d02834db32b4991723471cad36b403b94d392bc6f430a07e"
+          "audioTextSha256": "71dcdac65171bed8d02834db32b4991723471cad36b403b94d392bc6f430a07e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I already took the books out of it.",
@@ -2122,7 +2154,8 @@
           "yue": "手提袋要夠輕先放得入櫃。",
           "audio": "assets/audio/words/light-adj-md0.mp3",
           "audioSlow": "assets/audio/words/light-adj-md0-slow.mp3",
-          "audioTextSha256": "71dcdac65171bed8d02834db32b4991723471cad36b403b94d392bc6f430a07e"
+          "audioTextSha256": "71dcdac65171bed8d02834db32b4991723471cad36b403b94d392bc6f430a07e",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -2176,7 +2209,8 @@
           "yue": "我個名叫 Tom。好開心你問。",
           "audio": "assets/audio/words/name-noun-md1.mp3",
           "audioSlow": "assets/audio/words/name-noun-md1-slow.mp3",
-          "audioTextSha256": "e409406f11c11e8333c64350c3c1c045b21a8a5464b495940cb140444b9c13e6"
+          "audioTextSha256": "e409406f11c11e8333c64350c3c1c045b21a8a5464b495940cb140444b9c13e6",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -2537,7 +2571,8 @@
           "yue": "得，請坐。",
           "audio": "assets/audio/words/sit-verb-md1.mp3",
           "audioSlow": "assets/audio/words/sit-verb-md1-slow.mp3",
-          "audioTextSha256": "62416e00f7bd3e84fc84f632705d5b2fe8a9479766363270db24c2cda17cd624"
+          "audioTextSha256": "62416e00f7bd3e84fc84f632705d5b2fe8a9479766363270db24c2cda17cd624",
+          "kokoroSpeaker": 4
         }
       ],
       "examples": [
@@ -2608,7 +2643,9 @@
           "yue": "冇。呢個位你坐得。",
           "audio": "assets/audio/words/seat-noun-md1.mp3",
           "audioSlow": "assets/audio/words/seat-noun-md1-slow.mp3",
-          "audioTextSha256": "d68a37127b3733a223e0bb7ca3df2fd3a63f39aa59431f64103103e54e640f94"
+          "audioTextSha256": "c76fb121aa47f89854a2e350fedf4fdb8953eac48df02eb7155f957fc5413e73",
+          "say": "No. You [[kən]] have this seat.",
+          "kokoroSpeaker": 3
         }
       ],
       "examples": [
@@ -2672,7 +2709,8 @@
           "yue": "呢杯茉莉茶加蜜好飲。",
           "audio": "assets/audio/words/good-adj-md0.mp3",
           "audioSlow": "assets/audio/words/good-adj-md0-slow.mp3",
-          "audioTextSha256": "c7bd41fafafacb0183195e02e78a107a43ce42d7ed65bd840a11d208881de405"
+          "audioTextSha256": "c7bd41fafafacb0183195e02e78a107a43ce42d7ed65bd840a11d208881de405",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I can pour a second cup for you.",
@@ -2695,7 +2733,8 @@
           "yue": "呢杯茉莉茶加蜜好飲。",
           "audio": "assets/audio/words/good-adj-md0.mp3",
           "audioSlow": "assets/audio/words/good-adj-md0-slow.mp3",
-          "audioTextSha256": "c7bd41fafafacb0183195e02e78a107a43ce42d7ed65bd840a11d208881de405"
+          "audioTextSha256": "c7bd41fafafacb0183195e02e78a107a43ce42d7ed65bd840a11d208881de405",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -2751,7 +2790,8 @@
           "yue": "今朝貨車送到。",
           "audio": "assets/audio/words/morning-noun-md1.mp3",
           "audioSlow": "assets/audio/words/morning-noun-md1-slow.mp3",
-          "audioTextSha256": "525a9a5ba0f36cab96eccce6ac168968d2046f49b99bfa2ccc9bbd917595d760"
+          "audioTextSha256": "525a9a5ba0f36cab96eccce6ac168968d2046f49b99bfa2ccc9bbd917595d760",
+          "kokoroSpeaker": 0
         }
       ],
       "examples": [
@@ -2767,7 +2807,8 @@
           "yue": "今朝貨車送到。",
           "audio": "assets/audio/words/morning-noun-md1.mp3",
           "audioSlow": "assets/audio/words/morning-noun-md1-slow.mp3",
-          "audioTextSha256": "525a9a5ba0f36cab96eccce6ac168968d2046f49b99bfa2ccc9bbd917595d760"
+          "audioTextSha256": "525a9a5ba0f36cab96eccce6ac168968d2046f49b99bfa2ccc9bbd917595d760",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -2819,7 +2860,8 @@
           "yue": "聽日下晝喺碼頭見好唔好？",
           "audio": "assets/audio/words/afternoon-noun-md0.mp3",
           "audioSlow": "assets/audio/words/afternoon-noun-md0-slow.mp3",
-          "audioTextSha256": "309264557826514bf47d5f7bcaa8bf099e42c9f1a7474b5c5d0fb6582972d28c"
+          "audioTextSha256": "309264557826514bf47d5f7bcaa8bf099e42c9f1a7474b5c5d0fb6582972d28c",
+          "kokoroSpeaker": 3
         },
         {
           "en": "Four o'clock gives us time to walk.",
@@ -2842,7 +2884,8 @@
           "yue": "聽日下晝喺碼頭見好唔好？",
           "audio": "assets/audio/words/afternoon-noun-md0.mp3",
           "audioSlow": "assets/audio/words/afternoon-noun-md0-slow.mp3",
-          "audioTextSha256": "309264557826514bf47d5f7bcaa8bf099e42c9f1a7474b5c5d0fb6582972d28c"
+          "audioTextSha256": "309264557826514bf47d5f7bcaa8bf099e42c9f1a7474b5c5d0fb6582972d28c",
+          "kokoroSpeaker": 3
         }
       ]
     },
@@ -3033,7 +3076,8 @@
           "yue": "櫃檯嗰班人都好親切。",
           "audio": "assets/audio/words/nice-adj-md0.mp3",
           "audioSlow": "assets/audio/words/nice-adj-md0-slow.mp3",
-          "audioTextSha256": "d40fb2e8846ad769566a3ff25259e470740262ba4b429b1fdd3d1ea993cf10c9"
+          "audioTextSha256": "d40fb2e8846ad769566a3ff25259e470740262ba4b429b1fdd3d1ea993cf10c9",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I agree. They are nice to every guest.",
@@ -3056,7 +3100,8 @@
           "yue": "櫃檯嗰班人都好親切。",
           "audio": "assets/audio/words/nice-adj-md0.mp3",
           "audioSlow": "assets/audio/words/nice-adj-md0-slow.mp3",
-          "audioTextSha256": "d40fb2e8846ad769566a3ff25259e470740262ba4b429b1fdd3d1ea993cf10c9"
+          "audioTextSha256": "d40fb2e8846ad769566a3ff25259e470740262ba4b429b1fdd3d1ea993cf10c9",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3253,7 +3298,8 @@
           "yue": "要，請多謝佢哋。",
           "audio": "assets/audio/words/thank-verb-md1.mp3",
           "audioSlow": "assets/audio/words/thank-verb-md1-slow.mp3",
-          "audioTextSha256": "0f8183417aefbacf3cd839c0dfadac5ca496789c5271e7025422e03be53a17b0"
+          "audioTextSha256": "0f8183417aefbacf3cd839c0dfadac5ca496789c5271e7025422e03be53a17b0",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -3323,7 +3369,8 @@
           "yue": "我留低咗副本。多謝，遲啲再嚟。",
           "audio": "assets/audio/words/thanks-noun-md1.mp3",
           "audioSlow": "assets/audio/words/thanks-noun-md1-slow.mp3",
-          "audioTextSha256": "bdc700821386c36beec5c8d2f6d61ba35bf2943cbe80407be14a15fc6ca9fbc2"
+          "audioTextSha256": "bdc700821386c36beec5c8d2f6d61ba35bf2943cbe80407be14a15fc6ca9fbc2",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -3387,7 +3434,8 @@
           "yue": "唔該喺呢度簽。",
           "audio": "assets/audio/words/please-adv-md0.mp3",
           "audioSlow": "assets/audio/words/please-adv-md0-slow.mp3",
-          "audioTextSha256": "190952badfcbe1fa836fdf88ce6b51e4f8909e9a02be367b5586da80fa719d2e"
+          "audioTextSha256": "190952badfcbe1fa836fdf88ce6b51e4f8909e9a02be367b5586da80fa719d2e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please wait while I check.",
@@ -3410,7 +3458,8 @@
           "yue": "唔該喺呢度簽。",
           "audio": "assets/audio/words/please-adv-md0.mp3",
           "audioSlow": "assets/audio/words/please-adv-md0-slow.mp3",
-          "audioTextSha256": "190952badfcbe1fa836fdf88ce6b51e4f8909e9a02be367b5586da80fa719d2e"
+          "audioTextSha256": "190952badfcbe1fa836fdf88ce6b51e4f8909e9a02be367b5586da80fa719d2e",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3458,14 +3507,16 @@
           "yue": "我都要水。",
           "audio": "assets/audio/words/too-adv-md0.mp3",
           "audioSlow": "assets/audio/words/too-adv-md0-slow.mp3",
-          "audioTextSha256": "160ce53857b6051ec7476588fe9faeb274036fe915b1671a1e3f243a4a15cab1"
+          "audioTextSha256": "160ce53857b6051ec7476588fe9faeb274036fe915b1671a1e3f243a4a15cab1",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Me too. Two bottles, please.",
           "yue": "我都係，唔該兩支。",
           "audio": "assets/audio/words/too-adv-md1.mp3",
           "audioSlow": "assets/audio/words/too-adv-md1-slow.mp3",
-          "audioTextSha256": "2bd68661e22e97d491d7da073a089d8a25f5b52b4007e01f1142888250f0a02f"
+          "audioTextSha256": "2bd68661e22e97d491d7da073a089d8a25f5b52b4007e01f1142888250f0a02f",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -3481,7 +3532,8 @@
           "yue": "我都要水。",
           "audio": "assets/audio/words/too-adv-md0.mp3",
           "audioSlow": "assets/audio/words/too-adv-md0-slow.mp3",
-          "audioTextSha256": "160ce53857b6051ec7476588fe9faeb274036fe915b1671a1e3f243a4a15cab1"
+          "audioTextSha256": "160ce53857b6051ec7476588fe9faeb274036fe915b1671a1e3f243a4a15cab1",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3528,7 +3580,8 @@
           "yue": "好嘅，先生，你隻錶喺盒入面。",
           "audio": "assets/audio/words/sir-noun-md0.mp3",
           "audioSlow": "assets/audio/words/sir-noun-md0-slow.mp3",
-          "audioTextSha256": "5a388291111135234cb80cd174c5765d10e68482e3e9bcc71af0361a4d629a22"
+          "audioTextSha256": "5a388291111135234cb80cd174c5765d10e68482e3e9bcc71af0361a4d629a22",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Thank you, sir. I'll wear it tomorrow.",
@@ -3551,7 +3604,8 @@
           "yue": "好嘅，先生，你隻錶喺盒入面。",
           "audio": "assets/audio/words/sir-noun-md0.mp3",
           "audioSlow": "assets/audio/words/sir-noun-md0-slow.mp3",
-          "audioTextSha256": "5a388291111135234cb80cd174c5765d10e68482e3e9bcc71af0361a4d629a22"
+          "audioTextSha256": "5a388291111135234cb80cd174c5765d10e68482e3e9bcc71af0361a4d629a22",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3596,18 +3650,20 @@
       "audioSha256": "358cc9fb25c6699ed9c07d7483e2d76643838c90082e4242b787dc5daed8a58c",
       "miniDialogue": [
         {
-          "en": "Madam, the clasp has been repaired.",
-          "yue": "女士，個扣已經整好。",
+          "en": "Madam, your bracelet is ready.",
+          "yue": "女士，你條手鏈整好喇。",
           "audio": "assets/audio/words/madam-noun-md0.mp3",
           "audioSlow": "assets/audio/words/madam-noun-md0-slow.mp3",
-          "audioTextSha256": "da51e2d73938fbe366cd11322500ef8eb38242be882df95ef832965ae55889e7"
+          "audioTextSha256": "94529e2eebf017c47f5f525de4d9dac081a16f532e75c0511e2d70e3b1701a79",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Thank you. Could you wrap it for me?",
           "yue": "唔該。可唔可以幫我包好？",
           "audio": "assets/audio/words/madam-noun-md1.mp3",
           "audioSlow": "assets/audio/words/madam-noun-md1-slow.mp3",
-          "audioTextSha256": "970089e83fd39f7ed1c36086d6fdb993e2b7df0b6509c6f2a06cbfefc26d1fcd"
+          "audioTextSha256": "970089e83fd39f7ed1c36086d6fdb993e2b7df0b6509c6f2a06cbfefc26d1fcd",
+          "kokoroSpeaker": 3
         }
       ],
       "examples": [
@@ -3619,11 +3675,12 @@
           "audioTextSha256": "dc86872144d4472abf3d4d93d9594ebb1da1607bfaba0402f2623a9c562026a4"
         },
         {
-          "en": "Madam, the clasp has been repaired.",
-          "yue": "女士，個扣已經整好。",
+          "en": "Madam, your bracelet is ready.",
+          "yue": "女士，你條手鏈整好喇。",
           "audio": "assets/audio/words/madam-noun-md0.mp3",
           "audioSlow": "assets/audio/words/madam-noun-md0-slow.mp3",
-          "audioTextSha256": "da51e2d73938fbe366cd11322500ef8eb38242be882df95ef832965ae55889e7"
+          "audioTextSha256": "94529e2eebf017c47f5f525de4d9dac081a16f532e75c0511e2d70e3b1701a79",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3895,7 +3952,8 @@
           "yue": "呢個袋係咪皮做？",
           "audio": "assets/audio/words/of-prep-md0.mp3",
           "audioSlow": "assets/audio/words/of-prep-md0-slow.mp3",
-          "audioTextSha256": "2d669fbbd41714d0d11a9278f001332e5be7973c269580ab63921f34b60622b6"
+          "audioTextSha256": "2d669fbbd41714d0d11a9278f001332e5be7973c269580ab63921f34b60622b6",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Yes. Full-grain leather.",
@@ -3919,7 +3977,8 @@
           "yue": "呢個袋係咪皮做？",
           "audio": "assets/audio/words/of-prep-md0.mp3",
           "audioSlow": "assets/audio/words/of-prep-md0-slow.mp3",
-          "audioTextSha256": "2d669fbbd41714d0d11a9278f001332e5be7973c269580ab63921f34b60622b6"
+          "audioTextSha256": "2d669fbbd41714d0d11a9278f001332e5be7973c269580ab63921f34b60622b6",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -3963,7 +4022,7 @@
       "senseMismatch": false,
       "cmuLemma": "to",
       "phrase": false,
-      "audioSha256": "711650d3e903a523e3e4d86b96864f609c5759490ab577d7792701569233a5ee",
+      "audioSha256": "4fe8d05596ee4fb48a9072e01388505d14254f9bcb35f659778ec78ca9d0151d",
       "miniDialogue": [
         {
           "en": "Which bus goes to Central?",
@@ -3986,7 +4045,8 @@
           "yue": "我飛去香港。",
           "audio": "assets/audio/words/to-prep.mp3",
           "audioSlow": "assets/audio/words/to-prep-slow.mp3",
-          "audioTextSha256": "6a8597e2c78d58e4a7cd670204d31d1ab54928e1a23dd7287af2b6d83e577274"
+          "audioTextSha256": "6a8597e2c78d58e4a7cd670204d31d1ab54928e1a23dd7287af2b6d83e577274",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Which bus goes to Central?",
@@ -3995,7 +4055,8 @@
           "audioSlow": "assets/audio/words/to-prep-md0-slow.mp3",
           "audioTextSha256": "a14c7db3ab89e013b1f9822bad5adc5db77f19dc34a616000395ba34b0333fdb"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "for-prep",
@@ -4327,7 +4388,8 @@
           "yue": "舖頭仲開唔開？",
           "audio": "assets/audio/words/is-verb-md0.mp3",
           "audioSlow": "assets/audio/words/is-verb-md0-slow.mp3",
-          "audioTextSha256": "8437753dcdf08d69c2ff1bba2785ba2e5f9a39a56e0d99a1580f2080cc423e64"
+          "audioTextSha256": "8437753dcdf08d69c2ff1bba2785ba2e5f9a39a56e0d99a1580f2080cc423e64",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Yes. It is open until nine.",
@@ -4352,7 +4414,8 @@
           "yue": "舖頭仲開唔開？",
           "audio": "assets/audio/words/is-verb-md0.mp3",
           "audioSlow": "assets/audio/words/is-verb-md0-slow.mp3",
-          "audioTextSha256": "8437753dcdf08d69c2ff1bba2785ba2e5f9a39a56e0d99a1580f2080cc423e64"
+          "audioTextSha256": "8437753dcdf08d69c2ff1bba2785ba2e5f9a39a56e0d99a1580f2080cc423e64",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -5362,7 +5425,8 @@
           "yue": "有，我袋入面有一個。",
           "audio": "assets/audio/words/have-verb-md1.mp3",
           "audioSlow": "assets/audio/words/have-verb-md1-slow.mp3",
-          "audioTextSha256": "c7f5a1ca62e60ac9e9ca665b4402b6f619adccb0d675d6ff33b36f63b9cc18ac"
+          "audioTextSha256": "c7f5a1ca62e60ac9e9ca665b4402b6f619adccb0d675d6ff33b36f63b9cc18ac",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -5645,7 +5709,8 @@
           "yue": "唔要。",
           "audio": "assets/audio/words/want-verb-md1.mp3",
           "audioSlow": "assets/audio/words/want-verb-md1-slow.mp3",
-          "audioTextSha256": "17c87dacaa1595303717b7954f61ddc9804f301d5dea3ad405779399ac7a7a78"
+          "audioTextSha256": "17c87dacaa1595303717b7954f61ddc9804f301d5dea3ad405779399ac7a7a78",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -5922,7 +5987,8 @@
           "yue": "儲物櫃我只要一條鎖匙。",
           "audio": "assets/audio/words/one-num-md0.mp3",
           "audioSlow": "assets/audio/words/one-num-md0-slow.mp3",
-          "audioTextSha256": "0b762ff2b04f41d405dd60cbaa93cad9f6f801025c56db265c5b1ec54170b204"
+          "audioTextSha256": "0b762ff2b04f41d405dd60cbaa93cad9f6f801025c56db265c5b1ec54170b204",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Then take one from the hook.",
@@ -5945,7 +6011,8 @@
           "yue": "儲物櫃我只要一條鎖匙。",
           "audio": "assets/audio/words/one-num-md0.mp3",
           "audioSlow": "assets/audio/words/one-num-md0-slow.mp3",
-          "audioTextSha256": "0b762ff2b04f41d405dd60cbaa93cad9f6f801025c56db265c5b1ec54170b204"
+          "audioTextSha256": "0b762ff2b04f41d405dd60cbaa93cad9f6f801025c56db265c5b1ec54170b204",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -5974,7 +6041,7 @@
       ],
       "example": "A table for two, please.",
       "exampleYue": "兩位，唔該。",
-      "say": "[[ə ˈteɪbəl fɚ ˈtu]] , please.",
+      "say": "[[ə]] table for two, please.",
       "variants": [],
       "note": "",
       "sources": [
@@ -5986,7 +6053,7 @@
       "senseMismatch": false,
       "cmuLemma": "two",
       "phrase": false,
-      "audioSha256": "74faa76cace910715c6f9c838d4ee9754840b2d98d26921a1a98ba3567c9a705",
+      "audioSha256": "0432bad85f6848f4518c5c227bdca2b0c38564a66daa346f50233ff6a0282f20",
       "miniDialogue": [
         {
           "en": "Are you two sharing one bill?",
@@ -6009,8 +6076,9 @@
           "yue": "兩位，唔該。",
           "audio": "assets/audio/words/two-num.mp3",
           "audioSlow": "assets/audio/words/two-num-slow.mp3",
-          "audioTextSha256": "01e251320e7cf8488ed3d79dd9b918b8b571eaebe9808ea52760274973801090",
-          "say": "[[ə ˈteɪbəl fɚ ˈtu]] , please."
+          "audioTextSha256": "dbd81f9f81d1fa45e7238fab63a8731ed8b07d6e86e139ea49023fe2d7318923",
+          "say": "[[ə]] table for two, please.",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Are you two sharing one bill?",
@@ -6019,7 +6087,8 @@
           "audioSlow": "assets/audio/words/two-num-md0-slow.mp3",
           "audioTextSha256": "5f39ad827d1823e7a684566d10a45347310bd9683b0a01538cb9779e129124e8"
         }
-      ]
+      ],
+      "kokoroSpeaker": 1
     },
     {
       "id": "love-verb",
@@ -6073,7 +6142,8 @@
           "yue": "鍾意，最鍾意最後一首。",
           "audio": "assets/audio/words/love-verb-md1.mp3",
           "audioSlow": "assets/audio/words/love-verb-md1-slow.mp3",
-          "audioTextSha256": "6f46a3091d43bd268152c60779dde18c37d8ac8da48c5922bf9738010d780e51"
+          "audioTextSha256": "6f46a3091d43bd268152c60779dde18c37d8ac8da48c5922bf9738010d780e51",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -6570,7 +6640,8 @@
           "yue": "得，畀你入。",
           "audio": "assets/audio/words/let-verb-md1.mp3",
           "audioSlow": "assets/audio/words/let-verb-md1-slow.mp3",
-          "audioTextSha256": "47f86d9842b83d0b1b0be3f8db63c36075e63d1df1bbf2df647bf70231d593c8"
+          "audioTextSha256": "47f86d9842b83d0b1b0be3f8db63c36075e63d1df1bbf2df647bf70231d593c8",
+          "kokoroSpeaker": 0
         }
       ],
       "examples": [
@@ -6640,7 +6711,8 @@
           "yue": "週末要。",
           "audio": "assets/audio/words/need-verb-md1.mp3",
           "audioSlow": "assets/audio/words/need-verb-md1-slow.mp3",
-          "audioTextSha256": "d5d0913510f447d6b60eabc9f1bccaf539a2d803fbd96967f8b4a7b58621a739"
+          "audioTextSha256": "d5d0913510f447d6b60eabc9f1bccaf539a2d803fbd96967f8b4a7b58621a739",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -7002,7 +7074,8 @@
           "yue": "多謝。呢間店有冇玉鈪？",
           "audio": "assets/audio/words/store-noun-md1.mp3",
           "audioSlow": "assets/audio/words/store-noun-md1-slow.mp3",
-          "audioTextSha256": "9f39a7599aae942cbd669e0808a5108920dd71ae0b288b550ad3be5e3491eea0"
+          "audioTextSha256": "9f39a7599aae942cbd669e0808a5108920dd71ae0b288b550ad3be5e3491eea0",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -7019,7 +7092,8 @@
           "yue": "多謝。呢間店有冇玉鈪？",
           "audio": "assets/audio/words/store-noun-md1.mp3",
           "audioSlow": "assets/audio/words/store-noun-md1-slow.mp3",
-          "audioTextSha256": "9f39a7599aae942cbd669e0808a5108920dd71ae0b288b550ad3be5e3491eea0"
+          "audioTextSha256": "9f39a7599aae942cbd669e0808a5108920dd71ae0b288b550ad3be5e3491eea0",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -7570,7 +7644,8 @@
           "yue": "希望你哋喺呢啲位享受演唱會。",
           "audio": "assets/audio/words/enjoy-verb-md0.mp3",
           "audioSlow": "assets/audio/words/enjoy-verb-md0-slow.mp3",
-          "audioTextSha256": "48bacd9156fb8178bd42904582d217f138d8519ba0dd1d4ad1042d7b830bb174"
+          "audioTextSha256": "48bacd9156fb8178bd42904582d217f138d8519ba0dd1d4ad1042d7b830bb174",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The view of the stage is excellent.",
@@ -7897,7 +7972,8 @@
           "yue": "我隻錶快咗五分鐘。",
           "audio": "assets/audio/words/watch-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/watch-noun-ex3-slow.mp3",
-          "audioTextSha256": "a46c3b96b560bfa918cda720fd6efb1c61f0412cd97d84bb66f0f2a3fd742ab7"
+          "audioTextSha256": "a46c3b96b560bfa918cda720fd6efb1c61f0412cd97d84bb66f0f2a3fd742ab7",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -8077,7 +8153,8 @@
           "audio": "assets/audio/words/earring-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/earring-noun-ex3-slow.mp3",
           "say": "Please certify this earring in writing.",
-          "audioTextSha256": "0f22f24454d0130543dd089ced79c1befa4f5e5f45dd16b26dbe821314feea59"
+          "audioTextSha256": "0f22f24454d0130543dd089ced79c1befa4f5e5f45dd16b26dbe821314feea59",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -8663,7 +8740,8 @@
           "yue": "呢件背心係羊毛。讀 /v/ 要用上齒碰下唇。",
           "audio": "assets/audio/words/vest-noun-md1.mp3",
           "audioSlow": "assets/audio/words/vest-noun-md1-slow.mp3",
-          "audioTextSha256": "2e4971ed46f5bf4d4f22e4fbc2f4ebdcf4e56cce76b4fa212e028215be87ddd9"
+          "audioTextSha256": "2e4971ed46f5bf4d4f22e4fbc2f4ebdcf4e56cce76b4fa212e028215be87ddd9",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -8729,7 +8807,8 @@
           "yue": "呢個站之後你飛去邊？",
           "audio": "assets/audio/words/flying-verb-md0.mp3",
           "audioSlow": "assets/audio/words/flying-verb-md0-slow.mp3",
-          "audioTextSha256": "74650fc7c9dba335263a12648e507f160755d58addac0ba558eb0e0a9efc9deb"
+          "audioTextSha256": "74650fc7c9dba335263a12648e507f160755d58addac0ba558eb0e0a9efc9deb",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I am flying home to Macau.",
@@ -8753,7 +8832,8 @@
           "yue": "呢個站之後你飛去邊？",
           "audio": "assets/audio/words/flying-verb-md0.mp3",
           "audioSlow": "assets/audio/words/flying-verb-md0-slow.mp3",
-          "audioTextSha256": "74650fc7c9dba335263a12648e507f160755d58addac0ba558eb0e0a9efc9deb"
+          "audioTextSha256": "74650fc7c9dba335263a12648e507f160755d58addac0ba558eb0e0a9efc9deb",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -8810,7 +8890,8 @@
           "yue": "多謝。護照相片好清楚。",
           "audio": "assets/audio/words/passport-noun-md1.mp3",
           "audioSlow": "assets/audio/words/passport-noun-md1-slow.mp3",
-          "audioTextSha256": "29aa5819362a668bde9a73dd3cbb9fb94ff8311b70761779a3e59c514f7871c5"
+          "audioTextSha256": "29aa5819362a668bde9a73dd3cbb9fb94ff8311b70761779a3e59c514f7871c5",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -9025,7 +9106,8 @@
           "yue": "我哋帶住登機證去排隊。",
           "audio": "assets/audio/words/boarding-noun-md1.mp3",
           "audioSlow": "assets/audio/words/boarding-noun-md1-slow.mp3",
-          "audioTextSha256": "1a2dbf52124d6c70e204f652f65af6ed69f530a37fd2292769cc8e2d542a8559"
+          "audioTextSha256": "1a2dbf52124d6c70e204f652f65af6ed69f530a37fd2292769cc8e2d542a8559",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -9088,7 +9170,8 @@
           "yue": "登機之前我要睇你張證。",
           "audio": "assets/audio/words/pass-noun-md0.mp3",
           "audioSlow": "assets/audio/words/pass-noun-md0-slow.mp3",
-          "audioTextSha256": "3f2c010367d3cfdffa0bfa13f0a259e9b2efedfb2d1079644d30205c483babf2"
+          "audioTextSha256": "3f2c010367d3cfdffa0bfa13f0a259e9b2efedfb2d1079644d30205c483babf2",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Here it is. The pass lists row fourteen.",
@@ -9111,7 +9194,8 @@
           "yue": "登機之前我要睇你張證。",
           "audio": "assets/audio/words/pass-noun-md0.mp3",
           "audioSlow": "assets/audio/words/pass-noun-md0-slow.mp3",
-          "audioTextSha256": "3f2c010367d3cfdffa0bfa13f0a259e9b2efedfb2d1079644d30205c483babf2"
+          "audioTextSha256": "3f2c010367d3cfdffa0bfa13f0a259e9b2efedfb2d1079644d30205c483babf2",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -9166,7 +9250,8 @@
           "yue": "冇。你班航班照原定時間開。",
           "audio": "assets/audio/words/flight-noun-md1.mp3",
           "audioSlow": "assets/audio/words/flight-noun-md1-slow.mp3",
-          "audioTextSha256": "b2b07a01dd701ff833ea6b0d1c835aca2eb6eddc50355a23726f704a2e3e00ae"
+          "audioTextSha256": "b2b07a01dd701ff833ea6b0d1c835aca2eb6eddc50355a23726f704a2e3e00ae",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -9229,14 +9314,16 @@
           "yue": "啲行李趕唔趕得及轉機？",
           "audio": "assets/audio/words/time-noun-md0.mp3",
           "audioSlow": "assets/audio/words/time-noun-md0-slow.mp3",
-          "audioTextSha256": "b9028bb7094ab47769a4d0c6f3f57a190d53b3a42ce44afff0f430db35a260db"
+          "audioTextSha256": "b9028bb7094ab47769a4d0c6f3f57a190d53b3a42ce44afff0f430db35a260db",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Yes. The time on my phone matches the board.",
           "yue": "趕得及。我部手機嘅時間同資訊板一樣。",
           "audio": "assets/audio/words/time-noun-md1.mp3",
           "audioSlow": "assets/audio/words/time-noun-md1-slow.mp3",
-          "audioTextSha256": "2a671c6a644900d4fd979190aa6c15663453cbacf26959968343c782d550ac2a"
+          "audioTextSha256": "2a671c6a644900d4fd979190aa6c15663453cbacf26959968343c782d550ac2a",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -9252,7 +9339,8 @@
           "yue": "啲行李趕唔趕得及轉機？",
           "audio": "assets/audio/words/time-noun-md0.mp3",
           "audioSlow": "assets/audio/words/time-noun-md0-slow.mp3",
-          "audioTextSha256": "b9028bb7094ab47769a4d0c6f3f57a190d53b3a42ce44afff0f430db35a260db"
+          "audioTextSha256": "b9028bb7094ab47769a4d0c6f3f57a190d53b3a42ce44afff0f430db35a260db",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -10023,7 +10111,8 @@
           "yue": "樂隊喺露台聽落好極。",
           "audio": "assets/audio/words/great-adj-md0.mp3",
           "audioSlow": "assets/audio/words/great-adj-md0-slow.mp3",
-          "audioTextSha256": "720892e3b3134924f7055a57ce183b1db149e78d1d86207b93005ac02a4aabde"
+          "audioTextSha256": "720892e3b3134924f7055a57ce183b1db149e78d1d86207b93005ac02a4aabde",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Stay for the next song if you have time.",
@@ -10046,7 +10135,8 @@
           "yue": "樂隊喺露台聽落好極。",
           "audio": "assets/audio/words/great-adj-md0.mp3",
           "audioSlow": "assets/audio/words/great-adj-md0-slow.mp3",
-          "audioTextSha256": "720892e3b3134924f7055a57ce183b1db149e78d1d86207b93005ac02a4aabde"
+          "audioTextSha256": "720892e3b3134924f7055a57ce183b1db149e78d1d86207b93005ac02a4aabde",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -10100,7 +10190,8 @@
           "yue": "我背包入面已經有一件。",
           "audio": "assets/audio/words/bring-verb-md1.mp3",
           "audioSlow": "assets/audio/words/bring-verb-md1-slow.mp3",
-          "audioTextSha256": "e1c24fa9f05ecd18eef0ec92e3e2b5d3a6e2e05b7719c3ab4cee2f86fa5e37e1"
+          "audioTextSha256": "e1c24fa9f05ecd18eef0ec92e3e2b5d3a6e2e05b7719c3ab4cee2f86fa5e37e1",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -10465,7 +10556,8 @@
           "audio": "assets/audio/words/water-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/water-noun-ex2-slow.mp3",
           "say": "Could we get some still water?",
-          "audioTextSha256": "6671064117e5b00a2a9762289ff82e4c7e8c8e8b5d297a06e15b3d2524646b96"
+          "audioTextSha256": "6671064117e5b00a2a9762289ff82e4c7e8c8e8b5d297a06e15b3d2524646b96",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Could I have a glass of warm water, please?",
@@ -10540,7 +10632,9 @@
           "yue": "一杯熱咖啡加奶，唔該。",
           "audio": "assets/audio/words/coffee-noun-md0.mp3",
           "audioSlow": "assets/audio/words/coffee-noun-md0-slow.mp3",
-          "audioTextSha256": "46a90ef17d0065e4e8a58812ee62f1a290f6f5cb5b6c390e86d1e9aaf34e4a8f"
+          "audioTextSha256": "2eba18ab37bf992e7ed961f3c23b47d9006fba2808bcabd89c8b13fc34b2eaaf",
+          "say": "[[ə]] hot coffee with milk, please.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "One coffee. Oat milk or dairy?",
@@ -10564,7 +10658,9 @@
           "yue": "一杯熱咖啡加奶，唔該。",
           "audio": "assets/audio/words/coffee-noun-md0.mp3",
           "audioSlow": "assets/audio/words/coffee-noun-md0-slow.mp3",
-          "audioTextSha256": "46a90ef17d0065e4e8a58812ee62f1a290f6f5cb5b6c390e86d1e9aaf34e4a8f"
+          "audioTextSha256": "2eba18ab37bf992e7ed961f3c23b47d9006fba2808bcabd89c8b13fc34b2eaaf",
+          "say": "[[ə]] hot coffee with milk, please.",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -10819,7 +10915,7 @@
       "senseMismatch": false,
       "cmuLemma": "can",
       "phrase": false,
-      "audioSha256": "f426806eddfc14bd6ab454b294cf828936c254d0598d05824061cc95ab31e858",
+      "audioSha256": "4915508209ca8c3c3cd4f9751d168131a8e16b193bcf58af91e426f76d2e97c9",
       "miniDialogue": [
         {
           "en": "Can I leave my bag here?",
@@ -10843,7 +10939,8 @@
           "audio": "assets/audio/words/can-verb.mp3",
           "audioSlow": "assets/audio/words/can-verb-slow.mp3",
           "audioTextSha256": "44b867960733596716c8165651cca5e0509f2e79b1dbd9b5609bb25778105984",
-          "say": "[[kən]] I have some water, please."
+          "say": "[[kən]] I have some water, please.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Can I leave my bag here?",
@@ -10852,7 +10949,8 @@
           "audioSlow": "assets/audio/words/can-verb-md0-slow.mp3",
           "audioTextSha256": "e0701e284734367ddb41a4c8bee8e45b1d21d8df18eab6045613cfc9d1a1856a"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "cant-verb",
@@ -11270,7 +11368,8 @@
           "yue": "見完供應商佢就會返。",
           "audio": "assets/audio/words/back-adv-md1.mp3",
           "audioSlow": "assets/audio/words/back-adv-md1-slow.mp3",
-          "audioTextSha256": "7abe9db1ca293607c9a1cfc497d245136dd267d7a0c05521fdc8133b4f7e6bcc"
+          "audioTextSha256": "7abe9db1ca293607c9a1cfc497d245136dd267d7a0c05521fdc8133b4f7e6bcc",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -11411,7 +11510,8 @@
           "yue": "得。我哋可以安排你哋坐喺花園旁邊。",
           "audio": "assets/audio/words/seat-verb-md1.mp3",
           "audioSlow": "assets/audio/words/seat-verb-md1-slow.mp3",
-          "audioTextSha256": "b5621d5b9d7c06be71fff124207c59d430ebe742a27d00ef86200a707c2e02bd"
+          "audioTextSha256": "b5621d5b9d7c06be71fff124207c59d430ebe742a27d00ef86200a707c2e02bd",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -11543,7 +11643,7 @@
       "senseMismatch": false,
       "cmuLemma": "with",
       "phrase": false,
-      "audioSha256": "e6778ef27f8c2596fd6c42a16afb68d607eb5b8599ae86e283bfe6d6fb27a5db",
+      "audioSha256": "8ee7a3b0b878510dc126f696bfffffec056c8b4ad1ba6e90c137e0651931d12d",
       "miniDialogue": [
         {
           "en": "Will you come with me?",
@@ -11566,7 +11666,8 @@
           "yue": "我同你一齊去。",
           "audio": "assets/audio/words/with-prep.mp3",
           "audioSlow": "assets/audio/words/with-prep-slow.mp3",
-          "audioTextSha256": "950eaa822329bbbb8e447735568a0e8ae0332ead320377929e9ebb04a04ff264"
+          "audioTextSha256": "950eaa822329bbbb8e447735568a0e8ae0332ead320377929e9ebb04a04ff264",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Will you come with me?",
@@ -11575,7 +11676,8 @@
           "audioSlow": "assets/audio/words/with-prep-md0-slow.mp3",
           "audioTextSha256": "a2dedd29be2a783183b758e2933d70069813b6dac8846926a016d11d291d969c"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "with-prep-voiceless",
@@ -11700,7 +11802,8 @@
           "yue": "撈起佢，將水倒走。",
           "audio": "assets/audio/words/sank-verb-md1.mp3",
           "audioSlow": "assets/audio/words/sank-verb-md1-slow.mp3",
-          "audioTextSha256": "eeaa3ce9c5dcab7f642a859e2e1bf233e7060caaf423c0c5075d7f3dd1a6b34a"
+          "audioTextSha256": "eeaa3ce9c5dcab7f642a859e2e1bf233e7060caaf423c0c5075d7f3dd1a6b34a",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -11763,7 +11866,8 @@
           "yue": "天台個水箱滿晒。",
           "audio": "assets/audio/words/tank-noun-md0.mp3",
           "audioSlow": "assets/audio/words/tank-noun-md0-slow.mp3",
-          "audioTextSha256": "ef8e061d5d83168105847785b663686395be9e92d37d30d3e7ac2fa19795787e"
+          "audioTextSha256": "ef8e061d5d83168105847785b663686395be9e92d37d30d3e7ac2fa19795787e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "After the check, close the tank lid tightly.",
@@ -11787,7 +11891,8 @@
           "yue": "天台個水箱滿晒。",
           "audio": "assets/audio/words/tank-noun-md0.mp3",
           "audioSlow": "assets/audio/words/tank-noun-md0-slow.mp3",
-          "audioTextSha256": "ef8e061d5d83168105847785b663686395be9e92d37d30d3e7ac2fa19795787e"
+          "audioTextSha256": "ef8e061d5d83168105847785b663686395be9e92d37d30d3e7ac2fa19795787e",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -12127,7 +12232,8 @@
           "yue": "得。呢張紙兩面都空白。",
           "audio": "assets/audio/words/sheet-noun-md1.mp3",
           "audioSlow": "assets/audio/words/sheet-noun-md1-slow.mp3",
-          "audioTextSha256": "e4c846cad04fa737b709eeeeef4b5791d7174a3f40001a59a09a28f771e885cd"
+          "audioTextSha256": "e4c846cad04fa737b709eeeeef4b5791d7174a3f40001a59a09a28f771e885cd",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -12197,7 +12303,8 @@
           "yue": "冇人出千。",
           "audio": "assets/audio/words/cheat-verb-md1.mp3",
           "audioSlow": "assets/audio/words/cheat-verb-md1-slow.mp3",
-          "audioTextSha256": "53f80ec4b92aef0dd374f0ead3bfcfe83eb7ad25e7112e2d46656761e14c1316"
+          "audioTextSha256": "53f80ec4b92aef0dd374f0ead3bfcfe83eb7ad25e7112e2d46656761e14c1316",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -12476,14 +12583,16 @@
           "yue": "我行邊邊？",
           "audio": "assets/audio/words/go-verb-md0.mp3",
           "audioSlow": "assets/audio/words/go-verb-md0-slow.mp3",
-          "audioTextSha256": "bdc8e94331cf26af60e0f63ea2fa4a1d8ca18009ed651d4dba32812ed889157f"
+          "audioTextSha256": "bdc8e94331cf26af60e0f63ea2fa4a1d8ca18009ed651d4dba32812ed889157f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Go straight, then left.",
           "yue": "直行，然後轉左。",
           "audio": "assets/audio/words/go-verb-md1.mp3",
           "audioSlow": "assets/audio/words/go-verb-md1-slow.mp3",
-          "audioTextSha256": "7f1d14d1f48b144b6f3204b9d1ea133fa4610b47d629f9f7fde1ea45ee68bec2"
+          "audioTextSha256": "7f1d14d1f48b144b6f3204b9d1ea133fa4610b47d629f9f7fde1ea45ee68bec2",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -12499,7 +12608,8 @@
           "yue": "我行邊邊？",
           "audio": "assets/audio/words/go-verb-md0.mp3",
           "audioSlow": "assets/audio/words/go-verb-md0-slow.mp3",
-          "audioTextSha256": "bdc8e94331cf26af60e0f63ea2fa4a1d8ca18009ed651d4dba32812ed889157f"
+          "audioTextSha256": "bdc8e94331cf26af60e0f63ea2fa4a1d8ca18009ed651d4dba32812ed889157f",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -12539,7 +12649,7 @@
       "senseMismatch": false,
       "cmuLemma": "or",
       "phrase": false,
-      "audioSha256": "60e38feba661514787130d7981c86bef0c4e9637426e6ab83f42223298bb1499",
+      "audioSha256": "c5a09b88476e46a4dd6aa79973cbe2cf872c85d1ee1d9b6c03874eec403ce85c",
       "miniDialogue": [
         {
           "en": "Tea or coffee?",
@@ -12562,7 +12672,8 @@
           "yue": "靠窗定係走廊位？",
           "audio": "assets/audio/words/or-conj.mp3",
           "audioSlow": "assets/audio/words/or-conj-slow.mp3",
-          "audioTextSha256": "821649ef1f22bc40d4702020f452d7c075fb8848ab090505cec8bb46230099f8"
+          "audioTextSha256": "821649ef1f22bc40d4702020f452d7c075fb8848ab090505cec8bb46230099f8",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Tea or coffee?",
@@ -12571,7 +12682,8 @@
           "audioSlow": "assets/audio/words/or-conj-md0-slow.mp3",
           "audioTextSha256": "21a37f33aefe01df0bfd0efbef8cd779108b1c73251f0e31580e287fe397d80b"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "free-adj",
@@ -12834,14 +12946,16 @@
           "yue": "我部手提電腦已經由電腦套拎咗出嚟。",
           "audio": "assets/audio/words/laptop-noun-md0.mp3",
           "audioSlow": "assets/audio/words/laptop-noun-md0-slow.mp3",
-          "audioTextSha256": "54feb72dacba769b4f1e437bd7f35085b07135f98595ab857abf42ecc0121ad2"
+          "audioTextSha256": "54feb72dacba769b4f1e437bd7f35085b07135f98595ab857abf42ecc0121ad2",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Thanks. Keep the laptop out until the scan.",
           "yue": "多謝。掃描完之前唔好收好部手提電腦。",
           "audio": "assets/audio/words/laptop-noun-md1.mp3",
           "audioSlow": "assets/audio/words/laptop-noun-md1-slow.mp3",
-          "audioTextSha256": "7d79453cee1a5075810b1fde50e21e4c6fe044ad9dc71adfb4ffe61eb485e7ce"
+          "audioTextSha256": "7d79453cee1a5075810b1fde50e21e4c6fe044ad9dc71adfb4ffe61eb485e7ce",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -12858,7 +12972,8 @@
           "yue": "我部手提電腦已經由電腦套拎咗出嚟。",
           "audio": "assets/audio/words/laptop-noun-md0.mp3",
           "audioSlow": "assets/audio/words/laptop-noun-md0-slow.mp3",
-          "audioTextSha256": "54feb72dacba769b4f1e437bd7f35085b07135f98595ab857abf42ecc0121ad2"
+          "audioTextSha256": "54feb72dacba769b4f1e437bd7f35085b07135f98595ab857abf42ecc0121ad2",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -12912,7 +13027,8 @@
           "yue": "軟身啡色嗰條可能舒服啲。",
           "audio": "assets/audio/words/belt-noun-md1.mp3",
           "audioSlow": "assets/audio/words/belt-noun-md1-slow.mp3",
-          "audioTextSha256": "2370657c0f5df1c7d0ef8f7315c74cfaf80c0a0d932a089d10d6463f4343aed3"
+          "audioTextSha256": "2370657c0f5df1c7d0ef8f7315c74cfaf80c0a0d932a089d10d6463f4343aed3",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -13494,7 +13610,8 @@
           "yue": "過咗啲舖轉左。我可以指畀你睇邊邊行。",
           "audio": "assets/audio/words/which-way-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/which-way-phrase-md1-slow.mp3",
-          "audioTextSha256": "613777267287df9910fb92d30f91c3c54cf1b4aaca36d3c91ed1b6124b670db7"
+          "audioTextSha256": "613777267287df9910fb92d30f91c3c54cf1b4aaca36d3c91ed1b6124b670db7",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -13640,7 +13757,8 @@
           "yue": "好彩啱。多謝你頭先咁有耐心。",
           "audio": "assets/audio/words/thank-you-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/thank-you-phrase-md1-slow.mp3",
-          "audioTextSha256": "4eb78e5e384ae7e45cd74875fc8a784630088a13169ada9d02a612631e8c6329"
+          "audioTextSha256": "4eb78e5e384ae7e45cd74875fc8a784630088a13169ada9d02a612631e8c6329",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14098,14 +14216,16 @@
           "yue": "我喺袋入面搵唔到登機證。",
           "audio": "assets/audio/words/boarding-pass-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/boarding-pass-phrase-md0-slow.mp3",
-          "audioTextSha256": "52abdda58555f25aaf79afacb3ba56d7978b1cb2cd520b349fa4b255f8d712e4"
+          "audioTextSha256": "52abdda58555f25aaf79afacb3ba56d7978b1cb2cd520b349fa4b255f8d712e4",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Check the side pocket. Your boarding pass is there.",
           "yue": "睇吓側袋。你張登機證喺嗰度。",
           "audio": "assets/audio/words/boarding-pass-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/boarding-pass-phrase-md1-slow.mp3",
-          "audioTextSha256": "5074dfdb1ce4ec7996adb6a0fe81a2ad8e565d5ac23950fbbf886fbacd0eb00e"
+          "audioTextSha256": "5074dfdb1ce4ec7996adb6a0fe81a2ad8e565d5ac23950fbbf886fbacd0eb00e",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14121,7 +14241,8 @@
           "yue": "我喺袋入面搵唔到登機證。",
           "audio": "assets/audio/words/boarding-pass-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/boarding-pass-phrase-md0-slow.mp3",
-          "audioTextSha256": "52abdda58555f25aaf79afacb3ba56d7978b1cb2cd520b349fa4b255f8d712e4"
+          "audioTextSha256": "52abdda58555f25aaf79afacb3ba56d7978b1cb2cd520b349fa4b255f8d712e4",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -14471,14 +14592,16 @@
           "yue": "如果個圈太緊就話我知。",
           "audio": "assets/audio/words/let-me-know-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/let-me-know-phrase-md0-slow.mp3",
-          "audioTextSha256": "31dc27dd451f0edf87dc318cffcee5c82db69a6a9f7d6da571ff1e9e77cbeb87"
+          "audioTextSha256": "31dc27dd451f0edf87dc318cffcee5c82db69a6a9f7d6da571ff1e9e77cbeb87",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I will. Also let me know when the polish is finished.",
           "yue": "我會。拋光好咗都話我知。",
           "audio": "assets/audio/words/let-me-know-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/let-me-know-phrase-md1-slow.mp3",
-          "audioTextSha256": "12e1df0b0ca7e06f264f7700ddf94114e62a425b7c39c8bf41bed3ad4764df11"
+          "audioTextSha256": "12e1df0b0ca7e06f264f7700ddf94114e62a425b7c39c8bf41bed3ad4764df11",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14494,7 +14617,8 @@
           "yue": "如果個圈太緊就話我知。",
           "audio": "assets/audio/words/let-me-know-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/let-me-know-phrase-md0-slow.mp3",
-          "audioTextSha256": "31dc27dd451f0edf87dc318cffcee5c82db69a6a9f7d6da571ff1e9e77cbeb87"
+          "audioTextSha256": "31dc27dd451f0edf87dc318cffcee5c82db69a6a9f7d6da571ff1e9e77cbeb87",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -14542,14 +14666,16 @@
           "yue": "我帶咗四隻杯嚟開會。",
           "audio": "assets/audio/words/four-num-md0.mp3",
           "audioSlow": "assets/audio/words/four-num-md0-slow.mp3",
-          "audioTextSha256": "4a375719a82d436fb610ca4155c43a2703cf4fcdc2f661122f0bb4bdb300ad24"
+          "audioTextSha256": "4a375719a82d436fb610ca4155c43a2703cf4fcdc2f661122f0bb4bdb300ad24",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Good. Four people just sat down.",
           "yue": "好。啱啱坐低咗四個人。",
           "audio": "assets/audio/words/four-num-md1.mp3",
           "audioSlow": "assets/audio/words/four-num-md1-slow.mp3",
-          "audioTextSha256": "0b5b1fd10776721b75e282b4a8ea014b2b123dac3d5351f5e1528851b9154c94"
+          "audioTextSha256": "0b5b1fd10776721b75e282b4a8ea014b2b123dac3d5351f5e1528851b9154c94",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14565,7 +14691,8 @@
           "yue": "我帶咗四隻杯嚟開會。",
           "audio": "assets/audio/words/four-num-md0.mp3",
           "audioSlow": "assets/audio/words/four-num-md0-slow.mp3",
-          "audioTextSha256": "4a375719a82d436fb610ca4155c43a2703cf4fcdc2f661122f0bb4bdb300ad24"
+          "audioTextSha256": "4a375719a82d436fb610ca4155c43a2703cf4fcdc2f661122f0bb4bdb300ad24",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -14620,7 +14747,8 @@
           "yue": "小朋友攞住碟等緊。",
           "audio": "assets/audio/words/five-num-md1.mp3",
           "audioSlow": "assets/audio/words/five-num-md1-slow.mp3",
-          "audioTextSha256": "f3cbe748caac743b07b2076d0815e1e66f3400bc5e36bf3fc01c85031e7aee09"
+          "audioTextSha256": "f3cbe748caac743b07b2076d0815e1e66f3400bc5e36bf3fc01c85031e7aee09",
+          "kokoroSpeaker": 3
         }
       ],
       "examples": [
@@ -14686,7 +14814,8 @@
           "yue": "每個菠蘿包賣六蚊。",
           "audio": "assets/audio/words/six-num-md0.mp3",
           "audioSlow": "assets/audio/words/six-num-md0-slow.mp3",
-          "audioTextSha256": "8445ae763ba0e7c909c070b9ab5e6a4dfa5226c1a5df4ec68b2b79c2b9deb445"
+          "audioTextSha256": "8445ae763ba0e7c909c070b9ab5e6a4dfa5226c1a5df4ec68b2b79c2b9deb445",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Then six buns cost thirty-six dollars.",
@@ -14711,7 +14840,8 @@
           "yue": "每個菠蘿包賣六蚊。",
           "audio": "assets/audio/words/six-num-md0.mp3",
           "audioSlow": "assets/audio/words/six-num-md0-slow.mp3",
-          "audioTextSha256": "8445ae763ba0e7c909c070b9ab5e6a4dfa5226c1a5df4ec68b2b79c2b9deb445"
+          "audioTextSha256": "8445ae763ba0e7c909c070b9ab5e6a4dfa5226c1a5df4ec68b2b79c2b9deb445",
+          "kokoroSpeaker": 1
         }
       ],
       "kokoroSpeaker": 1
@@ -14768,7 +14898,9 @@
           "yue": "我再定多一個，遲五分鐘。",
           "audio": "assets/audio/words/seven-num-md1.mp3",
           "audioSlow": "assets/audio/words/seven-num-md1-slow.mp3",
-          "audioTextSha256": "2b75a2be3f9cbbd217c6c5df952a49666cb0d38c43ae4fa5b37677737e90d6c9"
+          "audioTextSha256": "8c918e0776461167f18aa06952b32e199c9c9face51f83e17bb8e4bb37ddc5c1",
+          "say": "I set [[ə]] second alarm five minutes later.",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14838,7 +14970,9 @@
           "yue": "叫架的士去車站就得。",
           "audio": "assets/audio/words/eight-num-md1.mp3",
           "audioSlow": "assets/audio/words/eight-num-md1-slow.mp3",
-          "audioTextSha256": "b78cb181d84b027d847db0e114113ce16817591c2fface76cdfbcf9acd632a98"
+          "audioTextSha256": "be719868643d9465215337734c2ca33b87af619e5edf82f829c77cfc45104801",
+          "say": "[[ə]] taxi to the station would help.",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14901,14 +15035,16 @@
           "yue": "廚房九點收最後嗰張單。",
           "audio": "assets/audio/words/nine-num-md0.mp3",
           "audioSlow": "assets/audio/words/nine-num-md0-slow.mp3",
-          "audioTextSha256": "cf5be2d39689926ce6e70f76101ca108412aa55beb9b8135bd22002280405f9e"
+          "audioTextSha256": "cf5be2d39689926ce6e70f76101ca108412aa55beb9b8135bd22002280405f9e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Nine is fine. We will not stay past that.",
           "yue": "九點得。我哋唔會留過嗰陣。",
           "audio": "assets/audio/words/nine-num-md1.mp3",
           "audioSlow": "assets/audio/words/nine-num-md1-slow.mp3",
-          "audioTextSha256": "793430da1c8c2d58a1803cabcc6d371dae4021db9b663528d0d97f5d5ea5d51a"
+          "audioTextSha256": "793430da1c8c2d58a1803cabcc6d371dae4021db9b663528d0d97f5d5ea5d51a",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -14924,7 +15060,8 @@
           "yue": "廚房九點收最後嗰張單。",
           "audio": "assets/audio/words/nine-num-md0.mp3",
           "audioSlow": "assets/audio/words/nine-num-md0-slow.mp3",
-          "audioTextSha256": "cf5be2d39689926ce6e70f76101ca108412aa55beb9b8135bd22002280405f9e"
+          "audioTextSha256": "cf5be2d39689926ce6e70f76101ca108412aa55beb9b8135bd22002280405f9e",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -14978,7 +15115,8 @@
           "yue": "坐得。十個就坐滿。",
           "audio": "assets/audio/words/ten-num-md1.mp3",
           "audioSlow": "assets/audio/words/ten-num-md1-slow.mp3",
-          "audioTextSha256": "62cf157d80c252723ee5d464e5f9dbcd3fb876b2a0d284db20e31be593a0a5f1"
+          "audioTextSha256": "62cf157d80c252723ee5d464e5f9dbcd3fb876b2a0d284db20e31be593a0a5f1",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15053,7 +15191,8 @@
           "yue": "十蚊公道。我要呢條鏈。",
           "audio": "assets/audio/words/dollar-noun-md1.mp3",
           "audioSlow": "assets/audio/words/dollar-noun-md1-slow.mp3",
-          "audioTextSha256": "5a6a81bb6243e356c45582e1b9a1e5507c93788373de23a565f6ab1bf2a3c59a"
+          "audioTextSha256": "5a6a81bb6243e356c45582e1b9a1e5507c93788373de23a565f6ab1bf2a3c59a",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15125,7 +15264,8 @@
           "yue": "如果錢唔夠，部卡機用得。",
           "audio": "assets/audio/words/money-noun-md1.mp3",
           "audioSlow": "assets/audio/words/money-noun-md1-slow.mp3",
-          "audioTextSha256": "b7fef2efbc11dbf7dc1ae3409c905ca9d114de0bb5722ee44b3f6637148523f6"
+          "audioTextSha256": "b7fef2efbc11dbf7dc1ae3409c905ca9d114de0bb5722ee44b3f6637148523f6",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15182,7 +15322,7 @@
       "senseMismatch": false,
       "cmuLemma": "how",
       "phrase": false,
-      "audioSha256": "62437ae280de23cff25c6564d19f6d575815c7b7cb48de40c9f9c38a75f7a7c0",
+      "audioSha256": "a1cc1fe78c0a528533d2001c0ee4f571f0002b511a482d4ed9314262ad927a59",
       "miniDialogue": [
         {
           "en": "How did you lock the door?",
@@ -15205,7 +15345,8 @@
           "yue": "呢個儲物櫃點樣開？",
           "audio": "assets/audio/words/how-adv.mp3",
           "audioSlow": "assets/audio/words/how-adv-slow.mp3",
-          "audioTextSha256": "edfc7d4c52271f113e40a2b1829f86439184f5fe4e79c2779a88193e58bdcc24"
+          "audioTextSha256": "edfc7d4c52271f113e40a2b1829f86439184f5fe4e79c2779a88193e58bdcc24",
+          "kokoroSpeaker": 0
         },
         {
           "en": "How did you lock the door?",
@@ -15214,7 +15355,8 @@
           "audioSlow": "assets/audio/words/how-adv-md0-slow.mp3",
           "audioTextSha256": "8e47a327b02f02118fd0aa6a96eefe1c943c560c95e7cbb55e251348d8e2a5a0"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "much-adv",
@@ -15267,7 +15409,8 @@
           "yue": "係呀，搭快車可以幫我哋慳半個鐘。",
           "audio": "assets/audio/words/much-adv-md1.mp3",
           "audioSlow": "assets/audio/words/much-adv-md1-slow.mp3",
-          "audioTextSha256": "dc988970293e99888853ecc5db60256e58023445deb862db20c67a2e8ca85438"
+          "audioTextSha256": "dc988970293e99888853ecc5db60256e58023445deb862db20c67a2e8ca85438",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15324,21 +15467,23 @@
       "senseMismatch": false,
       "cmuLemma": "clock",
       "phrase": false,
-      "audioSha256": "4f4c839d420933c2c07c1a9127cc2fb4033939900016478cefb2f1e3f3c899b8",
+      "audioSha256": "04153ecf619b20d05fb77c01039dae892870ceb5cc8995b77edeaee4da71b052",
       "miniDialogue": [
         {
           "en": "Look at the clock over the counter.",
           "yue": "睇吓櫃檯上面個鐘。",
           "audio": "assets/audio/words/clock-noun-md0.mp3",
           "audioSlow": "assets/audio/words/clock-noun-md0-slow.mp3",
-          "audioTextSha256": "596c4766f3b2f7588c75e4b5c829afa7b11402dce050a71a123e0af82b92b098"
+          "audioTextSha256": "596c4766f3b2f7588c75e4b5c829afa7b11402dce050a71a123e0af82b92b098",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The clock says twenty past seven.",
           "yue": "個鐘係七點二十。",
           "audio": "assets/audio/words/clock-noun-md1.mp3",
           "audioSlow": "assets/audio/words/clock-noun-md1-slow.mp3",
-          "audioTextSha256": "fafe2d4d122c9b3f1010bee33a8bb1f4a1caf76dc253387f6af4f6451ffc0022"
+          "audioTextSha256": "fafe2d4d122c9b3f1010bee33a8bb1f4a1caf76dc253387f6af4f6451ffc0022",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15347,16 +15492,19 @@
           "yue": "睇吓個鐘。",
           "audio": "assets/audio/words/clock-noun.mp3",
           "audioSlow": "assets/audio/words/clock-noun-slow.mp3",
-          "audioTextSha256": "cb75a47d96393aa76021e8d0765d66e06b7ea714ff410aea5142293abd60109e"
+          "audioTextSha256": "cb75a47d96393aa76021e8d0765d66e06b7ea714ff410aea5142293abd60109e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Look at the clock over the counter.",
           "yue": "睇吓櫃檯上面個鐘。",
           "audio": "assets/audio/words/clock-noun-md0.mp3",
           "audioSlow": "assets/audio/words/clock-noun-md0-slow.mp3",
-          "audioTextSha256": "596c4766f3b2f7588c75e4b5c829afa7b11402dce050a71a123e0af82b92b098"
+          "audioTextSha256": "596c4766f3b2f7588c75e4b5c829afa7b11402dce050a71a123e0af82b92b098",
+          "kokoroSpeaker": 0
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "oclock-adv",
@@ -15411,7 +15559,8 @@
           "yue": "四點正開始。",
           "audio": "assets/audio/words/oclock-adv-md1.mp3",
           "audioSlow": "assets/audio/words/oclock-adv-md1-slow.mp3",
-          "audioTextSha256": "6b19981e429cb438a004b5758ac2ccdd7cd9a59845a1b77c71511d3395300df6"
+          "audioTextSha256": "6b19981e429cb438a004b5758ac2ccdd7cd9a59845a1b77c71511d3395300df6",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15490,7 +15639,8 @@
           "audio": "assets/audio/words/price-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/price-noun-ex2-slow.mp3",
           "say": "The price includes tax.",
-          "audioTextSha256": "8e22e77c87cfe7253bb653d62c5081e14d90ef0848ba1a889305ff0023413a17"
+          "audioTextSha256": "8e22e77c87cfe7253bb653d62c5081e14d90ef0848ba1a889305ff0023413a17",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Is this the final price?",
@@ -15513,7 +15663,8 @@
           "yue": "價錢已經包稅。",
           "audio": "assets/audio/words/price-noun-md1.mp3",
           "audioSlow": "assets/audio/words/price-noun-md1-slow.mp3",
-          "audioTextSha256": "8e22e77c87cfe7253bb653d62c5081e14d90ef0848ba1a889305ff0023413a17"
+          "audioTextSha256": "8e22e77c87cfe7253bb653d62c5081e14d90ef0848ba1a889305ff0023413a17",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -15544,7 +15695,7 @@
       ],
       "example": "Wait a minute.",
       "exampleYue": "等陣。",
-      "say": "[[wˈeɪt ə mˈɪnət]]",
+      "say": "Wait [[ə]] minute.",
       "variants": [],
       "note": "時間嗰個讀音。CMU 另有形容詞「極細」M AY0 N UW1 T，呢張卡唔教。",
       "sources": [
@@ -15556,7 +15707,7 @@
       "senseMismatch": false,
       "cmuLemma": "minute",
       "phrase": false,
-      "audioSha256": "034ecfcc74bbc15ddfff3904baab940f9b7f6ef40e7169a8859de1ff8816c567",
+      "audioSha256": "0b9d554c51ecb2828c76641670f20e28280ff882fe5b65d619130860a8eb5f11",
       "miniDialogue": [
         {
           "en": "Wait a minute while I find the form.",
@@ -15579,8 +15730,9 @@
           "yue": "等陣。",
           "audio": "assets/audio/words/minute-noun.mp3",
           "audioSlow": "assets/audio/words/minute-noun-slow.mp3",
-          "audioTextSha256": "00fa471c49c84eeb5a3986f488e516a4811ded073bd50400767866b1edbe72a0",
-          "say": "[[wˈeɪt ə mˈɪnət]]"
+          "audioTextSha256": "96565c2310e46a2594e713eb0f86e18567e55781acb43a383a299fe105c7a9dc",
+          "say": "Wait [[ə]] minute.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Wait a minute while I find the form.",
@@ -15589,7 +15741,8 @@
           "audioSlow": "assets/audio/words/minute-noun-md0-slow.mp3",
           "audioTextSha256": "6ff182702c83e2a9ffe179cff27f9d4988d7b5a3cb03273324a245787e932929"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "hour-noun",
@@ -15629,7 +15782,7 @@
       "senseMismatch": false,
       "cmuLemma": "hour",
       "phrase": false,
-      "audioSha256": "fe0e1de8eb0dfa4d0b4933fd68ff6a563c3be205634787c1dd6e8e94c6acc27b",
+      "audioSha256": "30860a08f93024b40e27e8467f6ff8cd59f389ac8d993b359d0e7b14e86734bc",
       "miniDialogue": [
         {
           "en": "I waited for one hour outside.",
@@ -15652,7 +15805,8 @@
           "yue": "我等咗一個鐘。",
           "audio": "assets/audio/words/hour-noun.mp3",
           "audioSlow": "assets/audio/words/hour-noun-slow.mp3",
-          "audioTextSha256": "544be69df6495bdcfb8b5fe306310d372042ab6eb1670a6257020196b9a8b30f"
+          "audioTextSha256": "544be69df6495bdcfb8b5fe306310d372042ab6eb1670a6257020196b9a8b30f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I waited for one hour outside.",
@@ -15661,7 +15815,8 @@
           "audioSlow": "assets/audio/words/hour-noun-md0-slow.mp3",
           "audioTextSha256": "d560e1962e4784db3dd0dbd47326a812d213c78fc0dfaea8231e2dde3ff39f35"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "now-adv",
@@ -15713,7 +15868,8 @@
           "yue": "我喺門口著緊鞋。",
           "audio": "assets/audio/words/now-adv-md1.mp3",
           "audioSlow": "assets/audio/words/now-adv-md1-slow.mp3",
-          "audioTextSha256": "c57e6c5a66a1ebf742cb6d4961190c5c695581be03b7c22f6b9e9b9c27ec54b8"
+          "audioTextSha256": "c57e6c5a66a1ebf742cb6d4961190c5c695581be03b7c22f6b9e9b9c27ec54b8",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15846,14 +16002,16 @@
           "yue": "我病咗，開唔到更。",
           "audio": "assets/audio/words/sick-adj-md0.mp3",
           "audioSlow": "assets/audio/words/sick-adj-md0-slow.mp3",
-          "audioTextSha256": "4dc37a5125cb27b93b88d2e8c29cecc4028a343d65044393399121175faf9df9"
+          "audioTextSha256": "4dc37a5125cb27b93b88d2e8c29cecc4028a343d65044393399121175faf9df9",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please rest. Say sick, not six.",
           "yue": "好好休息。讀 sick，唔好讀成 six，尾音冇 /s/。",
           "audio": "assets/audio/words/sick-adj-md1.mp3",
           "audioSlow": "assets/audio/words/sick-adj-md1-slow.mp3",
-          "audioTextSha256": "988a09a41bc25edcd16b3c151de4efbf0483ca70065163d0f05c3c152599384d"
+          "audioTextSha256": "988a09a41bc25edcd16b3c151de4efbf0483ca70065163d0f05c3c152599384d",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -15869,7 +16027,8 @@
           "yue": "我病咗，開唔到更。",
           "audio": "assets/audio/words/sick-adj-md0.mp3",
           "audioSlow": "assets/audio/words/sick-adj-md0-slow.mp3",
-          "audioTextSha256": "4dc37a5125cb27b93b88d2e8c29cecc4028a343d65044393399121175faf9df9"
+          "audioTextSha256": "4dc37a5125cb27b93b88d2e8c29cecc4028a343d65044393399121175faf9df9",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -16075,7 +16234,8 @@
           "yue": "二十號閘。廣播喇叭有啲嘈，唔好意思。",
           "audio": "assets/audio/words/pardon-verb-md1.mp3",
           "audioSlow": "assets/audio/words/pardon-verb-md1-slow.mp3",
-          "audioTextSha256": "019daf53a3f55b24b3fc73892ee2aa765f93ab61830471de9bed43a553dc1368"
+          "audioTextSha256": "019daf53a3f55b24b3fc73892ee2aa765f93ab61830471de9bed43a553dc1368",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -16139,7 +16299,8 @@
           "yue": "尾班巴士夜晚先開。",
           "audio": "assets/audio/words/night-noun-md0.mp3",
           "audioSlow": "assets/audio/words/night-noun-md0-slow.mp3",
-          "audioTextSha256": "5a539564084e2a5b2f0466ec5ce7a14ebbdc75e79fd9043fa35f39f05aeb3b39"
+          "audioTextSha256": "5a539564084e2a5b2f0466ec5ce7a14ebbdc75e79fd9043fa35f39f05aeb3b39",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Night starts with n. Light starts with l.",
@@ -16162,7 +16323,8 @@
           "yue": "尾班巴士夜晚先開。",
           "audio": "assets/audio/words/night-noun-md0.mp3",
           "audioSlow": "assets/audio/words/night-noun-md0-slow.mp3",
-          "audioTextSha256": "5a539564084e2a5b2f0466ec5ce7a14ebbdc75e79fd9043fa35f39f05aeb3b39"
+          "audioTextSha256": "5a539564084e2a5b2f0466ec5ce7a14ebbdc75e79fd9043fa35f39f05aeb3b39",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -16209,7 +16371,9 @@
           "yue": "佢為咗旅行帶埋張漁網。",
           "audio": "assets/audio/words/net-noun-md0.mp3",
           "audioSlow": "assets/audio/words/net-noun-md0-slow.mp3",
-          "audioTextSha256": "7859fac611024fe66b3dd55d1258a0035ceaeab34c7c4a3f14af3423a9141d88"
+          "audioTextSha256": "f16adf5b22ca9f1e4531f151fac56d300c4e45e599f6f8f85e42eee5af25d344",
+          "say": "He packed [[ə]] fishing net for the trip.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "That is a net. Net starts with n, not l.",
@@ -16234,7 +16398,9 @@
           "yue": "佢為咗旅行帶埋張漁網。",
           "audio": "assets/audio/words/net-noun-md0.mp3",
           "audioSlow": "assets/audio/words/net-noun-md0-slow.mp3",
-          "audioTextSha256": "7859fac611024fe66b3dd55d1258a0035ceaeab34c7c4a3f14af3423a9141d88"
+          "audioTextSha256": "f16adf5b22ca9f1e4531f151fac56d300c4e45e599f6f8f85e42eee5af25d344",
+          "say": "He packed [[ə]] fishing net for the trip.",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -16360,14 +16526,16 @@
           "audio": "assets/audio/words/excuse-me-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/excuse-me-phrase-md0-slow.mp3",
           "audioTextSha256": "c3307350cd9635aec5754ff6e348b886cd315a279f87e72fea0d42bada3bf82c",
-          "say": "[[ɛkskjˈuːz]] me, does the lift go to the pier?"
+          "say": "[[ɛkskjˈuːz]] me, does the lift go to the pier?",
+          "kokoroSpeaker": 0
         },
         {
-          "en": "Yes. It stops at the pier level.",
-          "yue": "去。佢喺碼頭嗰層停。",
+          "en": "Yes. Go down one floor.",
+          "yue": "去呀。搭落一層就到。",
           "audio": "assets/audio/words/excuse-me-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/excuse-me-phrase-md1-slow.mp3",
-          "audioTextSha256": "f8e7ddc9ddc97930d8d7ea5732c7d06d9697765a7bbd852029fc97f2f9b20f80"
+          "audioTextSha256": "019d586113e1c95b3b8a6f2040bbbda0c8c19145f878740bfca690b16968960d",
+          "kokoroSpeaker": 0
         }
       ],
       "examples": [
@@ -16385,7 +16553,8 @@
           "audio": "assets/audio/words/excuse-me-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/excuse-me-phrase-md0-slow.mp3",
           "audioTextSha256": "c3307350cd9635aec5754ff6e348b886cd315a279f87e72fea0d42bada3bf82c",
-          "say": "[[ɛkskjˈuːz]] me, does the lift go to the pier?"
+          "say": "[[ɛkskjˈuːz]] me, does the lift go to the pier?",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -16589,7 +16758,8 @@
           "yue": "晚安。我落地就傳訊息。",
           "audio": "assets/audio/words/good-night-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/good-night-phrase-md1-slow.mp3",
-          "audioTextSha256": "4ae0958cc7c842761a8b48251e9c45c9529845d4d8761376fc1e3981de2ef9a3"
+          "audioTextSha256": "4ae0958cc7c842761a8b48251e9c45c9529845d4d8761376fc1e3981de2ef9a3",
+          "kokoroSpeaker": 1
         }
       ],
       "examples": [
@@ -16914,7 +17084,7 @@
       "senseMismatch": false,
       "cmuLemma": "platinum",
       "phrase": false,
-      "audioSha256": "f99489053019c86ec8701045e1fefbc0fe1f68cac166112c5e22da52fbb13a97",
+      "audioSha256": "00065989f3d5898b0e4d7d9a6d4fc6c49c9a8958ddf142d7d5ca2e6362d5ae32",
       "register": "櫃檯",
       "usageNotes": "This band is platinum. 三個音節。",
       "pitfallsYue": "中間係 ə，唔好讀成兩節。白K金唔係鉑金。",
@@ -16929,7 +17099,8 @@
           "audio": "assets/audio/words/platinum-noun.mp3",
           "audioSlow": "assets/audio/words/platinum-noun-slow.mp3",
           "say": "This band is [[plˈætənəm]].",
-          "audioTextSha256": "44b6db08feb19982c44a79c529d1b471bc0fbb3632fa6e3815a9af9258c6cf1f"
+          "audioTextSha256": "44b6db08feb19982c44a79c529d1b471bc0fbb3632fa6e3815a9af9258c6cf1f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Platinum costs more than silver.",
@@ -16954,7 +17125,8 @@
           "yue": "呢隻戒指圈係鉑金。",
           "audio": "assets/audio/words/platinum-noun-md0.mp3",
           "audioSlow": "assets/audio/words/platinum-noun-md0-slow.mp3",
-          "audioTextSha256": "f8fe0c16ac5bb2c1d5114508899b8385466468d959699c6d03832d2459325549"
+          "audioTextSha256": "f8fe0c16ac5bb2c1d5114508899b8385466468d959699c6d03832d2459325549",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Platinum costs more than silver.",
@@ -16963,7 +17135,8 @@
           "audioSlow": "assets/audio/words/platinum-noun-md1-slow.mp3",
           "audioTextSha256": "dfba5a1800b635f907f3b809df3310feed552ebf2b180360569bd4cbd1d0995f"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "diamond-noun",
@@ -17002,7 +17175,7 @@
       "senseMismatch": false,
       "cmuLemma": "diamond",
       "phrase": false,
-      "audioSha256": "b819ab069f691c4ed4bcdc9591c07401a230c8f75358fef1de34a1a0c331f2f0",
+      "audioSha256": "d4702be0da460b692abb735664062e8d0e61eec0c3e8c9ddc3ce544b67abe759",
       "register": "櫃檯",
       "usageNotes": "Is the diamond natural?",
       "pitfallsYue": "兩個音節 /ˈdaɪ.mənd/。唔好加多一個 ə。",
@@ -17017,7 +17190,8 @@
           "audio": "assets/audio/words/diamond-noun.mp3",
           "audioSlow": "assets/audio/words/diamond-noun-slow.mp3",
           "say": "Is the [[dˈaɪmənd]] [[nˈætʃɚəl]]?",
-          "audioTextSha256": "8d55762078456f02f3b4feb1611467a5d75b33f9b41a17c55bc6979234955980"
+          "audioTextSha256": "8d55762078456f02f3b4feb1611467a5d75b33f9b41a17c55bc6979234955980",
+          "kokoroSpeaker": 0
         },
         {
           "en": "This diamond has a sparkle.",
@@ -17051,7 +17225,8 @@
           "audioSlow": "assets/audio/words/diamond-noun-md1-slow.mp3",
           "audioTextSha256": "4214bfabb3f01b1e4955fcd0eb02741249c0470be349bb286af36e96be7e3ba1"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "jade-noun",
@@ -17487,7 +17662,8 @@
           "yue": "付款前要睇化驗報告。",
           "audio": "assets/audio/words/authentic-adj-md1.mp3",
           "audioSlow": "assets/audio/words/authentic-adj-md1-slow.mp3",
-          "audioTextSha256": "4b59dff6dfa3b1d3a0937cef5c5292d40b8fd4ede026620bca36c2ea2095e686"
+          "audioTextSha256": "4b59dff6dfa3b1d3a0937cef5c5292d40b8fd4ede026620bca36c2ea2095e686",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -17570,7 +17746,8 @@
           "yue": "呢粒鑽石有獨立化驗室證書。",
           "audio": "assets/audio/words/certified-adj-md0.mp3",
           "audioSlow": "assets/audio/words/certified-adj-md0-slow.mp3",
-          "audioTextSha256": "c371a982505063e5c6dd0bad2c57b4442471ce42f820d9e13b1f333200db4b63"
+          "audioTextSha256": "c371a982505063e5c6dd0bad2c57b4442471ce42f820d9e13b1f333200db4b63",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The report number is printed on the card.",
@@ -18452,7 +18629,8 @@
           "yue": "我跑步時條帶覺得鬆。",
           "audio": "assets/audio/words/loose-adj-md0.mp3",
           "audioSlow": "assets/audio/words/loose-adj-md0-slow.mp3",
-          "audioTextSha256": "dac80a46308ce4a72d4b1c89fed747464e3929b0f52423b451132fab15be602d"
+          "audioTextSha256": "dac80a46308ce4a72d4b1c89fed747464e3929b0f52423b451132fab15be602d",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Punch a new hole closer to the end.",
@@ -18784,7 +18962,8 @@
           "audio": "assets/audio/words/mirror-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/mirror-noun-ex2-slow.mp3",
           "say": "The mirror shows the fit.",
-          "audioTextSha256": "82731599a79af78eaf84e333de1cef2d1d3907f746021a7194421495b8c7f681"
+          "audioTextSha256": "82731599a79af78eaf84e333de1cef2d1d3907f746021a7194421495b8c7f681",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Use the mirror to see how the earrings look.",
@@ -18971,7 +19150,8 @@
           "audio": "assets/audio/words/almost-adv-ex3.mp3",
           "audioSlow": "assets/audio/words/almost-adv-ex3-slow.mp3",
           "say": "I almost missed the last train.",
-          "audioTextSha256": "d693a2789fffb9b8a30cc4663b6bdcd9f75d3687cff97e793231a425eb6dc5f3"
+          "audioTextSha256": "d693a2789fffb9b8a30cc4663b6bdcd9f75d3687cff97e793231a425eb6dc5f3",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -19426,7 +19606,8 @@
           "yue": "會員買呢個架有八折。",
           "audio": "assets/audio/words/off-adv-md0.mp3",
           "audioSlow": "assets/audio/words/off-adv-md0-slow.mp3",
-          "audioTextSha256": "bb80b6dee5a58c42609113610eaceffa635f9ead62f11fa7893cfe9540da0ec3"
+          "audioTextSha256": "bb80b6dee5a58c42609113610eaceffa635f9ead62f11fa7893cfe9540da0ec3",
+          "kokoroSpeaker": 0
         },
         {
           "en": "My member card is in the wallet.",
@@ -19585,7 +19766,8 @@
           "audio": "assets/audio/words/offer-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/offer-noun-ex2-slow.mp3",
           "say": "Great. How long does the [[ˈɔfɚ]] last?",
-          "audioTextSha256": "ce81eb4744fa5bd6d75bf7baa9c80c08c95e647d7b17176510c7f9935de1b965"
+          "audioTextSha256": "ce81eb4744fa5bd6d75bf7baa9c80c08c95e647d7b17176510c7f9935de1b965",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The offer ends on Sunday.",
@@ -19610,7 +19792,8 @@
           "audio": "assets/audio/words/offer-noun-md1.mp3",
           "audioSlow": "assets/audio/words/offer-noun-md1-slow.mp3",
           "audioTextSha256": "ce81eb4744fa5bd6d75bf7baa9c80c08c95e647d7b17176510c7f9935de1b965",
-          "say": "Great. How long does the [[ˈɔfɚ]] last?"
+          "say": "Great. How long does the [[ˈɔfɚ]] last?",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -19785,7 +19968,8 @@
           "yue": "收據將稅金分開列。",
           "audio": "assets/audio/words/tax-noun-md1.mp3",
           "audioSlow": "assets/audio/words/tax-noun-md1-slow.mp3",
-          "audioTextSha256": "dabf62e2e91c8780002fff4dee7ec09b327f38e0e9883de045886debf5e872aa"
+          "audioTextSha256": "dabf62e2e91c8780002fff4dee7ec09b327f38e0e9883de045886debf5e872aa",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -19943,7 +20127,8 @@
           "yue": "隻戒指你預算大概幾多？",
           "audio": "assets/audio/words/budget-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/budget-noun-ex3-slow.mp3",
-          "audioTextSha256": "9df1e9137efd5f7f127078fe426a16e0f58b2087000e0962fbcc5d9165fe120f"
+          "audioTextSha256": "9df1e9137efd5f7f127078fe426a16e0f58b2087000e0962fbcc5d9165fe120f",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -20301,7 +20486,9 @@
           "yue": "一百蚊兩件？好抵買喎。",
           "audio": "assets/audio/words/deal-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/deal-noun-ex3-slow.mp3",
-          "audioTextSha256": "1fbe57d7ffb367240a2acdd70a08981a7b6294c6939d5abafb266d5b011193ff"
+          "audioTextSha256": "398819a4413219494e51e86eabf710e70151387b356efca63ea8abb5f4bf76d2",
+          "say": "Two for [[ə]] hundred dollars? That's [[ə]] good deal.",
+          "kokoroSpeaker": 4
         }
       ],
       "miniDialogue": [
@@ -20644,7 +20831,8 @@
           "yue": "你哋收唔收現金，定係淨係收八達通？",
           "audio": "assets/audio/words/cash-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/cash-noun-ex3-slow.mp3",
-          "audioTextSha256": "84a99c2eeda1d9cc8fc3297440e133795bfe40219cc9f2123738921bac720d74"
+          "audioTextSha256": "84a99c2eeda1d9cc8fc3297440e133795bfe40219cc9f2123738921bac720d74",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -20726,7 +20914,8 @@
           "audio": "assets/audio/words/contactless-adj-ex2.mp3",
           "audioSlow": "assets/audio/words/contactless-adj-ex2-slow.mp3",
           "say": "Contactless pay is ready now.",
-          "audioTextSha256": "4f67ada961fc1b269747f4490794fccc3a2e55707ec34536e6a1e2c2abcc833a"
+          "audioTextSha256": "4f67ada961fc1b269747f4490794fccc3a2e55707ec34536e6a1e2c2abcc833a",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The contactless reader beeped, so the payment went through.",
@@ -20734,7 +20923,8 @@
           "audio": "assets/audio/words/contactless-adj-ex3.mp3",
           "audioSlow": "assets/audio/words/contactless-adj-ex3-slow.mp3",
           "say": "The contactless reader beeped, so the payment went through.",
-          "audioTextSha256": "4d9337e2f380f6c684119c98f024eed793ab8d6c431d3e43add6be49f3b56253"
+          "audioTextSha256": "4d9337e2f380f6c684119c98f024eed793ab8d6c431d3e43add6be49f3b56253",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -20831,7 +21021,8 @@
           "yue": "呢張係你張收據。",
           "audio": "assets/audio/words/receipt-noun-md0.mp3",
           "audioSlow": "assets/audio/words/receipt-noun-md0-slow.mp3",
-          "audioTextSha256": "d96a6d446aa2cfaebd070976798cda5284c31e73817e1764bb7da3b6b8124584"
+          "audioTextSha256": "d96a6d446aa2cfaebd070976798cda5284c31e73817e1764bb7da3b6b8124584",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please keep this receipt.",
@@ -20997,7 +21188,8 @@
           "yue": "喺香港買嘢免稅，標價就係實價。",
           "audio": "assets/audio/words/tax-free-phrase-ex3.mp3",
           "audioSlow": "assets/audio/words/tax-free-phrase-ex3-slow.mp3",
-          "audioTextSha256": "536909ae55fbd4b0ad3452df6b4aa1dcda10b8441d045c7a1453fb97bcf49296"
+          "audioTextSha256": "536909ae55fbd4b0ad3452df6b4aa1dcda10b8441d045c7a1453fb97bcf49296",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -21103,7 +21295,8 @@
           "yue": "我簽完張退款表格，應該放喺邊度呀？",
           "audio": "assets/audio/words/refund-form-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/refund-form-phrase-md1-slow.mp3",
-          "audioTextSha256": "bc9a09cc14377fe502cebcc7594059a67737770878c9d2caf1ad7d72f935cf8f"
+          "audioTextSha256": "bc9a09cc14377fe502cebcc7594059a67737770878c9d2caf1ad7d72f935cf8f",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -21274,7 +21467,8 @@
           "yue": "請包裝呢份禮物。",
           "audio": "assets/audio/words/wrap-verb-md1.mp3",
           "audioSlow": "assets/audio/words/wrap-verb-md1-slow.mp3",
-          "audioTextSha256": "dc1df0c3535f75773bf56e1fb603d1e841a1c0135c1f6bac9983b88098668cb5"
+          "audioTextSha256": "dc1df0c3535f75773bf56e1fb603d1e841a1c0135c1f6bac9983b88098668cb5",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -21436,7 +21630,8 @@
           "yue": "最後一頁要你簽名。",
           "audio": "assets/audio/words/signature-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/signature-noun-ex3-slow.mp3",
-          "audioTextSha256": "78f3d4ea066c9e12ee49842be3c24bcd40fbf4a38e3b90e0bf9800e79f2fe685"
+          "audioTextSha256": "78f3d4ea066c9e12ee49842be3c24bcd40fbf4a38e3b90e0bf9800e79f2fe685",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -21452,7 +21647,8 @@
           "yue": "簽名簽喺呢度。",
           "audio": "assets/audio/words/signature-noun-md1.mp3",
           "audioSlow": "assets/audio/words/signature-noun-md1-slow.mp3",
-          "audioTextSha256": "71c050c6396f99b530c71bf22b0d355c6536db1f19fe12bfbd28990010ee111d"
+          "audioTextSha256": "71c050c6396f99b530c71bf22b0d355c6536db1f19fe12bfbd28990010ee111d",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -21628,7 +21824,8 @@
           "yue": "另一個同事可以頂班。",
           "audio": "assets/audio/words/decline-verb-md1.mp3",
           "audioSlow": "assets/audio/words/decline-verb-md1-slow.mp3",
-          "audioTextSha256": "ff3a91aa68933080840215851b585b1c6ebb475c7b9f5d254c1e13c32c7c7089"
+          "audioTextSha256": "ff3a91aa68933080840215851b585b1c6ebb475c7b9f5d254c1e13c32c7c7089",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -21701,7 +21898,8 @@
           "yue": "落單之前記得同侍應講你有咩過敏。",
           "audio": "assets/audio/words/allergy-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/allergy-noun-ex3-slow.mp3",
-          "audioTextSha256": "543cdbd4dfc90a96e96e70db7106991f8c2536b0b4929e07f7c0a2a02c50e432"
+          "audioTextSha256": "543cdbd4dfc90a96e96e70db7106991f8c2536b0b4929e07f7c0a2a02c50e432",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -21774,7 +21972,8 @@
           "yue": "我對甲殼類海鮮敏感，蝦同蟹都唔食得。",
           "audio": "assets/audio/words/allergic-adj-md0.mp3",
           "audioSlow": "assets/audio/words/allergic-adj-md0-slow.mp3",
-          "audioTextSha256": "b66ac26d994c9fc36d885b251e9f27bbd462cfaf0fc100547528719df6e5bbd0"
+          "audioTextSha256": "b66ac26d994c9fc36d885b251e9f27bbd462cfaf0fc100547528719df6e5bbd0",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Then we will drop the prawns and cook your fish in a clean pan.",
@@ -21871,7 +22070,8 @@
           "audio": "assets/audio/words/peanut-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/peanut-noun-ex2-slow.mp3",
           "say": "This sauce has peanuts.",
-          "audioTextSha256": "b7f42b89bb6c8813d68c49afa4c2e1c047ef07e479f4a386699dd865033d8268"
+          "audioTextSha256": "b7f42b89bb6c8813d68c49afa4c2e1c047ef07e479f4a386699dd865033d8268",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please tell me if this dish has peanuts.",
@@ -21894,7 +22094,8 @@
           "yue": "呢款醬有花生。",
           "audio": "assets/audio/words/peanut-noun-md1.mp3",
           "audioSlow": "assets/audio/words/peanut-noun-md1-slow.mp3",
-          "audioTextSha256": "b7f42b89bb6c8813d68c49afa4c2e1c047ef07e479f4a386699dd865033d8268"
+          "audioTextSha256": "b7f42b89bb6c8813d68c49afa4c2e1c047ef07e479f4a386699dd865033d8268",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -22379,7 +22580,7 @@
       "senseMismatch": false,
       "cmuLemma": "on the side",
       "phrase": true,
-      "audioSha256": "7d89ad40fbe42c35ca28f04e768770cf4db39d104bd3e4a6c51f6ca8054d1751",
+      "audioSha256": "86f813e7c70fc1eb827ef3cf2d8df3c6b4956e11e830480ed23f44d0be14396a",
       "register": "餐廳",
       "usageNotes": "on the side。",
       "pitfallsYue": "另上係 on the side。on 讀 /ɔn/。",
@@ -22394,7 +22595,8 @@
           "audio": "assets/audio/words/on-the-side-phrase.mp3",
           "audioSlow": "assets/audio/words/on-the-side-phrase-slow.mp3",
           "say": "Sauce [[ˈɔn]] the side, please.",
-          "audioTextSha256": "86a1f72fc05ebcbf6229e84333035d140d90a9e8a4d51b9d0648127d3b1dc7ca"
+          "audioTextSha256": "86a1f72fc05ebcbf6229e84333035d140d90a9e8a4d51b9d0648127d3b1dc7ca",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please put the sauce on the side.",
@@ -22402,7 +22604,8 @@
           "audio": "assets/audio/words/on-the-side-phrase-ex2.mp3",
           "audioSlow": "assets/audio/words/on-the-side-phrase-ex2-slow.mp3",
           "say": "Please put the sauce [[ˈɔn]] the side.",
-          "audioTextSha256": "813230a6525c97eccab82394785d96ae6216bbb07f0b945866f91ab1c1752be1"
+          "audioTextSha256": "813230a6525c97eccab82394785d96ae6216bbb07f0b945866f91ab1c1752be1",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Could I have the dressing on the side?",
@@ -22426,9 +22629,11 @@
           "yue": "請將醬另上。",
           "audio": "assets/audio/words/on-the-side-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/on-the-side-phrase-md1-slow.mp3",
-          "audioTextSha256": "175353f36c88588809f1131b3d216627601b476cb880fe68755663051478b5c8"
+          "audioTextSha256": "175353f36c88588809f1131b3d216627601b476cb880fe68755663051478b5c8",
+          "kokoroSpeaker": 1
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "without-prep",
@@ -22490,7 +22695,8 @@
           "audio": "assets/audio/words/without-prep-ex2.mp3",
           "audioSlow": "assets/audio/words/without-prep-ex2-slow.mp3",
           "say": "Could I have it [[wɪθˈaʊt]] sauce?",
-          "audioTextSha256": "63881fa179dabab850c50d8d45cfe9c9c7cb07f43678149f8e89bdb1b09b268e"
+          "audioTextSha256": "63881fa179dabab850c50d8d45cfe9c9c7cb07f43678149f8e89bdb1b09b268e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I'd like the noodles without spring onion.",
@@ -22507,14 +22713,16 @@
           "yue": "我要冇果仁嗰份沙律。",
           "audio": "assets/audio/words/without-prep-md0.mp3",
           "audioSlow": "assets/audio/words/without-prep-md0-slow.mp3",
-          "audioTextSha256": "9c966159c64d8c5bccd21d7b3dd4e3fb250d47f9186916c5a1a508d6602a1508"
+          "audioTextSha256": "9c966159c64d8c5bccd21d7b3dd4e3fb250d47f9186916c5a1a508d6602a1508",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Noted. The cake is without nuts as well.",
           "yue": "記低咗。蛋糕都冇果仁。",
           "audio": "assets/audio/words/without-prep-md1.mp3",
           "audioSlow": "assets/audio/words/without-prep-md1-slow.mp3",
-          "audioTextSha256": "635b5a81a35ed8caf591566a28a432b05661e96cf6eba93b841926ac54e4ffde"
+          "audioTextSha256": "635b5a81a35ed8caf591566a28a432b05661e96cf6eba93b841926ac54e4ffde",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -22585,7 +22793,8 @@
           "yue": "冇茶，咁我改飲咖啡啦。",
           "audio": "assets/audio/words/instead-adv-ex3.mp3",
           "audioSlow": "assets/audio/words/instead-adv-ex3-slow.mp3",
-          "audioTextSha256": "5412832d5b8af8aa51f24dd7d5a6810098225573d2edf5fb11e938e053f0397d"
+          "audioTextSha256": "5412832d5b8af8aa51f24dd7d5a6810098225573d2edf5fb11e938e053f0397d",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -22682,7 +22891,8 @@
           "yue": "呢隻醬有冇含有花生或者奶製品呀？",
           "audio": "assets/audio/words/contain-verb-md0.mp3",
           "audioSlow": "assets/audio/words/contain-verb-md0-slow.mp3",
-          "audioTextSha256": "d3b84032113ec06c5770a60fe6d21a5ab531442b2d12ee70afa2662d2ee3481d"
+          "audioTextSha256": "d3b84032113ec06c5770a60fe6d21a5ab531442b2d12ee70afa2662d2ee3481d",
+          "kokoroSpeaker": 0
         },
         {
           "en": "It does not contain peanuts, but it does have dairy.",
@@ -23094,7 +23304,7 @@
       "senseMismatch": false,
       "cmuLemma": "room",
       "phrase": false,
-      "audioSha256": "434d8f472dd60e6c81ddabd32384591c7ba9b183b06671a7ed4e2e049b9fc5fa",
+      "audioSha256": "2c5fe166ef4101c841f449833cba7ec7352f8d5d4d3399843828a96aef88f691",
       "register": "酒店",
       "usageNotes": "Your room is ready.",
       "pitfallsYue": "房間係 room。雙人房先至係 double room。",
@@ -23109,7 +23319,8 @@
           "audio": "assets/audio/words/room-noun.mp3",
           "audioSlow": "assets/audio/words/room-noun-slow.mp3",
           "say": "Your room is ready.",
-          "audioTextSha256": "3bee81b297913d7ac797305afea3841b1e3c0a213fae773900e5cfade6fbd45f"
+          "audioTextSha256": "3bee81b297913d7ac797305afea3841b1e3c0a213fae773900e5cfade6fbd45f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Is the room ready now?",
@@ -23143,7 +23354,8 @@
           "audioSlow": "assets/audio/words/room-noun-md1-slow.mp3",
           "audioTextSha256": "fb90f1f3a1dc26815990f86ec5d864d3926f4a98a33f3a6383b3986baecad499"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "twin-noun",
@@ -23742,7 +23954,8 @@
           "yue": "你間房喺呢層。",
           "audio": "assets/audio/words/floor-noun-md0.mp3",
           "audioSlow": "assets/audio/words/floor-noun-md0-slow.mp3",
-          "audioTextSha256": "a90e8fc69e2ba029a15e1170863b658f99431967b03e684958b5e3661b265f63"
+          "audioTextSha256": "a90e8fc69e2ba029a15e1170863b658f99431967b03e684958b5e3661b265f63",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Your room is on floor five.",
@@ -24064,7 +24277,7 @@
       "senseMismatch": false,
       "cmuLemma": "taxi",
       "phrase": false,
-      "audioSha256": "9db7465b95aefa144f030801bd0631c39b5542bae4e7d2071e94bd19a75a766e",
+      "audioSha256": "61f09ed51f7b4b5486377c685324f81249658a0a59126440467a3785b7e1b831",
       "register": "出行",
       "usageNotes": "叫的士、的士到咗。",
       "pitfallsYue": "taxi 唔等於巴士。",
@@ -24079,7 +24292,8 @@
           "audio": "assets/audio/words/taxi-noun.mp3",
           "audioSlow": "assets/audio/words/taxi-noun-slow.mp3",
           "say": "The taxi is waiting at the corner.",
-          "audioTextSha256": "04c51eb28bae805b8ea1837225c6acc38b84789ffcf39e0a021668d90ee2a86c"
+          "audioTextSha256": "04c51eb28bae805b8ea1837225c6acc38b84789ffcf39e0a021668d90ee2a86c",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Could you call a taxi for me?",
@@ -24112,7 +24326,8 @@
           "audioSlow": "assets/audio/words/taxi-noun-md1-slow.mp3",
           "audioTextSha256": "0b8bbccc6e941f6fd5feb1f199e90d268336bf70bbe328024ff30de355745bca"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "destination-noun",
@@ -24203,7 +24418,8 @@
           "yue": "唔係，仲要喺深圳轉車。",
           "audio": "assets/audio/words/destination-noun-md1.mp3",
           "audioSlow": "assets/audio/words/destination-noun-md1-slow.mp3",
-          "audioTextSha256": "2042bf91122d2b4003531eb5d73b587931741cb052089846e3057eb3f8ed9a16"
+          "audioTextSha256": "2042bf91122d2b4003531eb5d73b587931741cb052089846e3057eb3f8ed9a16",
+          "kokoroSpeaker": 3
         }
       ]
     },
@@ -24234,7 +24450,7 @@
       ],
       "example": "Please say the address slowly.",
       "exampleYue": "唔該慢慢講個地址。",
-      "say": "Please say the address slowly.",
+      "say": "Please say [[ðˈi]] address slowly.",
       "variants": [],
       "note": "",
       "sources": [
@@ -24245,7 +24461,7 @@
       "senseMismatch": false,
       "cmuLemma": "address",
       "phrase": false,
-      "audioSha256": "451628e990485d39a2d06a4ba52dd461e28c97889828bf55e73a0024da0f4ec7",
+      "audioSha256": "0471a9bbf7192dc834542ffbb6b2ef854dd28583113ec0cde7ca2c5b122010d4",
       "register": "出行",
       "usageNotes": "名詞重音喺第一節。動詞先係 /ə.ˈdrɛs/。",
       "pitfallsYue": "動詞重音唔同，動詞係 /ə.ˈdrɛs/。",
@@ -24259,8 +24475,9 @@
           "yue": "唔該慢慢講個地址。",
           "audio": "assets/audio/words/address-noun.mp3",
           "audioSlow": "assets/audio/words/address-noun-slow.mp3",
-          "say": "Please say the address slowly.",
-          "audioTextSha256": "3ab57fd6ac2aa546df063442eefafe38c9628eeabbe58e406d0937af3e5a5f27"
+          "say": "Please say [[ðˈi]] address slowly.",
+          "audioTextSha256": "aea1af5817a260ebd99d798676f5dc793827a228dad08af441239ddea295e74e",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The address is on this card.",
@@ -24285,7 +24502,9 @@
           "yue": "請用正楷寫低個地址。",
           "audio": "assets/audio/words/address-noun-md0.mp3",
           "audioSlow": "assets/audio/words/address-noun-md0-slow.mp3",
-          "audioTextSha256": "cfe766854303a9ba57ed99aa86b2e8f4d3517ead0e04fe79799066100cd68961"
+          "audioTextSha256": "514180558e1aa6d34f00a7e4528bc1f815dd6d153a3e1c19c2b248574d4ae7d2",
+          "say": "Please write [[ðˈi]] address in block letters.",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The utility bill has the full address on it.",
@@ -24294,7 +24513,8 @@
           "audioSlow": "assets/audio/words/address-noun-md1-slow.mp3",
           "audioTextSha256": "29f35f622fc18a22919c4eef827d241a9c2a882425a73f1eecb93e9755b4cfd4"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "corner-noun",
@@ -24334,7 +24554,7 @@
       "senseMismatch": false,
       "cmuLemma": "corner",
       "phrase": false,
-      "audioSha256": "edaf67c32df4901343ea7b9f68a00a202fc927e0759cfda19f4468082867e6d2",
+      "audioSha256": "15676a8c758609ace9b967f0e488687a275c4670423dc558880c575f8345ce7a",
       "register": "出行",
       "usageNotes": "下一個街角、喺街角。",
       "pitfallsYue": "有 /ɹ/。唔好讀成 corn。",
@@ -24349,7 +24569,8 @@
           "audio": "assets/audio/words/corner-noun.mp3",
           "audioSlow": "assets/audio/words/corner-noun-slow.mp3",
           "say": "Please stop at the next corner.",
-          "audioTextSha256": "b994d00bf640d8a12ef515093387b06859afe42bc5ad3f7b92665dd2ce47127f"
+          "audioTextSha256": "b994d00bf640d8a12ef515093387b06859afe42bc5ad3f7b92665dd2ce47127f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The hotel is on the corner.",
@@ -24382,7 +24603,8 @@
           "audioSlow": "assets/audio/words/corner-noun-md1-slow.mp3",
           "audioTextSha256": "15f85f865c9fd7bfed3b0bfd75dd4075ee4ad83ece2b9aa97c952f254084061c"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "traffic-noun",
@@ -24445,7 +24667,8 @@
           "audio": "assets/audio/words/traffic-noun-ex2.mp3",
           "audioSlow": "assets/audio/words/traffic-noun-ex2-slow.mp3",
           "say": "Traffic is heavy near the corner.",
-          "audioTextSha256": "bb6856c58b40fc86aa498e6d4f0d5a2aa1d7ea88c432f4726e7572d01974ee3f"
+          "audioTextSha256": "bb6856c58b40fc86aa498e6d4f0d5a2aa1d7ea88c432f4726e7572d01974ee3f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The traffic in the tunnel is terrible tonight.",
@@ -24510,7 +24733,7 @@
       "senseMismatch": false,
       "cmuLemma": "meter",
       "phrase": false,
-      "audioSha256": "8fe66f72ffd35ccfe85c304785336373ec2cc3dd8f52412e9fb764bf0339db16",
+      "audioSha256": "3b50aee2879622914b60e89a8aca042c26f1adc982bda1487355eea81d5c970d",
       "register": "的士",
       "usageNotes": "的士咪錶計車費。",
       "pitfallsYue": "美式讀 /ˈmi.tɚ/，唔好讀成 metre 嘅長音。",
@@ -24525,7 +24748,8 @@
           "audio": "assets/audio/words/meter-noun.mp3",
           "audioSlow": "assets/audio/words/meter-noun-slow.mp3",
           "say": "The meter shows the fare.",
-          "audioTextSha256": "87d8f4bf148f9948882623cce513290a46ece40f017379a31f7deaddfdedc002"
+          "audioTextSha256": "87d8f4bf148f9948882623cce513290a46ece40f017379a31f7deaddfdedc002",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please start the meter now.",
@@ -24550,16 +24774,19 @@
           "yue": "咪錶顯示車費。",
           "audio": "assets/audio/words/meter-noun-md0.mp3",
           "audioSlow": "assets/audio/words/meter-noun-md0-slow.mp3",
-          "audioTextSha256": "87d8f4bf148f9948882623cce513290a46ece40f017379a31f7deaddfdedc002"
+          "audioTextSha256": "87d8f4bf148f9948882623cce513290a46ece40f017379a31f7deaddfdedc002",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please start the meter.",
           "yue": "唔該開咪錶。",
           "audio": "assets/audio/words/meter-noun-md1.mp3",
           "audioSlow": "assets/audio/words/meter-noun-md1-slow.mp3",
-          "audioTextSha256": "b728bb9dec8c06de0fb7ff3a7324bc44a2afd2c9cd511d9463d412a3c05ee2d1"
+          "audioTextSha256": "b728bb9dec8c06de0fb7ff3a7324bc44a2afd2c9cd511d9463d412a3c05ee2d1",
+          "kokoroSpeaker": 1
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "roughly-adv",
@@ -24863,7 +25090,7 @@
       "senseMismatch": false,
       "cmuLemma": "wallet",
       "phrase": false,
-      "audioSha256": "47e8ea06e3382e2257b802a6ce4cfe94af36b7bd4c60934b6a9e27d1b14d6b63",
+      "audioSha256": "9fab8764cf8012a9d9732cd08adc3a1081c77420666259d173437b7dc6a9e697",
       "register": "求助",
       "usageNotes": "銀包。",
       "pitfallsYue": "有 /l/。第二音係輕 /ə/。",
@@ -24878,7 +25105,8 @@
           "audio": "assets/audio/words/wallet-noun.mp3",
           "audioSlow": "assets/audio/words/wallet-noun-slow.mp3",
           "say": "My wallet was in my bag.",
-          "audioTextSha256": "4a1b7d32d2ef368624ea875157832860d2085beec0aaed79b6df9e6a27d1c9c5"
+          "audioTextSha256": "4a1b7d32d2ef368624ea875157832860d2085beec0aaed79b6df9e6a27d1c9c5",
+          "kokoroSpeaker": 0
         },
         {
           "en": "This wallet holds my passport.",
@@ -24912,7 +25140,8 @@
           "audioSlow": "assets/audio/words/wallet-noun-md1-slow.mp3",
           "audioTextSha256": "9969c8a9eaed5c499eb88424bbbe1d671e9075d0bc0763d61a5208898b0a5a96"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "missing-adj",
@@ -25434,7 +25663,8 @@
           "yue": "我個袋喺電車上面畀人偷咗。",
           "audio": "assets/audio/words/stolen-adj-ex3.mp3",
           "audioSlow": "assets/audio/words/stolen-adj-ex3-slow.mp3",
-          "audioTextSha256": "563fb1f05d88071d07a5f5c5d8284b77571e28ad2cb4ce599629072a61dffcf6"
+          "audioTextSha256": "563fb1f05d88071d07a5f5c5d8284b77571e28ad2cb4ce599629072a61dffcf6",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -26066,7 +26296,8 @@
           "audio": "assets/audio/words/manager-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/manager-noun-ex3-slow.mp3",
           "say": "May I speak to the [[ˈmænədʒɚ]], please?",
-          "audioTextSha256": "36e4b29a35cc366d4affa649611eaabb68661292299e8ef8fd081dc806088a41"
+          "audioTextSha256": "36e4b29a35cc366d4affa649611eaabb68661292299e8ef8fd081dc806088a41",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -26245,7 +26476,8 @@
           "audio": "assets/audio/words/appreciate-verb-ex2.mp3",
           "audioSlow": "assets/audio/words/appreciate-verb-ex2-slow.mp3",
           "say": "We appreciate you telling us today.",
-          "audioTextSha256": "7fbbacd1ebbd65fb26d31af4a11170d13d670a0926045f51ed4c351957c23b4a"
+          "audioTextSha256": "7fbbacd1ebbd65fb26d31af4a11170d13d670a0926045f51ed4c351957c23b4a",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I really appreciate your help with the forms.",
@@ -26700,7 +26932,9 @@
           "yue": "呢度啲蛋撻好好味，熱辣辣最正。",
           "audio": "assets/audio/words/delicious-adj-ex3.mp3",
           "audioSlow": "assets/audio/words/delicious-adj-ex3-slow.mp3",
-          "audioTextSha256": "213ab378391ebe2f17b8d0d5671fb80f2b99cdc93b8c3bc44a529452cdec1836"
+          "audioTextSha256": "3e5d06ea77ce9b81835d104bb41ea12cf213785490c5b5dbee3e8334b474684f",
+          "say": "[[ðˈi]] egg tarts here are delicious, especially when they're warm.",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -26795,7 +27029,8 @@
           "yue": "唔該再添多啲水入個煲。",
           "audio": "assets/audio/words/more-det-md0.mp3",
           "audioSlow": "assets/audio/words/more-det-md0-slow.mp3",
-          "audioTextSha256": "06909bd90ee17fbdc67733d6af01c099b8058bcc997e8633176d378cb5569b11"
+          "audioTextSha256": "06909bd90ee17fbdc67733d6af01c099b8058bcc997e8633176d378cb5569b11",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Sure. I will bring more cups with it.",
@@ -26882,7 +27117,8 @@
           "yue": "可唔可以嚟杯冇氣水？",
           "audio": "assets/audio/words/still-adj-md0.mp3",
           "audioSlow": "assets/audio/words/still-adj-md0-slow.mp3",
-          "audioTextSha256": "6671064117e5b00a2a9762289ff82e4c7e8c8e8b5d297a06e15b3d2524646b96"
+          "audioTextSha256": "6671064117e5b00a2a9762289ff82e4c7e8c8e8b5d297a06e15b3d2524646b96",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Still water is not sparkling.",
@@ -27510,7 +27746,8 @@
           "yue": "你張單準備好喇，總數寫喺最後一行。",
           "audio": "assets/audio/words/check-noun-md1.mp3",
           "audioSlow": "assets/audio/words/check-noun-md1-slow.mp3",
-          "audioTextSha256": "8e6318abc09c5d424ee2c3ede6997f8ff52cd11475b3e86e32cdda8691e30bf9"
+          "audioTextSha256": "8e6318abc09c5d424ee2c3ede6997f8ff52cd11475b3e86e32cdda8691e30bf9",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -27760,7 +27997,8 @@
           "audio": "assets/audio/words/together-adv-ex3.mp3",
           "audioSlow": "assets/audio/words/together-adv-ex3-slow.mp3",
           "say": "Please tie the two boxes together with this string.",
-          "audioTextSha256": "95a417392f4086f5aff6ebcebe81e48f21cf2064ad5bc3de6d4c02a91810c63d"
+          "audioTextSha256": "95a417392f4086f5aff6ebcebe81e48f21cf2064ad5bc3de6d4c02a91810c63d",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -27867,7 +28105,8 @@
           "yue": "總數包唔包服務費？",
           "audio": "assets/audio/words/service-charge-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/service-charge-phrase-md1-slow.mp3",
-          "audioTextSha256": "51e2bae054f28a6e7489f3c41613ef6869c10647cf581737908f74b1ef55c125"
+          "audioTextSha256": "51e2bae054f28a6e7489f3c41613ef6869c10647cf581737908f74b1ef55c125",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -28037,7 +28276,8 @@
           "yue": "可唔可以將部卡機攞過嚟我哋張枱呀？",
           "audio": "assets/audio/words/card-machine-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/card-machine-phrase-md0-slow.mp3",
-          "audioTextSha256": "0a3332b0ea8e8fb132946ca1eaf5c7ca40f28cdc96da14c4550f57ce9542eaa4"
+          "audioTextSha256": "0a3332b0ea8e8fb132946ca1eaf5c7ca40f28cdc96da14c4550f57ce9542eaa4",
+          "kokoroSpeaker": 0
         },
         {
           "en": "The card machine is at the counter and ready for payment.",
@@ -28378,7 +28618,8 @@
           "audio": "assets/audio/words/calling-verb-ex2.mp3",
           "audioSlow": "assets/audio/words/calling-verb-ex2-slow.mp3",
           "say": "Kai is [[ˈkɔlɪŋ]] from the harbour office.",
-          "audioTextSha256": "babb6659b8165a0a814902dee338129588a1293bccd305ea726a33fef694167d"
+          "audioTextSha256": "babb6659b8165a0a814902dee338129588a1293bccd305ea726a33fef694167d",
+          "kokoroSpeaker": 0
         },
         {
           "en": "She is calling the front desk.",
@@ -28395,7 +28636,8 @@
           "yue": "請問邊位由港口辦公室打嚟呀？",
           "audio": "assets/audio/words/calling-verb-md0.mp3",
           "audioSlow": "assets/audio/words/calling-verb-md0-slow.mp3",
-          "audioTextSha256": "8317f434b308a9b8a80977ef5a9a7efffdedb5efbfd158a35f07b3583ac5114c"
+          "audioTextSha256": "8317f434b308a9b8a80977ef5a9a7efffdedb5efbfd158a35f07b3583ac5114c",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Kai is calling about the delivery we missed this morning.",
@@ -28799,7 +29041,7 @@
       "senseMismatch": false,
       "cmuLemma": "callback",
       "phrase": false,
-      "audioSha256": "16f24c7571bc7fea4c9caa82a4053dd5e231c48ce000534a6ef714a6a1b79570",
+      "audioSha256": "af584b7dbd84f65b8205bb7dadef5a5742fe991f8ee74e0b9112c787caa33560",
       "register": "職場",
       "usageNotes": "callback 係我哋打返去，唔係而家轉駁。",
       "pitfallsYue": "",
@@ -28814,7 +29056,8 @@
           "audio": "assets/audio/words/callback-noun.mp3",
           "audioSlow": "assets/audio/words/callback-noun-slow.mp3",
           "say": "Please note the callback number now.",
-          "audioTextSha256": "e3a80c70784dacc04e324fa9aafaaef4c4fe3b4d26dbc60951b8f56cc04eb71b"
+          "audioTextSha256": "e3a80c70784dacc04e324fa9aafaaef4c4fe3b4d26dbc60951b8f56cc04eb71b",
+          "kokoroSpeaker": 0
         },
         {
           "en": "A callback this afternoon is convenient.",
@@ -28848,7 +29091,8 @@
           "audioTextSha256": "a376e44f85927a650607e1a7e68bf0502f9a9bafcb74888ab90088cd624595f8",
           "say": "[[jˈuːz]] my mobile, and a callback after four suits me better."
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "available-adj",
@@ -29203,7 +29447,8 @@
           "yue": "佢個名串法係 Tom。",
           "audio": "assets/audio/words/spelling-noun-md1.mp3",
           "audioSlow": "assets/audio/words/spelling-noun-md1-slow.mp3",
-          "audioTextSha256": "4ec388927287b3aef6db7c6f85315ce768cbf4920e6b01e37115e1ea5b4fd527"
+          "audioTextSha256": "4ec388927287b3aef6db7c6f85315ce768cbf4920e6b01e37115e1ea5b4fd527",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -29453,7 +29698,8 @@
           "audio": "assets/audio/words/regarding-prep-ex2.mp3",
           "audioSlow": "assets/audio/words/regarding-prep-ex2-slow.mp3",
           "say": "This message is regarding your visit.",
-          "audioTextSha256": "ab306a70705e65816e4f1362e1e59d424c8033af833bbf466c62750239308c5f"
+          "audioTextSha256": "ab306a70705e65816e4f1362e1e59d424c8033af833bbf466c62750239308c5f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I'm writing regarding your invoice from March.",
@@ -29567,7 +29813,8 @@
           "yue": "星期五兩點係下一個空檔。",
           "audio": "assets/audio/words/appointment-noun-md1.mp3",
           "audioSlow": "assets/audio/words/appointment-noun-md1-slow.mp3",
-          "audioTextSha256": "f82819d20d9010f4ff3b889550e825fb15d8b0bff488a871093607c18026b97f"
+          "audioTextSha256": "f82819d20d9010f4ff3b889550e825fb15d8b0bff488a871093607c18026b97f",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -29919,7 +30166,8 @@
           "yue": "保用包呢道刮痕。",
           "audio": "assets/audio/words/guarantee-noun-md0.mp3",
           "audioSlow": "assets/audio/words/guarantee-noun-md0-slow.mp3",
-          "audioTextSha256": "c3e9cd4d415ac0c3c3793a017f36a8a36c6b5f8ae953ef8435a046e1736afdfb"
+          "audioTextSha256": "c3e9cd4d415ac0c3c3793a017f36a8a36c6b5f8ae953ef8435a046e1736afdfb",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Does the guarantee include a repair?",
@@ -30189,7 +30437,8 @@
           "yue": "刮痕喺條金手鏈上面。",
           "audio": "assets/audio/words/scratch-noun-md1.mp3",
           "audioSlow": "assets/audio/words/scratch-noun-md1-slow.mp3",
-          "audioTextSha256": "f666a1229bb02d385094257462aa9d20e58513117484a471882ebe0964d1b4f5"
+          "audioTextSha256": "f666a1229bb02d385094257462aa9d20e58513117484a471882ebe0964d1b4f5",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -30278,7 +30527,8 @@
           "yue": "有，呢支擦亮劑專門抹金鏈。",
           "audio": "assets/audio/words/polish-noun-md1.mp3",
           "audioSlow": "assets/audio/words/polish-noun-md1-slow.mp3",
-          "audioTextSha256": "9d09ef4a311a219fc8721fe3fef278246f13e9b706904a273ef44741b801135b"
+          "audioTextSha256": "9d09ef4a311a219fc8721fe3fef278246f13e9b706904a273ef44741b801135b",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -30343,7 +30593,8 @@
           "audio": "assets/audio/words/avoid-verb-ex2.mp3",
           "audioSlow": "assets/audio/words/avoid-verb-ex2-slow.mp3",
           "say": "Please [[əˈvɔɪd]] water on this bracelet.",
-          "audioTextSha256": "db7c279ad14655f6a45b996bad6bd7ac63f6e16909dcc3d6a09642eec9216adc"
+          "audioTextSha256": "db7c279ad14655f6a45b996bad6bd7ac63f6e16909dcc3d6a09642eec9216adc",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Take the MTR to avoid the traffic.",
@@ -30360,7 +30611,8 @@
           "yue": "你洗手嘅時候，請避開水，唔好淋到條手鏈。",
           "audio": "assets/audio/words/avoid-verb-md0.mp3",
           "audioSlow": "assets/audio/words/avoid-verb-md0-slow.mp3",
-          "audioTextSha256": "cbe9c10a452a0e34322ac5baf5001b70d6c3aacece59677a4d55d5589bc33749"
+          "audioTextSha256": "cbe9c10a452a0e34322ac5baf5001b70d6c3aacece59677a4d55d5589bc33749",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I will avoid getting it wet, and I will skip harsh chemicals too.",
@@ -30587,7 +30839,7 @@
       "senseMismatch": false,
       "cmuLemma": "policy",
       "phrase": false,
-      "audioSha256": "3ba0a06977ea7bf8a2016ef5238819e178650658eec2b62164a036a8a0eadccf",
+      "audioSha256": "60ee04e053c86e0452b81ceb25a71c3593efa6ca729f7c98ad7aa02dec126546",
       "register": "珠寶",
       "usageNotes": "政策係舖頭寫低嘅規則。",
       "pitfallsYue": "",
@@ -30602,7 +30854,8 @@
           "audio": "assets/audio/words/policy-noun.mp3",
           "audioSlow": "assets/audio/words/policy-noun-slow.mp3",
           "say": "The shop policy covers one repair.",
-          "audioTextSha256": "f903a407c2b3ba9954b7628c3779df9ce7259dd409ce9499efe7a3577649891c"
+          "audioTextSha256": "f903a407c2b3ba9954b7628c3779df9ce7259dd409ce9499efe7a3577649891c",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please read the policy before you leave.",
@@ -30627,7 +30880,8 @@
           "yue": "舖頭政策容許修理一次。",
           "audio": "assets/audio/words/policy-noun-md0.mp3",
           "audioSlow": "assets/audio/words/policy-noun-md0-slow.mp3",
-          "audioTextSha256": "f903a407c2b3ba9954b7628c3779df9ce7259dd409ce9499efe7a3577649891c"
+          "audioTextSha256": "f903a407c2b3ba9954b7628c3779df9ce7259dd409ce9499efe7a3577649891c",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please read the policy before you leave.",
@@ -30636,7 +30890,8 @@
           "audioSlow": "assets/audio/words/policy-noun-md1-slow.mp3",
           "audioTextSha256": "3b29f1dfb56d70118223103ac25f58f40ccb27b3297d43ce792f80e571568252"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "within-prep",
@@ -30809,7 +31064,8 @@
           "yue": "你可以輕輕抹金面，跟住用水沖一沖。",
           "audio": "assets/audio/words/clean-verb-md1.mp3",
           "audioSlow": "assets/audio/words/clean-verb-md1-slow.mp3",
-          "audioTextSha256": "730e5c7b5333b2ade7e070c0530b5004a26919e95bee44b2cfc6d2946afdcaa4"
+          "audioTextSha256": "730e5c7b5333b2ade7e070c0530b5004a26919e95bee44b2cfc6d2946afdcaa4",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -30986,7 +31242,8 @@
           "yue": "我都想要一種拋光，襯呢隻戒指。",
           "audio": "assets/audio/words/also-adv-md1.mp3",
           "audioSlow": "assets/audio/words/also-adv-md1-slow.mp3",
-          "audioTextSha256": "c70efb2aa02b59f4a0e8c930f8687e23f6abc7e8ca7fc258ea5c69bba8ced243"
+          "audioTextSha256": "c70efb2aa02b59f4a0e8c930f8687e23f6abc7e8ca7fc258ea5c69bba8ced243",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -31030,7 +31287,7 @@
       "senseMismatch": false,
       "cmuLemma": "popular",
       "phrase": false,
-      "audioSha256": "08fa0a1c87043c2c0e81e916cf23813559fc630ac36824a41cf1ebb5d92411f6",
+      "audioSha256": "3ac638187be16da987941a4e536cb54dbff9371d1502b18caef0f0cf7fc06b2e",
       "register": "珠寶",
       "usageNotes": "多人揀係好多客人揀，唔係一定要。",
       "pitfallsYue": "",
@@ -31045,7 +31302,8 @@
           "audio": "assets/audio/words/popular-adj.mp3",
           "audioSlow": "assets/audio/words/popular-adj-slow.mp3",
           "say": "This popular set matches the necklace in the box.",
-          "audioTextSha256": "d9231c583e6d2cfaee03a2cb7a054582d174b20023a9f894fa5597f1a826d47d"
+          "audioTextSha256": "d9231c583e6d2cfaee03a2cb7a054582d174b20023a9f894fa5597f1a826d47d",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please recommend one popular option only.",
@@ -31070,7 +31328,8 @@
           "yue": "呢套多人揀嘅襯到盒入面條頸鏈。",
           "audio": "assets/audio/words/popular-adj-md0.mp3",
           "audioSlow": "assets/audio/words/popular-adj-md0-slow.mp3",
-          "audioTextSha256": "d9231c583e6d2cfaee03a2cb7a054582d174b20023a9f894fa5597f1a826d47d"
+          "audioTextSha256": "d9231c583e6d2cfaee03a2cb7a054582d174b20023a9f894fa5597f1a826d47d",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Please recommend one popular option only.",
@@ -31079,7 +31338,8 @@
           "audioSlow": "assets/audio/words/popular-adj-md1-slow.mp3",
           "audioTextSha256": "936b90902898e42198305a2576496efe6d8e47e0bc854de26418c7bdfaecc24e"
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "engraving-noun",
@@ -32340,7 +32600,8 @@
           "yue": "我會喺封電郵講清楚，開會時間都寫埋。",
           "audio": "assets/audio/words/clarify-verb-md1.mp3",
           "audioSlow": "assets/audio/words/clarify-verb-md1-slow.mp3",
-          "audioTextSha256": "b989cb2d466c3e3129b262b5b179f36f91fd6e135e11ae8a569201c44558e1d4"
+          "audioTextSha256": "b989cb2d466c3e3129b262b5b179f36f91fd6e135e11ae8a569201c44558e1d4",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -32510,7 +32771,8 @@
           "yue": "你咁快覆我張單，我好感激。",
           "audio": "assets/audio/words/grateful-adj-md0.mp3",
           "audioSlow": "assets/audio/words/grateful-adj-md0-slow.mp3",
-          "audioTextSha256": "4be460fb2641821091381507d5ec3308f2838c63a24a295dfc6c38bc3c436302"
+          "audioTextSha256": "4be460fb2641821091381507d5ec3308f2838c63a24a295dfc6c38bc3c436302",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Your grateful message has already been passed to the workshop.",
@@ -32778,7 +33040,8 @@
           "yue": "信末用祝好，再寫你個名。",
           "audio": "assets/audio/words/best-regards-phrase-md0.mp3",
           "audioSlow": "assets/audio/words/best-regards-phrase-md0-slow.mp3",
-          "audioTextSha256": "745d3af1dd73b1a4c588af4ce55b6776e641cfa617a52b3bdf505019a801a152"
+          "audioTextSha256": "745d3af1dd73b1a4c588af4ce55b6776e641cfa617a52b3bdf505019a801a152",
+          "kokoroSpeaker": 0
         },
         {
           "en": "I typed my name under that closing line.",
@@ -33051,7 +33314,8 @@
           "yue": "我會靜音側邊個聊天，等個會保持安靜。",
           "audio": "assets/audio/words/mute-verb-md1.mp3",
           "audioSlow": "assets/audio/words/mute-verb-md1-slow.mp3",
-          "audioTextSha256": "a9aecde273771f5c13b0aa5071b92b9a867e7cf35473950d943add18472a8687"
+          "audioTextSha256": "a9aecde273771f5c13b0aa5071b92b9a867e7cf35473950d943add18472a8687",
+          "kokoroSpeaker": 1
         }
       ]
     },
@@ -33133,7 +33397,8 @@
           "yue": "我建議星期五舖頭收工之後先見面。",
           "audio": "assets/audio/words/suggest-verb-md0.mp3",
           "audioSlow": "assets/audio/words/suggest-verb-md0-slow.mp3",
-          "audioTextSha256": "7b6e388eeebc40e2e0d45173e0d5bf62224abb30845aa56bdb36025e3a238eef"
+          "audioTextSha256": "7b6e388eeebc40e2e0d45173e0d5bf62224abb30845aa56bdb36025e3a238eef",
+          "kokoroSpeaker": 0
         },
         {
           "en": "Friday works, and I suggest we keep the agenda short.",
@@ -63856,7 +64121,7 @@
       ],
       "example": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
       "exampleYue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
-      "say": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
+      "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] the note yet?",
       "variants": [],
       "note": "",
       "sources": [
@@ -63868,7 +64133,7 @@
       "senseMismatch": false,
       "cmuLemma": "circulate",
       "phrase": false,
-      "audioSha256": "08c0cc264d42549afa6b1a65e106996bab3262711f5958b4637a5219707c3d07",
+      "audioSha256": "63edd6791d24fb41eb6fda6d0cd062e9e22d13cf08edc15b837edbb1b3484215",
       "register": "場景",
       "usageNotes": "呢課用傳閱。",
       "pitfallsYue": "",
@@ -63879,8 +64144,8 @@
           "yue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
           "audio": "assets/audio/words/circulate-verb.mp3",
           "audioSlow": "assets/audio/words/circulate-verb-slow.mp3",
-          "say": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
-          "audioTextSha256": "537654e519d3720e20fa518bdaf32dc0b3b0c02c2b5f9d84cc1095100ff3d5c0",
+          "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] the note yet?",
+          "audioTextSha256": "2a34b855e433a508f993f74c5aad684e3ec60f19cb498df97a524e46107e3801",
           "kokoroSpeaker": 1
         },
         {
@@ -63888,8 +64153,9 @@
           "yue": "團隊睇完成份字條，我就會傳閱嗰份書面預測。",
           "audio": "assets/audio/words/circulate-verb-ex2.mp3",
           "audioSlow": "assets/audio/words/circulate-verb-ex2-slow.mp3",
-          "say": "I will circulate that written forecast once the team has read the full note pack.",
-          "audioTextSha256": "572c61621b1c6d8be4a49f01a33ad23595b305ef42724f98f1c396cffcfc68cb"
+          "say": "I will circulate that written forecast once the team has [[ɹˈɛd]] the full note pack.",
+          "audioTextSha256": "1c1b3945f2bbb5233521978860975dd963059c13ce85da8a95c393fb7f80bcbe",
+          "kokoroSpeaker": 1
         },
         {
           "en": "I will circulate the cost note once every manager is in the office.",
@@ -63906,7 +64172,9 @@
           "yue": "人人睇完張便條，你會唔會傳閱份預測呀？",
           "audio": "assets/audio/words/circulate-verb-md0.mp3",
           "audioSlow": "assets/audio/words/circulate-verb-md0-slow.mp3",
-          "audioTextSha256": "ce6cce919cb58425ef8ad7c27352597db5596e9f03fd9ea2abb34ee8353cdc11"
+          "audioTextSha256": "59f99c4595e20ad2cc63f7bd6b7ac6fe624a29cfe0cb58027cf0d37394801816",
+          "say": "Will you circulate the forecast after everyone has [[ɹˈɛd]] the note?",
+          "kokoroSpeaker": 1
         },
         {
           "en": "I will circulate it once the full pack is ready.",
@@ -63948,7 +64216,7 @@
       ],
       "example": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
       "exampleYue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
-      "say": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
+      "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] the note yet?",
       "variants": [],
       "note": "",
       "sources": [
@@ -63960,7 +64228,7 @@
       "senseMismatch": false,
       "cmuLemma": "stakeholder",
       "phrase": false,
-      "audioSha256": "166ad138c5db0f041298c1e4dc771cef9b00cccc5d17edf318c8097796597cf7",
+      "audioSha256": "63edd6791d24fb41eb6fda6d0cd062e9e22d13cf08edc15b837edbb1b3484215",
       "register": "場景",
       "usageNotes": "呢課用持份者。",
       "pitfallsYue": "",
@@ -63971,8 +64239,9 @@
           "yue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
           "audio": "assets/audio/words/stakeholder-noun.mp3",
           "audioSlow": "assets/audio/words/stakeholder-noun-slow.mp3",
-          "say": "Will you circulate the written forecast if each stakeholder has not read the note yet?",
-          "audioTextSha256": "537654e519d3720e20fa518bdaf32dc0b3b0c02c2b5f9d84cc1095100ff3d5c0"
+          "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] the note yet?",
+          "audioTextSha256": "2a34b855e433a508f993f74c5aad684e3ec60f19cb498df97a524e46107e3801",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Please keep this stakeholder with your documents.",
@@ -63997,7 +64266,9 @@
           "yue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
           "audio": "assets/audio/words/stakeholder-noun-md0.mp3",
           "audioSlow": "assets/audio/words/stakeholder-noun-md0-slow.mp3",
-          "audioTextSha256": "537654e519d3720e20fa518bdaf32dc0b3b0c02c2b5f9d84cc1095100ff3d5c0"
+          "audioTextSha256": "2a34b855e433a508f993f74c5aad684e3ec60f19cb498df97a524e46107e3801",
+          "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] the note yet?",
+          "kokoroSpeaker": 1
         },
         {
           "en": "Please keep this stakeholder with your documents.",
@@ -64006,7 +64277,8 @@
           "audioSlow": "assets/audio/words/stakeholder-noun-md1-slow.mp3",
           "audioTextSha256": "54e61429e387d7f34c7a69e3cba47b442cd344e9545e4565cd3050c5f251148d"
         }
-      ]
+      ],
+      "kokoroSpeaker": 1
     },
     {
       "id": "reimbursement-noun",

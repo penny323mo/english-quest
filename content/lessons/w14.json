@@ -51,7 +51,7 @@
       "glossYue": "如果每個持份者未睇過封電郵，你會唔會傳閱書面預測？",
       "audio": "assets/audio/lines/w14-l3.mp3",
       "audioSlow": "assets/audio/lines/w14-l3-slow.mp3",
-      "say": "Will you circulate the written forecast if each stakeholder has not read the email yet?",
+      "say": "Will you circulate the written forecast if each stakeholder has not [[ɹˈɛd]] [[ðˈi]] email yet?",
       "hideGloss": false,
       "kokoroSpeaker": 1
     },
@@ -63,8 +63,9 @@
       "glossYue": "團隊睇完封電郵，我就會傳閱嗰份書面預測。",
       "audio": "assets/audio/lines/w14-l4.mp3",
       "audioSlow": "assets/audio/lines/w14-l4-slow.mp3",
-      "say": "I will send that written forecast round once the team has read the full email.",
-      "hideGloss": true
+      "say": "I will send that written forecast round once the team has [[ɹˈɛd]] the full email.",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "w14-l5",
@@ -168,9 +169,9 @@
       ]
     },
     {
-      "pattern": "Will you ___ the written forecast if each stakeholder has not read the note yet?",
+      "pattern": "Will you ___ the written forecast if each stakeholder has not read the email yet?",
       "example": "Will you circulate the written forecast if each stakeholder has not read the email yet?",
-      "glossYue": "如果每個持份者未睇過張字條，你會唔會傳閱書面預測？",
+      "glossYue": "如果每個持份者未睇過封電郵，你會唔會傳閱書面預測？",
       "answer": "circulate",
       "choices": [
         "circulate",
