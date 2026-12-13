@@ -72,12 +72,13 @@
       "id": "w7-l5",
       "speaker": "ines",
       "speakerLabel": "Ines",
-      "text": "Mei can cover my shift at the shop this morning while I stay home.",
-      "glossYue": "今朝 Mei 可以喺舖頭頂我更，我留喺屋企。",
+      "text": "Amy can cover my shift at the shop this morning while I stay home.",
+      "glossYue": "今朝 Amy 可以喺舖頭頂我更，我留喺屋企。",
       "audio": "assets/audio/lines/w7-l5.mp3",
       "audioSlow": "assets/audio/lines/w7-l5-slow.mp3",
-      "say": "Mei can cover my shift at the shop this morning while I stay home.",
-      "hideGloss": true
+      "say": "Amy can cover my shift at the shop this morning while I stay home.",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "w7-l6",
@@ -136,11 +137,11 @@
       "explain": "doctor's note 係醫生紙。"
     },
     {
-      "prompt": "Mei can cover my shift at the shop this morning while I stay home. 呢句即係點？",
+      "prompt": "Amy can cover my shift at the shop this morning while I stay home. 呢句即係點？",
       "choices": [
         "星期一先有人頂更",
-        "Mei 今朝可以頂我更",
-        "我自己頂更，唔使 Mei"
+        "Amy 今朝可以頂我更",
+        "我自己頂更，唔使 Amy"
       ],
       "answer": 1,
       "explain": "cover my shift 係頂更。"
@@ -170,9 +171,9 @@
       ]
     },
     {
-      "pattern": "Mei can ___ at the shop this morning while I stay home.",
-      "example": "Mei can cover my shift at the shop this morning while I stay home.",
-      "glossYue": "Mei 可以頂我更。",
+      "pattern": "Amy can ___ at the shop this morning while I stay home.",
+      "example": "Amy can cover my shift at the shop this morning while I stay home.",
+      "glossYue": "Amy 可以頂我更。",
       "answer": "cover my shift",
       "choices": [
         "cover my shift",
@@ -183,32 +184,32 @@
   ],
   "shadow": {
     "lineId": "w7-l5",
-    "hint": "Mei can cover my shift at the shop this morning while I stay home."
+    "hint": "Amy can cover my shift at the shop this morning while I stay home."
   },
   "build": [
     {
       "type": "choice",
       "promptYue": "邊個可以頂你更？你點答？",
       "choices": [
-        "Mei can cover my shift at the shop this morning while I stay home.",
+        "Amy can cover my shift at the shop this morning while I stay home.",
         "Yes, I can bring the doctor's note that the clinic wrote for me this morning.",
         "I will be back on Monday after the doctor clears me to start work again."
       ],
       "answer": 0,
-      "explain": "講 Mei can cover。"
+      "explain": "講 Amy can cover。"
     },
     {
       "type": "order",
       "promptYue": "排好呢句。",
       "tokens": [
-        "Mei",
+        "Amy",
         "can",
         "cover",
         "my",
         "shift"
       ],
       "answer": [
-        "Mei",
+        "Amy",
         "can",
         "cover",
         "my",
@@ -218,7 +219,7 @@
   ],
   "roleplay": {
     "you": "ines",
-    "intro": "你打電話請病假。同 Reid 講醫生紙同邊個頂更。可以講：note、Mei。",
+    "intro": "你打電話請病假。同 Reid 講醫生紙同邊個頂更。可以講：note、Amy。",
     "turns": [
       {
         "partner": "Reid",
@@ -240,9 +241,9 @@
         "line": "Who can cover your shift this morning?",
         "audio": "assets/audio/lines/w7-l4.mp3",
         "audioSlow": "assets/audio/lines/w7-l4-slow.mp3",
-        "expect": "Mei can cover my shift at the shop this morning while I stay home.",
+        "expect": "Amy can cover my shift at the shop this morning while I stay home.",
         "keywords": [
-          "Mei",
+          "Amy",
           "shift"
         ],
         "modelAudio": "assets/audio/lines/w7-l5.mp3",
@@ -299,7 +300,7 @@
     },
     {
       "type": "meaning",
-      "prompt": "Ines講「Mei can cover my shift at the shop this morning while I stay home.」，cover my shift 係咩意思？",
+      "prompt": "Ines講「Amy can cover my shift at the shop this morning while I stay home.」，cover my shift 係咩意思？",
       "choices": [
         "星期一",
         "唔舒服",

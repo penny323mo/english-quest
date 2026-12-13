@@ -11,6 +11,40 @@ const audio = [...lines, ...lex.flatMap(i => [i, ...(i.examples || []), ...(i.mi
 const caption = row => row.text ?? row.en ?? row.example;
 const sha = data => createHash("sha256").update(data).digest("hex");
 
+test("W7 identifies the same colleague and shop in the recording and every exercise", () => {
+  const lesson = read("content/lessons/w7.json");
+  const item = lesson.dialogue.find(t => t.id === "w7-l5");
+  const turn = lesson.roleplay.turns.find(t => t.modelAudio === item.audio);
+  assert.match(item.text, /^Amy can cover my shift at the shop this morning/);
+  assert.equal(lines.find(t => t.id === item.id).text, item.text);
+  assert.equal(read("release-evidence/context-audio.json").pairs[item.audio]?.text, item.text);
+  assert.equal(lesson.shadow.hint, item.text);
+  assert.equal(turn.expect, item.text);
+  assert.deepEqual(turn.keywords, ["Amy", "shift"]);
+  assert.ok(lesson.chunks.some(t => t.example === item.text));
+  assert.ok(lesson.build.some(t => t.type === "order" && t.answer.join(" ") === "Amy can cover my shift"));
+  assert.doesNotMatch(JSON.stringify(lesson), /\bMei\b/);
+});
+
+test("D4 top-ups, paper bags and tax use checked recordings and connected answers", () => {
+  const { pairs } = read("release-evidence/context-audio.json");
+  const [top, data, bag, tax] = ["top-up-noun", "data-noun", "bag-noun", "tax-noun"].map(id => lex.find(c => c.id === id));
+  const gap = read("content/lessons/d4.json").chunks.find(c => c.answer === "enough");
+  assert.equal(gap.pattern.replace("___", gap.answer), top.example);
+  assert.equal(gap.example, top.example);
+  assert.match(top.example, /give me enough data/);
+  assert.match(data.examples[2].en, /videos.*mobile data/);
+  assert.match(top.miniDialogue[1].en, /counter/);
+  assert.match(bag.miniDialogue[1].en, /paper bag/i);
+  assert.match(tax.miniDialogue[0].en, /^Where/);
+  assert.match(tax.miniDialogue[1].en, /receipt/);
+  for (const card of [top, data, bag, tax]) {
+    for (const ref of [...card.examples, ...card.miniDialogue]) {
+      assert.equal(pairs[ref.audio]?.text, ref.en, ref.audio);
+    }
+  }
+});
+
 test("past participles of read never use the present-tense default, including retained material", () => {
   const past = audio.filter(row => /\bhas (?:not )?read\b/i.test(caption(row)));
   assert.ok(past.some(row => row.id === "w14-l3"));

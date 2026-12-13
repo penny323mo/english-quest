@@ -447,7 +447,7 @@ META = {
         "櫃檯", "Tax is included.",
         "稅可以包咗，或者另外計。要講明。",
         ["include-verb", "total-noun"],
-        "The total includes tax.", "總數包咗稅。",
+        "Is tax included in the total?", "總數包唔包稅？",
     ),
     "total-noun": _meta(
         "櫃檯", "The total is a good deal. It comes to…",
@@ -723,7 +723,7 @@ def add_items(add) -> None:
     add(
         "tax-noun", "tax", "noun", "added-levy", "T AE1 K S", ["tax"],
         "稅", "税", "seoi3", ["include tax", "the tax"],
-        "The tax is included.", "稅已經包咗。",
+        "The price already includes tax.", "呢個價錢已經包稅。",
     )
     add(
         "total-noun", "total", "noun", "full-sum", "T OW1 . T AH0 L", ["to", "tal"],

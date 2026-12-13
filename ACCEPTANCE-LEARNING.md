@@ -105,3 +105,9 @@
 
 - [address 解作地址](https://www.collinsdictionary.com/us/dictionary/english/address) 時兩個重音位置都可以。單字原速同慢速示範重讀第二節，詞卡主音標、分音節同提示要一致，另外保留第一節重讀嘅名詞讀法。
 - [jewellery / jewelry](https://dictionary.cambridge.org/pronunciation/english/jewelry) 嘅示範用兩音節。保留三音節變體，避免將合法讀法當錯。所有公開詞卡嘅學員提示都唔應該顯示合成語音用嘅控制字串。
+
+## 原句同兩個速度都要聽得清
+
+- W7 要聽清楚邊位同事今朝喺舖頭頂更。原句開頭 Mei can 同尾段 shop 容易聽成 make and 同 shark。改用 Amy，原速同慢速都要聽到 Amy can cover 同 at the shop。跟讀、選句、砌句、扮演同粵語解釋要一致。
+- D4 用增值補充數據、睇影片消耗數據做例句，data 唔可以漏咗第二節。填空要保留 enough。紙袋同稅款嘅問答要回應問題，留意 bag 同 tax 嘅尾音。
+- 原速、慢速各自重新解碼。修訂錄音要同教學稿逐詞對應，Whisper base.en 同 Parakeet 都要通過。保留原有數字及拼寫正規化，唔加辨識豁免。

@@ -752,7 +752,7 @@ test("rewritten scenes answer the question they were asked", () => {
   assert.match(gloss("J13"), /請將/);
   assert.match(gloss("J13"), /嗰封電郵/);
   assert.doesNotMatch(said("W7"), /rest tonight|next shift opens/i);
-  assert.match(said("W7"), /Mei can cover/);
+  assert.match(said("W7"), /Amy can cover my shift at the shop/);
   assert.match(said("W7"), /not feeling well/);
   assert.match(said("T10"), /baggage receipt/i);
   assert.doesNotMatch(said("T10"), /suitcase handle|evening truck|should/i);
