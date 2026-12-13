@@ -89,6 +89,19 @@ async function check(page, engine) {
   await button(stages,"打好基礎 5 / 5").click();
   await page.locator('a[data-lesson="F1"]').waitFor();
   assert.ok(!page.url().includes("/lesson"));
+  const basics = ["F1", "F2", "F3", "F4", "F5", "F6"];
+  for (const [id, prior, next] of [
+    ["F6", basics.slice(0, 5), "J1"],
+    ["R1", [...basics, "J1"], "J2"],
+    ["J13", ids.filter(key => key !== "J13" && key !== "R1"), "R1"],
+  ]) {
+    await finish(id, prior);
+    await badge.waitFor();
+    const link = page.locator(".onward");
+    assert.deepEqual(await link.evaluateAll(nodes => nodes.map(a => a.hash)), ["#/lesson/" + next], id);
+    await button(page, "下一課").click();
+    assert.equal(await page.getByRole("link", {name:"開始", exact:true}).getAttribute("href"), "#/lesson/" + next);
+  }
   await page.emulateMedia({reducedMotion:"reduce"});
   await page.setViewportSize({width:320,height:568});
   await finish("J13",ids.filter(id=>id!=="J13"));

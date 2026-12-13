@@ -201,13 +201,12 @@ export function goalNextId(goal: Goal, progress: Record<string, unknown>, starte
   return nextInGoalTrack(goal, progress, SHIPPED, startedId);
 }
 
-/** The 下一課 after a lesson: a goal learner goes on along their track (J1 → J2), others follow lesson.next. */
+/** Match 今日 after completion, even when the learner finished a track out of path order. */
 export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress: Record<string, unknown>, level?: string, scores?: readonly string[]): Lesson | undefined {
-  const starter = beginnerLesson(level, progress, scores);
-  if (starter && starter !== lesson.id) return lessonById[starter];
-  const inTrack = goal ? goalNextId(goal, progress) : null;
-  const id = inTrack && inTrack !== lesson.id ? inTrack : lesson.next;
-  return id ? lessonById[id] : undefined;
+  const recommended = beginnerLesson(level, progress, scores) ?? (goal ? todayLessonId(goal, progress) : null);
+  if (recommended && recommended !== lesson.id) return lessonById[recommended];
+  // While the lesson is still in progress, prefetch the next illustration.
+  return !progress[lesson.id] && lesson.next ? lessonById[lesson.next] : undefined;
 }
 
 // A can-do statement describes a target, even when a learner skips the quiz.

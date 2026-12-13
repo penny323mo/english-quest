@@ -96,6 +96,20 @@ test("foundation 今日 runs basics F1–F6 without J1 or R1, then follows the s
   assert.deepEqual(units[1].lessons.slice(0, 3).map((entry) => entry.id), ["J1", "R1", "F6"]);
 });
 
+test("all six tracks visit every lesson once, including unfinished lessons after the end of a track", () => {
+  for (const goal of GOALS) {
+    const progress = {};
+    for (let step = 0; step < SHIPPED.length; step++) {
+      const id = todayLesson(goal, progress, SHIPPED);
+      assert.ok(lessonOpen(id, goal, progress, SHIPPED), goal + " at " + step);
+      assert.ok(!progress[id], goal + " repeated " + id);
+      progress[id] = { at: "2026-01-01", xp: 15 };
+    }
+    assert.deepEqual(new Set(Object.keys(progress)), new Set(SHIPPED));
+    assert.equal(todayLesson(goal, progress, SHIPPED), null);
+  }
+});
+
 test("hidden lessons never open and are never 今日", () => {
   const all = done(SHIPPED);
   for (const goal of GOALS) {
