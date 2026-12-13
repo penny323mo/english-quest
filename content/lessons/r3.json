@@ -95,7 +95,8 @@
       "glossYue": "可唔可以再睇下醬汁，話我知有冇花生？",
       "audio": "assets/audio/lines/r3-l6.mp3",
       "audioSlow": "assets/audio/lines/r3-l6-slow.mp3",
-      "say": "Could you check the sauce, and tell me if it has peanuts?"
+      "say": "Could you check the sauce, and tell me if it has peanuts?",
+      "kokoroSpeaker": 1
     },
     {
       "id": "r3-l7",
@@ -106,7 +107,8 @@
       "audio": "assets/audio/lines/r3-l7.mp3",
       "audioSlow": "assets/audio/lines/r3-l7-slow.mp3",
       "say": "The sauce is spicy, and this dish is made without any peanuts.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r3-l8",
@@ -128,7 +130,8 @@
       "audio": "assets/audio/lines/r3-m2.mp3",
       "audioSlow": "assets/audio/lines/r3-m2-slow.mp3",
       "say": "Could I have it [[wɪθˈaʊt]] nuts, and with the sauce on the side?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     }
   ],
   "understand": [

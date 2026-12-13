@@ -38,7 +38,8 @@
       "glossYue": "你想喺餐牌點咩？",
       "audio": "assets/audio/lines/r2-l1.mp3",
       "audioSlow": "assets/audio/lines/r2-l1-slow.mp3",
-      "say": "What would you like to order from the menu, please?"
+      "say": "What would you like to order from the menu, please?",
+      "kokoroSpeaker": 0
     },
     {
       "id": "r2-l2",
@@ -48,7 +49,8 @@
       "glossYue": "我要雞，再加一份小沙律。",
       "audio": "assets/audio/lines/r2-l2.mp3",
       "audioSlow": "assets/audio/lines/r2-l2-slow.mp3",
-      "say": "I'd like the chicken, please, and a small salad with it too."
+      "say": "I'd like the chicken, please, and [[ə]] small salad with it too.",
+      "kokoroSpeaker": 1
     },
     {
       "id": "r2-l3",

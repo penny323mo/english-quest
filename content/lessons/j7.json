@@ -49,7 +49,8 @@
       "audio": "assets/audio/lines/j7-l6.mp3",
       "audioSlow": "assets/audio/lines/j7-l6-slow.mp3",
       "say": "Could I pay for this gift in cash instead?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "j7-m1",
@@ -60,7 +61,8 @@
       "audio": "assets/audio/lines/j7-m1.mp3",
       "audioSlow": "assets/audio/lines/j7-m1-slow.mp3",
       "say": "Yes, we accept cash as well as cards.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j7-l2",
@@ -82,7 +84,8 @@
       "audio": "assets/audio/lines/j7-m3.mp3",
       "audioSlow": "assets/audio/lines/j7-m3-slow.mp3",
       "say": "Could you sign here, please? The card needs your signature.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j7-l3",
@@ -93,7 +96,8 @@
       "audio": "assets/audio/lines/j7-l3.mp3",
       "audioSlow": "assets/audio/lines/j7-l3-slow.mp3",
       "say": "The payment is approved. Here is your receipt and the certificate.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j7-l4",

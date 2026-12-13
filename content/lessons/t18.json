@@ -66,8 +66,9 @@
       "glossYue": "唔使。嗰啲禮物唔使報關表。",
       "audio": "assets/audio/lines/t18-l2.mp3",
       "audioSlow": "assets/audio/lines/t18-l2-slow.mp3",
-      "say": "No. Those gifts don't need a customs form.",
-      "hideGloss": false
+      "say": "No. Those gifts don't need [[ɐ]] customs form.",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t18-l3",
@@ -78,7 +79,8 @@
       "audio": "assets/audio/lines/t18-l3.mp3",
       "audioSlow": "assets/audio/lines/t18-l3-slow.mp3",
       "say": "Should I open this bag now? Is the watch receipt enough?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t18-l4",
@@ -100,8 +102,9 @@
       "glossYue": "呢枝酒過咗限額。我應該畀幾多？",
       "audio": "assets/audio/lines/t18-l5.mp3",
       "audioSlow": "assets/audio/lines/t18-l5-slow.mp3",
-      "say": "This bottle of alcohol is over the allowance. What should I pay?",
-      "hideGloss": false
+      "say": "This bottle of alcohol is over [[ðˈi]] allowance. What should I pay?",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t18-l6",
@@ -136,7 +139,8 @@
       "audio": "assets/audio/lines/t18-l8.mp3",
       "audioSlow": "assets/audio/lines/t18-l8-slow.mp3",
       "say": "Yes. The duty is paid at this counter now, so keep the slip.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     }
   ],
   "roleplay": {

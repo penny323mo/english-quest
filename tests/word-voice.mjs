@@ -50,3 +50,10 @@ test("no word voice is fine-tuned from the research-only Lessac data", () => {
   assert.doesNotMatch(JSON.stringify(words.voice), lessac);
   assert.doesNotMatch(read(".github/workflows/audio-asr.yml"), /vits-piper-en_US-(lessac|libritts|amy|joe|sam|arctic|hfc)/);
 });
+
+test("the credits distinguish automatic screening from human listening", () => {
+  const page = read("web/src/pages.tsx");
+  assert.doesNotMatch(page, /讀句子就冇問題|其他聽錯嘅就唔播/);
+  assert.match(page, /人耳覆聽/);
+  assert.match(page, /自訂名/);
+});

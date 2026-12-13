@@ -107,7 +107,8 @@
       "audio": "assets/audio/lines/j6-l7.mp3",
       "audioSlow": "assets/audio/lines/j6-l7-slow.mp3",
       "say": "If you take both, the total is lower.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j6-l8",
@@ -118,7 +119,8 @@
       "audio": "assets/audio/lines/j6-l8.mp3",
       "audioSlow": "assets/audio/lines/j6-l8-slow.mp3",
       "say": "The price is worth it, because the finish lasts for years.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "j6-m1",
@@ -128,8 +130,9 @@
       "glossYue": "總數好抵，所以好多客人兩件一齊要。",
       "audio": "assets/audio/lines/j6-m1.mp3",
       "audioSlow": "assets/audio/lines/j6-m1-slow.mp3",
-      "say": "The total is a good deal, so many guests take both.",
-      "hideGloss": true
+      "say": "The total is [[ə]] good deal, so many guests take both.",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     }
   ],
   "understand": [

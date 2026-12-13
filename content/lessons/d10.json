@@ -74,7 +74,8 @@
       "audio": "assets/audio/lines/d10-l2.mp3",
       "audioSlow": "assets/audio/lines/d10-l2-slow.mp3",
       "say": "No problem. I'll wait at the pick-up point by the front door.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "d10-l3",
@@ -142,7 +143,8 @@
       "audio": "assets/audio/lines/d10-l8.mp3",
       "audioSlow": "assets/audio/lines/d10-l8-slow.mp3",
       "say": "Yes, card is fine. The receipt will be emailed after the ride.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     }
   ],
   "understand": [

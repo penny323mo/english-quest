@@ -88,3 +88,8 @@
 - 完成所有已開放課堂後，無論最後完成邊一課，都直接提供「去練習」，唔再顯示「下一課」。只完成一個階段要繼續提供下一步。
 - 結課後嘅能力描述要邀請學員自己試，尤其跳過聽力小測時，唔可以直接話學員已經識。橫直屏切換後須保持一個可捲動嘅結課畫面，最底嘅操作可按。
 - 核對 [冠詞 a](https://dictionary.cambridge.org/us/pronunciation/english/a)、[to](https://dictionary.cambridge.org/pronunciation/english/to)、[can](https://dictionary.cambridge.org/pronunciation/english/can) 嘅強弱讀。冠詞有強讀，呢張卡保留弱讀錄音。[wallet](https://dictionary.cambridge.org/pronunciation/english/wallet) 用同錄音一致嘅美式 /ɪ/，保留 CMUdict 另一個讀法。詞卡音標、分音節同易錯提示一齊核對。
+
+## 情境入面聽錯會改變意思嘅字
+
+- 價錢、時間、否定同點餐做獨立驗收。F3 問答要聽清楚 five dollars，W10 要分清 fifty dollars 同 amount。R8 嘅 hot 唔可以讀成 heart，T18 嘅 No 唔可以讀成 Now。
+- 對照實際教材同兩個速度嘅錄音。每次替換都要保留英文對白、角色、示範、課堂資料同發音設定嘅一致性。同音專名同英美拼法嘅辨識差異另列。

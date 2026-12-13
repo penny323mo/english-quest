@@ -34,7 +34,8 @@
       "audio": "assets/audio/lines/r8-l1.mp3",
       "audioSlow": "assets/audio/lines/r8-l1-slow.mp3",
       "say": "I would like to order one hot chicken takeaway for delivery to my office, please.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r8-l2",
@@ -45,7 +46,8 @@
       "audio": "assets/audio/lines/r8-l2.mp3",
       "audioSlow": "assets/audio/lines/r8-l2-slow.mp3",
       "say": "What is the full street address for this delivery?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r8-l3",
@@ -62,12 +64,13 @@
       "id": "r8-l4",
       "speaker": "lina",
       "speakerLabel": "Lina",
-      "text": "How long will the rider take to bring this hot delivery to my office?",
-      "glossYue": "騎手要幾耐先將呢份熱外賣送到我公司？",
+      "text": "How long will it take to deliver the chicken to my office?",
+      "glossYue": "要幾耐先可以將份雞餐送到我公司？",
       "audio": "assets/audio/lines/r8-l4.mp3",
       "audioSlow": "assets/audio/lines/r8-l4-slow.mp3",
-      "say": "How long will the rider take to bring this hot delivery to my office?",
-      "hideGloss": true
+      "say": "How long will it take to deliver the chicken to my office?",
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r8-l5",
@@ -78,7 +81,8 @@
       "audio": "assets/audio/lines/r8-l5.mp3",
       "audioSlow": "assets/audio/lines/r8-l5-slow.mp3",
       "say": "The rider will arrive in about twenty minutes with the hot chicken.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r8-l6",

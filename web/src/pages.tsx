@@ -664,17 +664,18 @@ export function Attributions() {
       <p>content/lexicon.json 係編纂作品，以 CC BY-SA 4.0 發佈，因為音標交叉核對用咗 Wiktionary（CC BY-SA）。粵語解釋係手寫，逐條睇過。</p>
       <p>CMUdict 0.7b，Carnegie Mellon University，BSD 式授權。美式音標由 ARPAbet 轉出，重音同音節有標。</p>
       <p>Wiktionary / Wikimedia，CC BY-SA。意見唔同嘅讀音寫喺 review/flags.json，有人為決定先至教。</p>
-      <p>Free Dictionary API 只用來交叉核對，唔係教學音源。</p>
+      <p>Free Dictionary API 同 Cambridge Dictionary 用嚟交叉核對讀音。課堂冇使用佢哋嘅錄音。</p>
       <p>ECDICT（MIT）同 CC-CEDICT（CC BY-SA 4.0）係中文對照參考，冇批量拷貝入卡。CC-Canto（CC BY-SA 3.0）用嚟核對粵拼開關；粵拼唔會教英文音。</p>
       <p>New General Service List 只係頻率參考，未整份複製入程式。</p>
       <h2>聲音</h2>
-      <p>五堂 B2 對話以 Kokoro v0.19（Apache-2.0）分配美式聲線，F1 辨音、F2 新同事介紹同 D4 電話卡示範亦使用呢個模型。一般例句同課堂嘅教學錄音用 Piper（MIT）en_US-ljspeech-medium。LJ Speech 屬公有領域。音素由 espeak-ng 產生，並強制 en-us，異讀詞再人手鎖定音素。慢速係合成時嘅長度比例 1.35，短句檔案時長未必剛好係 1.35 倍，但會慢過正常速度。冇用 Edge 或者 Azure。每日抽卡嘅單字 🔊 主要用 Kokoro，三個字用字典真人錄音（見下文）。</p>
-      <p>每日抽卡嘅合成單字 🔊 用 Kokoro v0.19（hexgrad，權重 Apache-2.0）嘅美式女聲 af；個別難字用同一模型嘅 af_bella、af_sarah 或 af_sky，經 sherpa-onnx 產生錄音；音素一樣由 espeak-ng（en-us）產生。Kokoro 模型卡寫明只用寬鬆授權或者冇版權嘅錄音訓練（包括公有領域錄音同大型供應商 TTS 生成嘅合成語音）。LJ Speech 把聲單獨讀一個字好多時讀錯（例如 good 讀成 bed），讀句子就冇問題，所以例句照用 LJ Speech。單字慢速可以由合格嘅正常錄音保持音高、將時長拉長至 1.2–1.35 倍製成，或者另行合成。正常同慢速都要通過 Whisper small.en 同 NVIDIA Parakeet 檢查；如果 Whisper 只係重複寫同一個正確字，就由 Parakeet 確認只讀咗一次。如果 Whisper 將 quote 寫成引號，亦要 Parakeet 清楚辨識為 quote。其他聽錯嘅就唔播。</p>
+      <p>課堂對白同例句用 Kokoro v0.19（hexgrad，權重 Apache-2.0）美式聲線，或者 Piper（MIT）en_US-ljspeech-medium。LJ Speech 屬公有領域。音素由 espeak-ng（en-us）產生，部分詞語按意思另設讀音。</p>
+      <p>合成單字主要用 Kokoro v0.19 嘅美式聲線 af、af_bella、af_sarah 同 af_sky，經 sherpa-onnx 產生。慢速錄音會另行合成，或者用保留音高嘅方法放慢原速錄音。</p>
+      <p>Whisper 同 Parakeet 用嚟核對錄音同文字。短音、同音字同連讀都可能令辨識出錯。重音、尾音同語氣仲要人耳覆聽，完成課堂亦唔代表英文發音已經達標。</p>
       <p>a（弱讀 /ə/）、fee 同 led 嘅單字錄音由 <a href="https://commons.wikimedia.org/wiki/User:Dvortygirl">Dvortygirl</a> 以美式英語錄製，來自 Wikimedia Commons：<a href="https://commons.wikimedia.org/wiki/File:En-us-a-unstressed.ogg">a 弱讀</a>、<a href="https://commons.wikimedia.org/wiki/File:En-us-fee.ogg">fee</a>、<a href="https://commons.wikimedia.org/wiki/File:En-us-led.ogg">led</a>。原錄音同本 app 嘅改編檔案均以 <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> 發佈。改動只有轉成 MP3、加前後靜音，以及慢速版保持音高、將語音時長拉長至 1.35 倍，冇剪走語音。呢三個字按字典標示嘅讀音核對來源，並檢查原檔同轉換結果；唔會將 ASR 聽錯計作辨識通過。</p>
-      <p>瀏覽器嘅 Web Speech 只係臨時跟讀，唔係標準音。</p>
+      <p>讀出自訂名時會用裝置嘅語音功能，讀法因裝置同名字而異。想跟住固定錄音練習，可以聽 Alex 嘅示範。</p>
       <h2>複習同畫面</h2>
       <p>排期用 ts-fsrs（MIT）。</p>
-      <p>畫面由 xAI Grok Imagine 生成，虛構人物 Mei、Tom、Ana、Kai。冇真實品牌標誌。色調係夜藍、金、湖綠、紙色。</p>
+      <p>課堂插畫由 xAI Grok Imagine 生成，虛構人物 Mei、Tom、Ana、Kai。冇真實品牌標誌。結課嘅海港、燈籠同小船用 SVG 繪製。</p>
       <p>每日抽卡嘅生字圖：線條圖示來自 Tabler Icons（MIT，版權 Paweł Kuna），部分圖示由本 app 自繪，同樣以 MIT 發佈。</p>
       <p className="fine">進度只放喺呢部機嘅 IndexedDB，冇帳號，冇分析。</p>
     </section>

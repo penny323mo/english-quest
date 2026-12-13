@@ -47,8 +47,9 @@
       "glossYue": "唔該，可唔可以畀我哋冇氣水同一張乾淨餐巾？",
       "audio": "assets/audio/lines/r4-l2.mp3",
       "audioSlow": "assets/audio/lines/r4-l2-slow.mp3",
-      "say": "Could we get still water and a clean napkin, please?",
-      "hideGloss": true
+      "say": "Could we get still water and [[ə]] clean napkin, please?",
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r4-l3",
@@ -59,7 +60,8 @@
       "audio": "assets/audio/lines/r4-l3.mp3",
       "audioSlow": "assets/audio/lines/r4-l3-slow.mp3",
       "say": "Here is the still water. The napkin is by your knife.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r4-l4",
@@ -70,7 +72,8 @@
       "audio": "assets/audio/lines/r4-l4.mp3",
       "audioSlow": "assets/audio/lines/r4-l4-slow.mp3",
       "say": "This fish is delicious. I would like more sparkling water.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "r4-l5",
@@ -81,7 +84,8 @@
       "audio": "assets/audio/lines/r4-l5.mp3",
       "audioSlow": "assets/audio/lines/r4-l5-slow.mp3",
       "say": "The sparkling water is coming.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r4-l6",
@@ -114,8 +118,9 @@
       "glossYue": "呢餐好味。遲啲可唔可以要杯咖啡？",
       "audio": "assets/audio/lines/r4-l8.mp3",
       "audioSlow": "assets/audio/lines/r4-l8-slow.mp3",
-      "say": "The meal was delicious. Could I have a coffee later?",
-      "hideGloss": false
+      "say": "The meal was delicious. Could I have [[ə]] coffee later?",
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     }
   ],
   "understand": [

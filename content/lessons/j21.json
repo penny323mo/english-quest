@@ -66,8 +66,9 @@
       "glossYue": "可以。我檢查完條彎咗嘅吊墜，就寫嗰份估價。",
       "audio": "assets/audio/lines/j21-l2.mp3",
       "audioSlow": "assets/audio/lines/j21-l2-slow.mp3",
-      "say": "Yes. I'll write the appraisal once I've checked the bent pendant.",
-      "hideGloss": false
+      "say": "Yes. I'll write [[ðˈi]] appraisal once I've checked the bent pendant.",
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "j21-l3",
@@ -89,7 +90,8 @@
       "audio": "assets/audio/lines/j21-l4.mp3",
       "audioSlow": "assets/audio/lines/j21-l4-slow.mp3",
       "say": "Yes. This photo shows the crack right beside the gold clasp.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     },
     {
       "id": "j21-l5",
@@ -135,7 +137,8 @@
       "audio": "assets/audio/lines/j21-l8.mp3",
       "audioSlow": "assets/audio/lines/j21-l8-slow.mp3",
       "say": "Yes. Friday is fine, and the pendant will be ready at four.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 1
     }
   ],
   "roleplay": {

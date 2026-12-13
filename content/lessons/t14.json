@@ -81,8 +81,9 @@
       "glossYue": "可唔可以幫我改簽上呢班機？我件寄艙行李會唔會轉運？",
       "audio": "assets/audio/lines/t14-l3.mp3",
       "audioSlow": "assets/audio/lines/t14-l3-slow.mp3",
-      "say": "Can you [[ɹiːbˈʊk]] me on it? And will my checked bag be transferred?",
-      "hideGloss": false
+      "say": "[[kən]] you [[ɹiːbˈʊk]] me on it? And will my checked bag be transferred?",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t14-l4",
@@ -93,7 +94,8 @@
       "audio": "assets/audio/lines/t14-l4.mp3",
       "audioSlow": "assets/audio/lines/t14-l4-slow.mp3",
       "say": "Yes, I've rebooked you. Your bag will go on the same flight.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     },
     {
       "id": "t14-l5",
@@ -139,7 +141,8 @@
       "audio": "assets/audio/lines/t14-l8.mp3",
       "audioSlow": "assets/audio/lines/t14-l8-slow.mp3",
       "say": "Gate twenty-two. Here's your new boarding pass.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 1
     }
   ],
   "understand": [
