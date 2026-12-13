@@ -1,0 +1,53 @@
+{
+  "models": [
+    "base.en",
+    "small.en",
+    "parakeet"
+  ],
+  "human_listened": false,
+  "prior_commit": "9cfb4f80f6c509acde254db7b5e367853e2f606e",
+  "samples": [
+    {
+      "file": "assets/audio/lines/f3-l2.mp3",
+      "caption": "This is ten dollars.",
+      "before": {
+        "sha256": "2cbaa9d07fa1c30013f682e95adeb480d5c026c8204cd534309f2dd57da2c743",
+        "transcripts": {
+          "base.en": "This is 10 Darlets.",
+          "small.en": "This is Ten Darlats.",
+          "parakeet": "This is ten darlants."
+        }
+      },
+      "after": {
+        "sha256": "9d3e44e56ead5caf61e1f94d4554589c87ecffc8294fc79481fe71a74cdfebb0",
+        "speaker": 5,
+        "transcripts": {
+          "base.en": "This is $10.",
+          "small.en": "This is ten dollars.",
+          "parakeet": "This is$10."
+        }
+      }
+    },
+    {
+      "file": "assets/audio/lines/f3-l2-slow.mp3",
+      "caption": "This is ten dollars.",
+      "before": {
+        "sha256": "fa5562d86cc5ede16bb1e6c816e5385c7c9b2bc36fa90ec85c2e72bc1165e078",
+        "transcripts": {
+          "base.en": "This is 10 dorilots.",
+          "small.en": "This is ten darlots.",
+          "parakeet": "This is ten darluts."
+        }
+      },
+      "after": {
+        "sha256": "93e22fdf3b3af5ced4c26430144660651e5b3c23d9b944e9668ac9aeba44c16d",
+        "speaker": 5,
+        "transcripts": {
+          "base.en": "This is $10.",
+          "small.en": "This is ten dollars.",
+          "parakeet": "This is ten dollars."
+        }
+      }
+    }
+  ]
+}

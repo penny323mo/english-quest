@@ -124,3 +124,25 @@ test("priority listening transcripts correspond to the distributed recordings an
     for (const model of evidence.models) assert.ok(sample.after.transcripts[model], sample.file);
   }
 });
+
+test("F3 and the studio share the two price recordings checked for ten dollars", () => {
+  const evidence = read("release-evidence/f3-price.json");
+  const lesson = read("content/lessons/f3.json");
+  const price = lines.find(line => line.id === "f3-l2");
+  const pair = read("content/listening-pairs.json").flatMap(p => p.clips).find(c => c.id === price.id);
+  const turn = lesson.roleplay.turns.find(t => t.modelAudio === price.audio);
+  assert.deepEqual(lesson.dialogue.find(l => l.id === price.id), price);
+  assert.equal(turn.expect, price.text);
+  assert.equal(pair.text, price.text);
+  assert.deepEqual([turn.modelAudio, turn.modelSlow], [pair.audio, pair.audioSlow]);
+  assert.deepEqual(evidence.samples.map(s => s.file), [price.audio, price.audioSlow]);
+  assert.deepEqual(evidence.models, ["base.en", "small.en", "parakeet"]);
+  for (const sample of evidence.samples) {
+    assert.equal(sha(fs.readFileSync(path.join(root, sample.file))), sample.after.sha256, sample.file);
+    assert.equal(sample.caption, price.text);
+    assert.equal(sample.after.speaker, price.kokoroSpeaker);
+    for (const model of evidence.models) {
+      assert.match(sample.after.transcripts[model], /^this is(?: ten dollars|\s*\$10)\.?$/i);
+    }
+  }
+});
