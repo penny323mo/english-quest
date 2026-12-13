@@ -25,16 +25,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_audio_asr as ca
 import render_audio as ra
+from render_audio import change_tempo
 from word_take_gate import judge_take
 
 SKIP = ra.ROOT / "content" / "word-audio-skip.json"
-
-
-def change_tempo(source: Path, target: Path, speed: float) -> None:
-    """Change duration without changing pitch; the existing silence padding stays."""
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
-                    "-af", f"atempo={speed}", "-ac", "1", "-ar", "22050",
-                    "-codec:a", "libmp3lame", "-qscale:a", "5", str(target)], check=True)
 
 
 def make_inspector(args):

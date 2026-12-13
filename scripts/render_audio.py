@@ -70,6 +70,15 @@ def text_hash(text: str) -> str:
 WORD_SAY = {
     "a-art": "[[ə]]",
     "of-prep": "[[ˈʌv]]",  # strong citation form; connected speech uses /əv/
+    # The word voice needs explicit US rhotic vowels, unlike the Piper prompts.
+    "to-prep": "[[tˈuː]]",
+    "perfect-adj": "[[pˈɜːɹfɪkt]]",
+    "certified-adj": "[[sˈɜːɹtəfˌaɪd]]",
+    "password-noun": "[[pˈæswˌɜːɹd]]",
+    "emergency-noun": "[[ɪmˈɜːɹdʒənsi]]",
+    "transfer-verb": "[[tɹænsfˈɜːɹ]]",
+    "transfer-verb-bag": "[[tɹænsfˈɜːɹ]]",
+    "your-det": "[[jˈʊɹ]]",
     # The sentence uses the weak form ("[[kən]] I have…"); a card says the word itself.
     "can-verb": "can",
     # Word-only Kokoro readings: retain US rhotic vowels and vowel length. The
@@ -366,6 +375,29 @@ def to_mp3(wav_path: Path, mp3_path: Path) -> None:
     )
 
 
+def change_tempo(source: Path, target: Path, speed: float) -> None:
+    """Change duration without changing pitch; the existing silence padding stays."""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
+                    "-af", f"atempo={speed}", "-ac", "1", "-ar", "22050",
+                    "-codec:a", "libmp3lame", "-qscale:a", "5", str(target)], check=True)
+
+
+# Slow synthesis shortened a few vowel nuclei and sometimes added a syllable.
+# Retain the selected normal pronunciation for each of these single words.
+WORD_STRETCH = {
+    "to-prep": 1.35,
+    "perfect-adj": 1.35,
+    "certified-adj": 1.35,
+    "password-noun": 1.3,
+    "emergency-noun": 1.35,
+    "transfer-verb": 1.35,
+    "transfer-verb-bag": 1.35,
+    "your-det": 1.35,
+    "know-verb": 1.35,
+    "meter-noun": 1.35,
+}
+
+
 def silence_edges(path: Path) -> tuple[float, float]:
     proc = subprocess.run(
         [
@@ -490,9 +522,14 @@ def main() -> None:
         if "kokoroSpeaker" in job:
             v, speaker = dialogue_voice, job["kokoroSpeaker"]
         synth(v, job["say"], wav, 1.0, speaker)
-        synth(v, job["say"], wav_s, 1.35, speaker)
         to_mp3(wav, ROOT / rel)
-        to_mp3(wav_s, ROOT / rel.replace(".mp3", "-slow.mp3"))
+        slow = ROOT / rel.replace(".mp3", "-slow.mp3")
+        factor = WORD_STRETCH.get(Path(rel).stem.removesuffix("-word")) if job["word"] else None
+        if factor:
+            change_tempo(ROOT / rel, slow, 1 / factor)
+        else:
+            synth(v, job["say"], wav_s, 1.35, speaker)
+            to_mp3(wav_s, slow)
         rendered[rel] = render_input_hash(job)
         if done % 20 == 0:
             print(f"  {done}/{len(todo)}")

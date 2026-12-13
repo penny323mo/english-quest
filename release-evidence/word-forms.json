@@ -1,0 +1,520 @@
+{
+ "model": {
+  "engine": "kokoro",
+  "model": "kokoro-en-v0_19",
+  "speaker": 0
+ },
+ "method": "Kokoro US. Pitch-preserving slow take from the selected normal. Parakeet and six Whisper small.en variants, original, gain 0.7 and 1.4, noise 3% and 5%, 40 ms leading silence. Machine checks only.",
+ "cards": {
+  "to-prep": {
+   "say": "[[tˈuː]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "to",
+     "to",
+     "2",
+     "to",
+     "to",
+     "to"
+    ],
+    "parakeet": "Two",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "d736d1735bffbe121001a05eb68291f95eb3fbc7ca1d77cc9e691a95e4ffb618",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "to",
+     "to",
+     "to",
+     "to",
+     "to",
+     "to"
+    ],
+    "parakeet": "Two",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "76432ea7ff5b3a9ebdcf09c739b0990bf9f3aa94c14bf34aacc5a612721c58c5",
+    "speaker": 0
+   }
+  },
+  "perfect-adj": {
+   "say": "[[pˈɜːɹfɪkt]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Perfect",
+     "Perfect",
+     "Perfect",
+     "Perfect",
+     "Perfect",
+     "Perfect"
+    ],
+    "parakeet": "Perfect.",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "11c4f862f75faaa2f74e969cc3420d6f678d7bca314ee79fe96962314dfc9905",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "perfect",
+     "Perfect",
+     "perfect",
+     "perfect",
+     "perfect",
+     "perfect"
+    ],
+    "parakeet": "Perfect.",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "27d7c77b3f4c9286b60948dd0d9d75fc54f034f3e4ba6eb8de56a91f8094e2d4",
+    "speaker": 0
+   }
+  },
+  "certified-adj": {
+   "say": "[[sˈɜːɹtəfˌaɪd]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "certified",
+     "certified",
+     "certified",
+     "certified",
+     "Certified",
+     "certified"
+    ],
+    "parakeet": "Certified",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "9cd53a6b12246dd5e550feb61228c45557bf7173d2d3acfa3b32ca4be43a7f3b",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "certified",
+     "certified",
+     "certified",
+     "certified",
+     "Certified",
+     "certified"
+    ],
+    "parakeet": "Certified",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "9199864842b32c5939d70bec84936dee7216016f02f8283c5fb5b7965a0520d5",
+    "speaker": 0
+   }
+  },
+  "password-noun": {
+   "say": "[[pˈæswˌɜːɹd]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "password",
+     "password",
+     "password",
+     "password",
+     "password",
+     "password"
+    ],
+    "parakeet": "Password",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "2d6d0604c3dc19f4a178e414fa2a8aa7f5e994ba9cb13b3280ec44d3a9a73bbd",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "password",
+     "password",
+     "password",
+     "password",
+     "password",
+     "password"
+    ],
+    "parakeet": "Password",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "sha256": "04770f34d057ec7613a46a696f6d3423c7b4c4a5989f7147a85943afc34af105",
+    "method": "atempo 1/1.3",
+    "speaker": 0
+   }
+  },
+  "emergency-noun": {
+   "say": "[[ɪmˈɜːɹdʒənsi]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Emergency.",
+     "Emergency.",
+     "Emergency",
+     "Emergency",
+     "Emergency",
+     "Emergency."
+    ],
+    "parakeet": "Emergency",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "8031ca629c167a90a14ab29a70a9a85e19ad8484946f50571fb7a0c9e2fe6127",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Emergency",
+     "Emergency",
+     "emergency",
+     "Emergency",
+     "emergency",
+     "Emergency"
+    ],
+    "parakeet": "Emergency",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "9312430a9aa63afe72ed9d000659dbdb991ea6cd29f909cc1a18d84780b93170",
+    "speaker": 0
+   }
+  },
+  "transfer-verb": {
+   "say": "[[tɹænsfˈɜːɹ]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer"
+    ],
+    "parakeet": "Transfer",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "087ff237aa7089b9a4895f8a1ab8f9ec7968caec545179ba69aa1f801bc05e3f",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer"
+    ],
+    "parakeet": "Transfer",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "ca5482ce52bf5ceef08b96d179270141c04d3bd78385e6e5ccc57d2f830d132b",
+    "speaker": 0
+   }
+  },
+  "transfer-verb-bag": {
+   "say": "[[tɹænsfˈɜːɹ]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer"
+    ],
+    "parakeet": "Transfer",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "087ff237aa7089b9a4895f8a1ab8f9ec7968caec545179ba69aa1f801bc05e3f",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer",
+     "transfer"
+    ],
+    "parakeet": "Transfer",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "ca5482ce52bf5ceef08b96d179270141c04d3bd78385e6e5ccc57d2f830d132b",
+    "speaker": 0
+   }
+  },
+  "your-det": {
+   "say": "[[jˈʊɹ]]",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "Your",
+     "Your",
+     "Your",
+     "Your",
+     "Your",
+     "Your"
+    ],
+    "parakeet": "Your",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "Kokoro",
+    "sha256": "50cd032fd6899445a183f000c2710c20708d1613645fb075f40c43dc4334a4f7",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "your",
+     "your",
+     "your",
+     "your",
+     "your",
+     "your"
+    ],
+    "parakeet": "Your",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "f7ff9ac71f2e4cb08928cf400c3d6438a3a9a8d9d5ca318c55fdc0597ca23b7e",
+    "speaker": 0
+   }
+  },
+  "know-verb": {
+   "say": "know",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "No!",
+     "No!",
+     "No!",
+     "No!",
+     "No!",
+     "No."
+    ],
+    "parakeet": "No.",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "selected normal (unchanged)",
+    "sha256": "d893a38b3fab011e4eae05677e756789c4a7d15baf7029ed1f74bdcb7cdce0e7",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "No.",
+     "No.",
+     "No.",
+     "No!",
+     "No.",
+     "No."
+    ],
+    "parakeet": "No.",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "4663aac20a78be2a7e1c529f6b5c964a31fa3fa910543ec42fa8025ec885425f",
+    "speaker": 0
+   }
+  },
+  "meter-noun": {
+   "say": "meter",
+   "normal": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "meter",
+     "meter",
+     "meter",
+     "meter",
+     "meter",
+     "meter"
+    ],
+    "parakeet": "Meter",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "selected normal (unchanged)",
+    "sha256": "e35d7c04928854c8e40b11d69b7467403aa2260682d78b90b70c61f6e282517e",
+    "speaker": 0
+   },
+   "slow": {
+    "accepted": true,
+    "verdict": "whisper",
+    "whisper": [
+     "meter",
+     "meter",
+     "meter",
+     "meter",
+     "meter",
+     "meter"
+    ],
+    "parakeet": "Meter",
+    "variants": [
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper",
+     "whisper"
+    ],
+    "method": "atempo 1/1.35",
+    "sha256": "c61924288dd8f6e1455139b6d891bdeb6f82f27e476734f356be27f879db784f",
+    "speaker": 0
+   }
+  }
+ }
+}

@@ -7107,6 +7107,31 @@
       "whisper",
       "whisper"
      ]
+    },
+    {
+     "speed": "slow",
+     "accepted": true,
+     "verdict": "whisper",
+     "whisper": [
+      "No.",
+      "No.",
+      "No.",
+      "No!",
+      "No.",
+      "No."
+     ],
+     "parakeet": "No.",
+     "variants": [
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper"
+     ],
+     "method": "atempo 1/1.35",
+     "sha256": "4663aac20a78be2a7e1c529f6b5c964a31fa3fa910543ec42fa8025ec885425f",
+     "speaker": 0
     }
    ],
    "accepted": true,
@@ -7135,17 +7160,17 @@
     "speaker": 0
    },
    "slow": {
-    "method": "existing",
-    "sha256": "a595c117056cd45c2fee3e5a086f42da366a7f2c7452d36c10897c2f2b61cd1b",
+    "method": "atempo 1/1.35",
+    "sha256": "4663aac20a78be2a7e1c529f6b5c964a31fa3fa910543ec42fa8025ec885425f",
     "accepted": true,
     "verdict": "whisper",
     "whisper": [
+     "No.",
+     "No.",
+     "No.",
      "No!",
-     "No!",
-     "No",
-     "No",
-     "No",
-     "No!"
+     "No.",
+     "No."
     ],
     "parakeet": "No.",
     "variants": [
@@ -18529,7 +18554,7 @@
   {
    "id": "your-det",
    "lemma": "your",
-   "say": "your",
+   "say": "[[jˈʊɹ]]",
    "attempts": [
     {
      "speed": "normal",
@@ -18598,21 +18623,71 @@
       "whisper",
       "whisper"
      ]
+    },
+    {
+     "speed": "normal",
+     "accepted": true,
+     "verdict": "whisper",
+     "whisper": [
+      "Your",
+      "Your",
+      "Your",
+      "Your",
+      "Your",
+      "Your"
+     ],
+     "parakeet": "Your",
+     "variants": [
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper"
+     ],
+     "method": "Kokoro",
+     "sha256": "50cd032fd6899445a183f000c2710c20708d1613645fb075f40c43dc4334a4f7",
+     "speaker": 0
+    },
+    {
+     "speed": "slow",
+     "accepted": true,
+     "verdict": "whisper",
+     "whisper": [
+      "your",
+      "your",
+      "your",
+      "your",
+      "your",
+      "your"
+     ],
+     "parakeet": "Your",
+     "variants": [
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper",
+      "whisper"
+     ],
+     "method": "atempo 1/1.35",
+     "sha256": "f7ff9ac71f2e4cb08928cf400c3d6438a3a9a8d9d5ca318c55fdc0597ca23b7e",
+     "speaker": 0
     }
    ],
    "accepted": true,
    "normal": {
-    "method": "Kokoro length_scale=1.0, ending='.'",
-    "sha256": "6cb46cc30620588032d2be6f3cdb4cabedc9a55a5b72d29a15e832777f7546a4",
+    "method": "Kokoro",
+    "sha256": "50cd032fd6899445a183f000c2710c20708d1613645fb075f40c43dc4334a4f7",
     "accepted": true,
     "verdict": "whisper",
     "whisper": [
-     "your",
-     "your",
-     "your",
      "Your",
      "Your",
-     "your"
+     "Your",
+     "Your",
+     "Your",
+     "Your"
     ],
     "parakeet": "Your",
     "variants": [
@@ -18626,17 +18701,17 @@
     "speaker": 0
    },
    "slow": {
-    "method": "existing",
-    "sha256": "4e631f07eee771e145a056a6684893c7c9bcc155291f0616500350cbc2079f30",
+    "method": "atempo 1/1.35",
+    "sha256": "f7ff9ac71f2e4cb08928cf400c3d6438a3a9a8d9d5ca318c55fdc0597ca23b7e",
     "accepted": true,
     "verdict": "whisper",
     "whisper": [
-     "Your",
-     "Your",
-     "Your",
-     "Your",
-     "Your",
-     "Your"
+     "your",
+     "your",
+     "your",
+     "your",
+     "your",
+     "your"
     ],
     "parakeet": "Your",
     "variants": [
