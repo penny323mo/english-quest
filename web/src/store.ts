@@ -6,7 +6,7 @@ import { makeNewCard, reviewStored } from "./fsrs";
 import { DAILY_XP, startDay, macauDate, addDays } from "./daily.mjs";
 import { createPersistence, exportJson, importJson, type LessonCursor, type Persisted, type SaveStatus } from "./persist.mjs";
 import { FALLBACK_LEARNER } from "./learner";
-import type { Goal, Level, Profile, TransferRating } from "./types";
+import type { Goal, Level, Profile, SoundCheck, TransferRating } from "./types";
 
 type Store = Persisted & {
   ready: boolean;
@@ -228,6 +228,14 @@ async function save(data: Persisted): Promise<{ ok: boolean; conflict?: boolean;
 // The subscriber records the promise synchronously with each state change. Import
 // waits for its own write, so its success message is safe to reload immediately.
 let latestSave: ReturnType<typeof save> = Promise.resolve({ ok: false });
+
+// Wait for this result's own transaction before making the result page reloadable.
+export async function recordSoundCheck(check: SoundCheck): Promise<boolean> {
+  const state = useStore.getState();
+  if (!state.writable || !state.profile) return false;
+  state.updateProfile({ soundCheck: check });
+  return (await latestSave).ok;
+}
 
 export const useStore = create<Store>((set) => ({
   ready: false,

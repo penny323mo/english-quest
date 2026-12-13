@@ -454,6 +454,23 @@ async function runBrowser(browserType) {
       await page.getByRole("navigation", { name: "主要" }).getByRole("link", { name: "練習" }).click();
       await page.getByRole("heading", { name: "本週情境挑戰" }).waitFor();
       log(browserName, "offline listening page, recording and return to course passed");
+
+      await page.getByRole("link", {name:/聽講練習室/}).click();
+      await page.getByRole("heading", {name:"聽講練習室"}).waitFor();
+      const ship = page.getByRole("group", {name:"ship", exact:true});
+      for (const slow of [false, true]) {
+        const before = await page.evaluate(() => window.__audioStats.playOk);
+        await ship.getByRole("button", {name:slow ? "慢速" : "原速", exact:true}).click();
+        await page.waitForFunction(n => window.__audioStats.playOk > n, before);
+        const url = await page.evaluate(() => window.__lastAudio);
+        assert.ok(url.endsWith("ship-noun-word" + (slow ? "-slow" : "") + ".mp3"), url);
+      }
+      await page.getByRole("button", {name:"收起原文試聽"}).click();
+      await page.getByRole("button", {name:"播放錄音", exact:true}).click();
+      await page.locator(".sound-options button:enabled").first().waitFor();
+      await page.getByRole("link", {name:"返練習"}).click();
+      await page.getByRole("heading", {name:"本週情境挑戰"}).waitFor();
+      log(browserName, "offline sound comparisons and hidden-text listening passed");
     }
     if (crashed) throw new Error(`${browserName} crashed`);
   } finally {

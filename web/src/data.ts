@@ -202,8 +202,8 @@ export function goalNextId(goal: Goal, progress: Record<string, unknown>, starte
 }
 
 /** The 下一課 after a lesson: a goal learner goes on along their track (J1 → J2), others follow lesson.next. */
-export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress: Record<string, unknown>, level?: string): Lesson | undefined {
-  const starter = beginnerLesson(level, progress);
+export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress: Record<string, unknown>, level?: string, scores?: readonly string[]): Lesson | undefined {
+  const starter = beginnerLesson(level, progress, scores);
   if (starter && starter !== lesson.id) return lessonById[starter];
   const inTrack = goal ? goalNextId(goal, progress) : null;
   const id = inTrack && inTrack !== lesson.id ? inTrack : lesson.next;

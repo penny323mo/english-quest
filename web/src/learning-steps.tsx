@@ -1,5 +1,5 @@
 import { createMic } from "./recorder.mjs";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { lessonById, lexById } from "./data";
 import { playAsset, playUrl, recorderMime, stopAudio } from "./media";
 import { useStore } from "./store";
@@ -101,9 +101,11 @@ export function PracticeAgain() {
   </section>;
 }
 
-function OralRecording() {
+export function OralRecording({ onBusy }: { onBusy?: (busy: boolean) => void } = {}) {
   const [state, setState] = useState("idle");
   const [take, setTake] = useState("");
+  const busy = state === "recording" || state === "pending";
+  useLayoutEffect(() => { onBusy?.(busy); }, [busy, onBusy]);
   const mic = useRef<ReturnType<typeof createMic>>();
   useEffect(() => {
     const recorder = createMic({
@@ -128,9 +130,9 @@ function OralRecording() {
         setState("pending");
         void mic.current?.start();
       }}>{state === "recording" ? "停止錄音" : state === "pending" ? "等緊咪高峰" : "錄低自己嘅回答"}</button>
-      {take && <button type="button" className="btn quiet" onClick={() => playUrl(take)}>重聽自己嘅回答</button>}
+      {take && <button type="button" disabled={busy} className="btn quiet" onClick={() => playUrl(take)}>重聽自己嘅回答</button>}
     </div>
-    {state === "failed" && <p role="status">開唔到咪高峰。可以直接講，再用下面嘅準則自評。</p>}
+    {state === "failed" && <p role="status">開唔到咪高峰。可以唔錄音，直接跟住講。</p>}
   </div>;
 }
 

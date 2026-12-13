@@ -2,6 +2,9 @@
 export type Goal = "foundation" | "daily" | "travel" | "restaurant" | "work" | "jewellery";
 export type Level = "new" | "some" | "work";
 
+export type SoundResult = "pass" | "miss" | "skip";
+export type SoundCheck = { date: string; scores: SoundResult[] };
+
 export type Profile = {
   name: string;
   goal: Goal;
@@ -9,6 +12,7 @@ export type Profile = {
   level: Level;
   jyutping: boolean;
   sound?: boolean;
+  soundCheck?: SoundCheck;
   retries?: import("./rounds.mjs").RetryQueue;
   missions?: Record<string, import("./rounds.mjs").MissionRecord>;
   starterScores?: Record<string, { listen: [number, number]; read: [number, number] }>;
@@ -178,7 +182,7 @@ export type Route =
   | { name: "path" }
   | { name: "onboarding" }
   | { name: "lesson"; id: string }
-  | { name: "review"; round?: string }
+  | { name: "review"; round?: string; pair?: string }
   | { name: "words" }
   | { name: "word"; id: string }
   | { name: "profile" }

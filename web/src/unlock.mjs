@@ -52,7 +52,8 @@ export function todayLesson(goal, progress, order, startedId = null) {
 
 // Recommend the foundation sequence without closing the learner's chosen track.
 // Once they finish a specialist lesson, respect that choice on subsequent visits.
-export function beginnerLesson(level, progress) {
+export function beginnerLesson(level, progress, scores) {
+  if (scores?.length === 3 && scores.every(score => score === "pass")) return null;
   if (level !== "new" || Object.keys(progress).some(id => !id.startsWith("F"))) return null;
   return ["F1", "F2", "F3"].find(id => !progress[id]) ?? null;
 }

@@ -7,6 +7,7 @@ import { useStore } from "./store";
 import { useMacauDate } from "./use-macau-date";
 import { retryKey, variantFor, weekStart, type RetryQueue } from "./rounds.mjs";
 import { seededOrder } from "./choice-order.js";
+import { CheckLink, SoundCheck } from "./SoundCheck";
 import { QuizStep } from "./Lesson";
 import { playSfx } from "./sfx";
 import "./practice.css";
@@ -73,7 +74,9 @@ export function PracticeHub({ dueWords }: { dueWords: number }) {
         </a>;
       })}
     </div>
-    <a className="retry-link" href="#/review/mistakes">
+    <a className="retry-link" href="#/review/studio"><strong>聽講練習室</strong><span>聽兩句，自己講 ›</span></a>
+    <CheckLink />
+    <a className="retry-link studio-entry" href="#/review/mistakes">
       <strong>錯題重練</strong>
       <span>{due ? "今日到期 " + due + " 題" : queue.length ? "預先練 " + queue.length + " 題" : "暫時冇錯題"} ›</span>
     </a>
@@ -223,5 +226,6 @@ export function RoundScreen({ id }: { id: string }) {
   const day = useMacauDate();
   const scene = scenes.find(s => s.id === id);
   useEffect(() => () => stopAudio(), [id, day]);
+  if (id === "check" || id === "result") return <SoundCheck key={id} showResult={id === "result"} />;
   return scene ? <Mission scene={scene} day={day} key={id+day} /> : <RetrySession day={day} key={day} />;
 }

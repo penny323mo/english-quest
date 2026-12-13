@@ -1,3 +1,4 @@
+import { CheckLink } from "./SoundCheck";
 import { beginnerLesson } from "./unlock.mjs";
 import { wordAudio } from "./word-audio";
 import { OfflinePack } from "./offline-pack";
@@ -110,7 +111,7 @@ export function PathHome() {
   const day = useMacauDate();
   const started = lessonCursor?.lessonId ?? null;
   const track = profile ? todayLessonId(profile.goal, progress, started) : null;
-  const recommended = beginnerLesson(profile?.level, progress) ?? track;
+  const recommended = beginnerLesson(profile?.level, progress, profile?.soundCheck?.scores) ?? track;
   const resumeLesson = lessonCursor ? lessonById[lessonCursor.lessonId] : undefined;
   const resumeOpen = Boolean(
     profile &&
@@ -190,6 +191,7 @@ export function PathHome() {
             <strong>去 {track} · {lessonById[track].titleYue} ›</strong>
           </a>
         )}
+        {!resumeOpen && <CheckLink />}
         <div className="path-actions">
           <a className={dailyDone ? "daily-entry done" : "daily-entry"} href="#/daily" onClick={() => playSfx("tap")}>
             <span className="daily-icon" aria-hidden="true"><Glyph kind={dailyDone ? "thanks" : "card"} /></span>

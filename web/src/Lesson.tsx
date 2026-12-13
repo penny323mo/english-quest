@@ -179,7 +179,7 @@ function Player({ lesson }: { lesson: Lesson }) {
     setGate("play");
   }
 
-  const nxtForHero = nextLessonAfter(lesson, heroProfile?.goal, heroProgress, heroProfile?.level);
+  const nxtForHero = nextLessonAfter(lesson, heroProfile?.goal, heroProgress, heroProfile?.level, heroProfile?.soundCheck?.scores);
   const heroPath = beat === 11 ? (nxtForHero?.hero || "") : lesson.hero;
   const heroKey = (heroPath.split("/").pop() || "").replace(".webp", "");
   const heroFocus = (heroStyle.focus as Record<string, string>)[heroKey] || "center 30%";
@@ -803,7 +803,7 @@ function Recap({ lesson, score, answered, onNext }: { lesson: Lesson; score: num
 function NextBeat({ lesson }: { lesson: Lesson }) {
   const profile = useStore((s) => s.profile);
   const progress = useStore((s) => s.progress);
-  const nxt = nextLessonAfter(lesson, profile?.goal, progress, profile?.level);
+  const nxt = nextLessonAfter(lesson, profile?.goal, progress, profile?.level, profile?.soundCheck?.scores);
   if (!nxt || !profile) {
     return (
       <>

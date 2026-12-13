@@ -150,7 +150,8 @@ test("the app routes 今日, the path and lesson gates through these rules", () 
   assert.match(pages, /todayLessonId\(profile\.goal, progress, started\)/);
   assert.doesNotMatch(pages, /SHIPPED\.find\(/);
   assert.match(lesson, /isLessonOpen\(lesson\.id, profile\.goal, progress, started\)/);
-  assert.match(lesson, /nextLessonAfter\(lesson, profile\?\.goal, progress, profile\?\.level\)/);
+  assert.match(pages, /beginnerLesson\(profile\?\.level, progress, profile\?\.soundCheck\?\.scores\)/);
+  assert.match(lesson, /nextLessonAfter\(lesson, profile\?\.goal, progress, profile\?\.level, profile\?\.soundCheck\?\.scores\)/);
 });
 
 test("beginner warm-ups respect an existing specialist choice", async () => {

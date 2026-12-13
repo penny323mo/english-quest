@@ -22,4 +22,4 @@ export function todayLesson(
   order: readonly string[],
   startedId?: string | null,
 ): string | null;
-export function beginnerLesson(level: string | undefined, progress: Progress): string | null;
+export function beginnerLesson(level: string | undefined, progress: Progress, scores?: readonly string[]): string | null;

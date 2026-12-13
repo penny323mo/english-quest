@@ -33,6 +33,10 @@ function bad(message) {
 // profile or overwrite the rest of the learner's progress during migration.
 function practiceRecords(profile) {
   const day = value => typeof value === "string" && value.length === 10 && validDate(value);
+  const check = profile.soundCheck;
+  const validCheck = day(check?.date) && Array.isArray(check.scores) && check.scores.length === 3
+    && check.scores.every(score => ["pass", "miss", "skip"].includes(score))
+    && check.scores.some(score => score !== "skip");
   const retries = {};
   for (const [key, row] of Object.entries(profile.retries ?? {})) {
     if (/^[FJRTDW]\d{1,2}\.\d{1,2}\.[0-9a-z]{1,7}$/.test(key) && day(row?.due) && [0, 1].includes(row.step)) {
@@ -50,6 +54,7 @@ function practiceRecords(profile) {
     missions[id] = clean;
   }
   return {
+    ...(validCheck ? { soundCheck: { date: check.date, scores: check.scores } } : {}),
     ...(Object.keys(retries).length ? { retries } : {}),
     ...(Object.keys(missions).length ? { missions } : {}),
   };

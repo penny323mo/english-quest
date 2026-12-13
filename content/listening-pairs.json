@@ -1,0 +1,177 @@
+[
+  {
+    "id": "vowel",
+    "name": "分辨元音",
+    "hero": "F1",
+    "title": "ship 同 sheep",
+    "hint": "兩個字都以 sh 開頭、p 收尾。讀 ship 嘅 /ɪ/ 時舌頭放鬆、位置稍低。讀 sheep 嘅 /i/ 時舌頭靠前抬高，嘴角微微向外。",
+    "clips": [
+      {
+        "id": "ship-noun",
+        "text": "ship",
+        "meaning": "船",
+        "ipa": "/ˈʃɪp/",
+        "audio": "assets/audio/words/ship-noun-word.mp3",
+        "audioSlow": "assets/audio/words/ship-noun-word-slow.mp3"
+      },
+      {
+        "id": "sheep-noun",
+        "text": "sheep",
+        "meaning": "羊",
+        "ipa": "/ˈʃip/",
+        "audio": "assets/audio/words/sheep-noun-word.mp3",
+        "audioSlow": "assets/audio/words/sheep-noun-word-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "greeting",
+    "name": "打招呼",
+    "hero": "F2",
+    "title": "問名定請人重複？",
+    "hint": "聽到 name，留意對方想知道邊個嘅名。聽到 again，對方想你再講一次。",
+    "clips": [
+      {
+        "id": "f2-new-name",
+        "text": "Hello, I'm Tom. What's your name?",
+        "meaning": "對方問你叫咩名",
+        "ipa": "",
+        "audio": "assets/audio/lines/f2-new-name.mp3",
+        "audioSlow": "assets/audio/lines/f2-new-name-slow.mp3"
+      },
+      {
+        "id": "f2-repeat",
+        "text": "Could you say that again, please?",
+        "meaning": "對方請你再講一次",
+        "ipa": "",
+        "audio": "assets/audio/lines/f2-repeat.mp3",
+        "audioSlow": "assets/audio/lines/f2-repeat-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "number",
+    "name": "時間同價錢",
+    "hero": "F3",
+    "title": "同一個 five，兩個意思",
+    "hint": "at five 講幾點見面。five dollars 講價錢。留意數字前後嘅詞。",
+    "clips": [
+      {
+        "id": "f3-l5",
+        "text": "Thank you so much. See you at five.",
+        "meaning": "約你五點見",
+        "ipa": "",
+        "audio": "assets/audio/lines/f3-l5.mp3",
+        "audioSlow": "assets/audio/lines/f3-l5-slow.mp3"
+      },
+      {
+        "id": "f3-l6",
+        "text": "Is it five dollars?",
+        "meaning": "問係咪五蚊",
+        "ipa": "",
+        "audio": "assets/audio/lines/f3-l6.mp3",
+        "audioSlow": "assets/audio/lines/f3-l6-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "seat",
+    "name": "分辨元音",
+    "hero": "R1",
+    "title": "sit 同 seat",
+    "hint": "sit 係叫人坐低，seat 係座位。試吓先讀 sit，再將舌頭向前抬高讀 seat，留意尾音 /t/。",
+    "clips": [
+      {
+        "id": "sit-verb",
+        "text": "sit",
+        "meaning": "坐低",
+        "ipa": "/ˈsɪt/",
+        "audio": "assets/audio/words/sit-verb-word.mp3",
+        "audioSlow": "assets/audio/words/sit-verb-word-slow.mp3"
+      },
+      {
+        "id": "seat-noun",
+        "text": "seat",
+        "meaning": "座位",
+        "ipa": "/ˈsit/",
+        "audio": "assets/audio/words/seat-noun-word.mp3",
+        "audioSlow": "assets/audio/words/seat-noun-word-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "beat",
+    "name": "分辨元音",
+    "hero": "F1",
+    "title": "bit 同 beat",
+    "hint": "兩個字都有 /b/ 同 /t/。bit 中間嘅 /ɪ/ 比較放鬆，beat 嘅 /i/ 舌位高啲。試吓只轉中間嘅音。",
+    "clips": [
+      {
+        "id": "bit-noun",
+        "text": "bit",
+        "meaning": "少少",
+        "ipa": "/ˈbɪt/",
+        "audio": "assets/audio/words/bit-noun-word.mp3",
+        "audioSlow": "assets/audio/words/bit-noun-word-slow.mp3"
+      },
+      {
+        "id": "beat-verb",
+        "text": "beat",
+        "meaning": "打拍子",
+        "ipa": "/ˈbit/",
+        "audio": "assets/audio/words/beat-verb-word.mp3",
+        "audioSlow": "assets/audio/words/beat-verb-word-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "meet",
+    "name": "打招呼",
+    "hero": "F2",
+    "title": "初次見面",
+    "hint": "Good morning 可以用嚟開始對話。聽到 too，留意對方係咪回應緊你嘅招呼。",
+    "clips": [
+      {
+        "id": "f2-l1",
+        "text": "Good morning. I'm Mei.",
+        "meaning": "講早晨，介紹自己",
+        "ipa": "",
+        "audio": "assets/audio/lines/f2-l1.mp3",
+        "audioSlow": "assets/audio/lines/f2-l1-slow.mp3"
+      },
+      {
+        "id": "f2-l4",
+        "text": "Nice to meet you, too. Thank you.",
+        "meaning": "回應「好高興認識你」同道謝",
+        "ipa": "",
+        "audio": "assets/audio/lines/f2-l4.mp3",
+        "audioSlow": "assets/audio/lines/f2-l4-slow.mp3"
+      }
+    ]
+  },
+  {
+    "id": "clock",
+    "name": "時間同價錢",
+    "hero": "F3",
+    "title": "幾點定幾多錢？",
+    "hint": "鐘點會用 o’clock，價錢可以用 dollars。試下先聽係邊一樣，再聽數字。",
+    "clips": [
+      {
+        "id": "f3-l4",
+        "text": "It's three o'clock.",
+        "meaning": "而家係三點",
+        "ipa": "",
+        "audio": "assets/audio/lines/f3-l4.mp3",
+        "audioSlow": "assets/audio/lines/f3-l4-slow.mp3"
+      },
+      {
+        "id": "f3-l2",
+        "text": "This is ten dollars.",
+        "meaning": "呢樣嘢十蚊",
+        "ipa": "",
+        "audio": "assets/audio/lines/f3-l2.mp3",
+        "audioSlow": "assets/audio/lines/f3-l2-slow.mp3"
+      }
+    ]
+  }
+]
