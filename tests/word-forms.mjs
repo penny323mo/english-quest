@@ -53,3 +53,18 @@ for key, row in json.load(open('release-evidence/word-forms.json'))['cards'].ite
             assert not compare_word(lex[key], transcript, alternates(lex[key], key, same)), (key, transcript)
 `]);
 });
+
+test("card notes distinguish weak forms from emphasis and match the wallet recording", () => {
+  const byId = Object.fromEntries(lex.map(row => [row.id, row]));
+  assert.equal(byId["a-art"].ipa, "/ə/");
+  assert.match(byId["a-art"].note, /強調.*eɪ/);
+  assert.doesNotMatch(byId["a-art"].note, /字母名先至/);
+  assert.ok(byId["a-art"].variants.some(v => v.includes("/eɪ/ strong")));
+  assert.match(byId["to-prep"].note, /tuː/);
+  assert.match(byId["can-verb"].note, /單獨.*kæn/);
+  const wallet = byId["wallet-noun"];
+  assert.equal(wallet.ipa, "/ˈwɑ.lɪt/");
+  assert.deepEqual(wallet.syllableIpa, ["ˈwɑ", "lɪt"]);
+  assert.equal(wallet.arpabet, "W AA1 L IH0 T");
+  assert.match(wallet.pitfallsYue, /ɪ/);
+});

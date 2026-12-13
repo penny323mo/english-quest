@@ -29,7 +29,7 @@
 .path-home .unit[open] summary::after { transform: rotate(225deg); }
 .path-home .today-line { position: relative; isolation: isolate; overflow: hidden; border: none; padding: 18px; background: #fff; border-radius: 24px; box-shadow: 0 5px 0 #c5dedc; }
 .path-home .today-scene { position: absolute; top: 0; right: 0; width: 49%; height: calc(100% - 60px); object-fit: cover; object-position: center 38%; z-index: -2; }
-.path-home .today-line::before { content:""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, white 46%, transparent 78%), linear-gradient(0deg, white 26%, transparent 56%); }
+.path-home .today-line::before { content:""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, white 58%, transparent 81%), linear-gradient(0deg, white 26%, transparent 56%); }
 .path-home .today-meta { justify-content: start; gap: 6px; flex-wrap: wrap; }
 .path-home .today-line h2, .path-home .today-line p { max-width: 63%; color: #173b4d; }
 .path-home .today-line p { font-size: .93rem; }

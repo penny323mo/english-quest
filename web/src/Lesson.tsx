@@ -8,7 +8,7 @@ import { StarterListening, TransferPractice } from "./learning-steps";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Mouth, mouthsFor } from "./components/Mouth";
 import { ArtImg, preloadArt, whenArtDecoded } from "./art";
-import { CAST_LABEL, asset, isLessonOpen, lessonById, lexById, lexicon, nextLessonAfter } from "./data";
+import { CAST_LABEL, SHIPPED, asset, isLessonOpen, practicePrompt, lessonById, lexById, lexicon, nextLessonAfter } from "./data";
 import heroStyle from "../../content/art-style-heroes.json";
 import heroLqip from "../../content/hero-lqip.json";
 import {
@@ -778,18 +778,20 @@ function Recap({ lesson, score, answered, repeat, onNext }: { lesson: Lesson; sc
   useEffect(() => {
     playSfx("complete");
   }, []);
+  const allDone = SHIPPED.every(id => progress[id]);
   const tally = quizRecapLine(score, lesson.quiz.length, answered);
   return (
     <>
       <Milestone id={lesson.id} repeat={repeat} />
-      {next && profile && !progress[next.id] && isLessonOpen(next.id, profile.goal, progress) &&
+      {allDone && <a className="btn block" href="#/review">去練習</a>}
+      {!allDone && next && profile && !progress[next.id] && isLessonOpen(next.id, profile.goal, progress) &&
         <a className="btn block onward" href={"#/lesson/" + next.id}>
           <img src={asset(next.hero)} alt="" width={50} height={50} />
           <span>直接開始 {next.id}<strong>{next.titleYue}</strong></span>
           <span aria-hidden="true">›</span>
         </a>}
       <p className="fine">今課練習目標</p>
-      <h2>{lesson.canDoYue}</h2>
+      <h2>{practicePrompt(lesson.canDoYue)}</h2>
       <p className="note">完成課堂流程唔代表口語同發音已達標。可以再唔睇提示講一次，確認自己熟唔熟。</p>
       <p className="lede">{tally}</p>
       <div className="pills recap-pills">
@@ -811,7 +813,7 @@ function Recap({ lesson, score, answered, repeat, onNext }: { lesson: Lesson; sc
         })}
       </div>
       <a className="btn ghost block" href={`#/vocab/lesson-${lesson.id}`}>溫習呢課生字</a>
-      <button className="btn block" type="button" onClick={onNext}>下一課</button>
+      {!allDone && <button className="btn block" type="button" onClick={onNext}>下一課</button>}
     </>
   );
 }
@@ -834,7 +836,7 @@ function NextBeat({ lesson }: { lesson: Lesson }) {
     <>
       <p className="who">下一課</p>
       <h2>{nxt.titleYue}</h2>
-      <p className="lede">{nxt.canDoYue}</p>
+      <p className="lede">{practicePrompt(nxt.canDoYue)}</p>
       {open ? (
         <a className="btn block" href={`#/lesson/${nxt.id}`}>開始</a>
       ) : (

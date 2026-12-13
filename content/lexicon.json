@@ -3785,9 +3785,9 @@
       "exampleYue": "一張兩位嘅檯。",
       "say": "[[ə]] table [[fɚ]] two.",
       "variants": [
-        "/eɪ/ letter name"
+        "/eɪ/ strong"
       ],
-      "note": "冠詞讀 /ə/。字母名先至係 /eɪ/。",
+      "note": "a table 入面嘅 a 通常弱讀 /ə/，呢張卡示範呢個讀法。強調「一個」時，冠詞亦可以讀 /eɪ/，同字母 A 同音。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -4009,10 +4009,10 @@
       "exampleYue": "我飛去香港。",
       "say": "I am flying to Hong Kong.",
       "variants": [
-        "/tu/ strong",
-        "/tɪ/ weak"
+        "/tuː/ strong",
+        "/tu/ weak"
       ],
-      "note": "例句同多數句子弱讀 /tə/。單獨強調先至係 /tu/。",
+      "note": "單獨讀 to 用 /tuː/。連住講 to Hong Kong，通常會輕輕讀成 /tə/。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -10905,7 +10905,7 @@
       "variants": [
         "/kæn/ stressed"
       ],
-      "note": "問句入面通常好輕 /kən/，冇重音。重讀先至係 /kæn/。呢張卡教弱讀，因為 Can I have 就係咁讀。",
+      "note": "單獨讀 can 或者強調「可以」時讀 /kæn/。講 Can I have… 時，can 通常弱讀 /kən/。",
       "sources": [
         "CMUdict 0.7b",
         "Wiktionary English (cross-check 2026-10-29)"
@@ -25057,17 +25057,17 @@
       "lemma": "wallet",
       "pos": "noun",
       "senseId": "money-case",
-      "ipa": "/ˈwɑ.lət/",
+      "ipa": "/ˈwɑ.lɪt/",
       "syllables": [
         "wal",
         "let"
       ],
       "syllableIpa": [
         "ˈwɑ",
-        "lət"
+        "lɪt"
       ],
       "stress": 1,
-      "arpabet": "W AA1 L AH0 T",
+      "arpabet": "W AA1 L IH0 T",
       "audio": "assets/audio/words/wallet-noun.mp3",
       "audioSlow": "assets/audio/words/wallet-noun-slow.mp3",
       "glossYue": "銀包",
@@ -25080,12 +25080,15 @@
       "example": "My wallet was in my bag.",
       "exampleYue": "銀包喺個袋度。",
       "say": "My wallet was in my bag.",
-      "variants": [],
+      "variants": [
+        "/ˈwɔ.lət/"
+      ],
       "note": "",
       "sources": [
-        "CMUdict 0.7b"
+        "CMUdict 0.7b",
+        "Cambridge Dictionary (US, 2026-12-13)"
       ],
-      "verified_at": "2026-10-30",
+      "verified_at": "2026-12-13",
       "status": "IPA_OK",
       "senseMismatch": false,
       "cmuLemma": "wallet",
@@ -25093,7 +25096,7 @@
       "audioSha256": "9fab8764cf8012a9d9732cd08adc3a1081c77420666259d173437b7dc6a9e697",
       "register": "求助",
       "usageNotes": "銀包。",
-      "pitfallsYue": "有 /l/。第二音係輕 /ə/。",
+      "pitfallsYue": "重音喺第一節。跟住錄音輕讀第二節 /lɪt/。有啲人會讀 /lət/。",
       "related": [
         "lost-adj",
         "passport-noun"

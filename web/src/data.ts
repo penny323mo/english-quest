@@ -210,6 +210,11 @@ export function nextLessonAfter(lesson: Lesson, goal: Goal | undefined, progress
   return id ? lessonById[id] : undefined;
 }
 
+// A can-do statement describes a target, even when a learner skips the quiz.
+export function practicePrompt(goal: string) {
+  return goal.replace(/^你識/, "試吓").replace(/仲識|亦識/g, "再");
+}
+
 export function go(hash: string) {
   const next = hash.startsWith("#") ? hash : `#${hash}`;
   if (location.hash !== next) location.hash = next;

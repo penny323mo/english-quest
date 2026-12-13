@@ -82,3 +82,9 @@
 - 另外核對同字異音同強弱讀。例如 read 嘅現在式同過去分詞、wind 嘅名詞同動詞、live 形容詞、close 形容詞、bass 魚名。核對句中冠詞、時間、價錢同尾音。原有未開放嘅課程保持隱藏。
 - 例句、對話、角色模範、填充題、翻譯同離線包必須指向同一版內容。檢查重播、變速同新舊課程包使用嘅聲音。任何實際改動都要重跑對應檢查。
 - 底部版本資料同更新按鈕保留獨立空間。Chrome 同 WebKit 要驗證圖示、分頁文字、完整點按範圍同每日任務冇被遮住。
+
+## 最後一課同自我檢查
+
+- 完成所有已開放課堂後，無論最後完成邊一課，都直接提供「去練習」，唔再顯示「下一課」。只完成一個階段要繼續提供下一步。
+- 結課後嘅能力描述要邀請學員自己試，尤其跳過聽力小測時，唔可以直接話學員已經識。橫直屏切換後須保持一個可捲動嘅結課畫面，最底嘅操作可按。
+- 核對 [冠詞 a](https://dictionary.cambridge.org/us/pronunciation/english/a)、[to](https://dictionary.cambridge.org/pronunciation/english/to)、[can](https://dictionary.cambridge.org/pronunciation/english/can) 嘅強弱讀。冠詞有強讀，呢張卡保留弱讀錄音。[wallet](https://dictionary.cambridge.org/pronunciation/english/wallet) 用同錄音一致嘅美式 /ɪ/，保留 CMUdict 另一個讀法。詞卡音標、分音節同易錯提示一齊核對。

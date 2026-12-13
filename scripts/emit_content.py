@@ -451,8 +451,8 @@ def build_items() -> None:
         "一個（子音前面，弱讀）", "一个", "jat1 go3", ["a table", "a seat"],
         "A table for two.", "一張兩位嘅檯。",
         piper="[[ə ˈteɪbəl fɚ ˈtu.]]",
-        variants=["/eɪ/ letter name"],
-        note="冠詞讀 /ə/。字母名先至係 /eɪ/。")
+        variants=["/eɪ/ strong"],
+        note="a table 入面嘅 a 通常弱讀 /ə/，呢張卡示範呢個讀法。強調「一個」時，冠詞亦可以讀 /eɪ/，同字母 A 同音。")
     add("a-letter", "a", "noun", "letter-name", "EY1", ["a"],
         "英文字母 A", "字母 A", "zi6 mou5", ["the letter a"],
         "The letter a says its name.", "字母 A 讀自己個名。",
@@ -465,8 +465,8 @@ def build_items() -> None:
     add("to-prep", "to", "prep", "toward", "T AH0", ["to"],
         "去；對", "到", "heoi3", ["to the gate", "nice to meet you"],
         "I am flying to Hong Kong.", "我飛去香港。",
-        variants=["/tu/ strong", "/tɪ/ weak"],
-        note="例句同多數句子弱讀 /tə/。單獨強調先至係 /tu/。")
+        variants=["/tuː/ strong", "/tu/ weak"],
+        note="單獨讀 to 用 /tuː/。連住講 to Hong Kong，通常會輕輕讀成 /tə/。")
     add("for-prep", "for", "prep", "intended-for", "F AO1 R", ["for"],
         "畀；為咗", "给；为了", "bei2", ["for you", "for two"],
         "Something for my wife.", "送畀我太太。",
@@ -816,7 +816,7 @@ def build_items() -> None:
         "Can I have some water, please?", "可唔可以畀我杯水？",
         variants=["/kæn/ stressed"],
         piper="[[kən]] I have some water, please.",
-        note="問句入面通常好輕 /kən/，冇重音。重讀先至係 /kæn/。呢張卡教弱讀，因為 Can I have 就係咁讀。")
+        note="單獨讀 can 或者強調「可以」時讀 /kæn/。講 Can I have… 時，can 通常弱讀 /kən/。")
     add("cant-verb", "can't", "verb", "modal-negative", "K AE1 N T", ["can't"],
         "唔可以", "不可以", "m4 ho2 ji5", ["I can't"],
         "I can't eat fish.", "我食唔到魚。",

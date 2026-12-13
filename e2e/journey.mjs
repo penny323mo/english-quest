@@ -46,6 +46,7 @@ async function check(page, engine) {
   assert.match(await badge.innerText(),/第一課完成/);
   assert.match(await badge.innerText(),/打好基礎.*1 \/ 5/);
   await button(page, "跳過動畫").click();
+  const firstGoal = await page.locator('.sheet > h2').first().innerText();
   await shot("first");
   const word = page.getByRole("button", { name:/^hello / });
   await word.click();
@@ -97,7 +98,23 @@ async function check(page, engine) {
   assert.equal(await badge.evaluate(e=>e.getAnimations({subtree:true}).length),0);
   await shot("final");
   await page.setViewportSize({width:844,height:390});
+  await page.waitForFunction(() => window.innerWidth === 844 && document.querySelector(".phone")?.clientHeight === 390);
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => done(true)))));
   await shot("landscape");
+  const practice = page.getByRole("link", { name:"去練習", exact:true });
+  assert.deepEqual({
+    invitation: firstGoal.startsWith("試吓聽出"),
+    next: await button(page, "下一課").count(),
+    practice: await practice.count(),
+    sheets: await page.locator(".sheet").count(),
+  }, { invitation:true, next:0, practice:1, sheets:1 });
+  await page.locator(".sheet").evaluate(e => e.scrollTop = e.scrollHeight);
+  await page.getByRole("link", {name:"溫習呢課生字"}).click();
+  await page.goBack();
+  await finish("F5",ids.filter(id=>id!=="F5"));
+  await page.getByText("91 課全部完成",{exact:true}).waitFor();
+  await practice.click();
+  await page.getByRole("heading", {name:"到期先再睇"}).waitFor();
   console.log(engine, "first lesson, direct continuation, chapter, final, reduced motion and 15 XP passed");
 }
 try {

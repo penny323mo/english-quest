@@ -18,6 +18,7 @@ import {
   lexById,
   lexicon,
   pathData,
+  practicePrompt,
   todayLessonId,
 } from "./data";
 import { BEAT_LABELS } from "./beats";
@@ -183,7 +184,7 @@ export function PathHome() {
               <span>{focus.cefr}</span>
             </div>
             <h2>{recommended === "F1" ? "ship 定 sheep？" : todayTitle}</h2>
-            <p>{recommended === "F1" ? "聽出「船」同「羊」嘅分別，再試講。" : focus.canDoYue}</p>
+            <p>{recommended === "F1" ? "聽出「船」同「羊」嘅分別，再試講。" : practicePrompt(focus.canDoYue)}</p>
             <a className="btn block" href={`#/lesson/${recommended}`} onClick={() => playSfx("tap")}>
               {recommended === "F1" ? "開始聽音" : "開始練習"}
             </a>
