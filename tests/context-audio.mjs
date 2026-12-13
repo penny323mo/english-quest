@@ -11,6 +11,21 @@ const audio = [...lines, ...lex.flatMap(i => [i, ...(i.examples || []), ...(i.mi
 const caption = row => row.text ?? row.en ?? row.example;
 const sha = data => createHash("sha256").update(data).digest("hex");
 
+test("shop and data remain clear outside the main lesson, with voiced verb endings", () => {
+  const { pairs } = read("release-evidence/context-audio.json");
+  const take = name => pairs["assets/audio/words/" + name + ".mp3"];
+  for (const key of ["after-prep-ex2", "never-adv-ex2"]) {
+    assert.match(take(key).text, /close the shop/);
+    assert.ok(take(key).say.includes("[[klˈoʊz]] the shop"));
+  }
+  for (const key of ["unlimited-adj-ex2", "unlimited-adj-md1"]) {
+    assert.match(take(key).text, /use data all month/);
+    assert.ok(take(key).say.includes("[[jˈuːz]] data"));
+  }
+  assert.match(take("cover-my-shift-phrase-ex2").text, /^Amy can cover my shift.*shop/);
+  assert.match(take("lustre-noun-ex3").text, /shop lights.*lustre/);
+});
+
 test("W7 identifies the same colleague and shop in the recording and every exercise", () => {
   const lesson = read("content/lessons/w7.json");
   const item = lesson.dialogue.find(t => t.id === "w7-l5");

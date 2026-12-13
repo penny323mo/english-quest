@@ -111,3 +111,8 @@
 - W7 要聽清楚邊位同事今朝喺舖頭頂更。原句開頭 Mei can 同尾段 shop 容易聽成 make and 同 shark。改用 Amy，原速同慢速都要聽到 Amy can cover 同 at the shop。跟讀、選句、砌句、扮演同粵語解釋要一致。
 - D4 用增值補充數據、睇影片消耗數據做例句，data 唔可以漏咗第二節。填空要保留 enough。紙袋同稅款嘅問答要回應問題，留意 bag 同 tax 嘅尾音。
 - 原速、慢速各自重新解碼。修訂錄音要同教學稿逐詞對應，Whisper base.en 同 Parakeet 都要通過。保留原有數字及拼寫正規化，唔加辨識豁免。
+
+## 同一個字喺其他例句點讀
+
+- 由 W7 嘅 shop 追查到 after、never、cover my shift 同 lustre 嘅例句。注意 shop 最後嘅 /p/，close the shop 入面嘅動詞 close 要用 /z/。頂更例句跟 W7 用 Amy。
+- D4 嘅 data 要連 unlimited 嘅例句同對答一齊驗。use data 嘅動詞 use 要用 /z/，保留 data 嘅兩個音節。原速同慢速都要比對原句。
