@@ -51,10 +51,45 @@ export async function checkCourse(page, origin, saved) {
     }
   }
   await importProgress(live.find(l => l.id === "F2"), 2);
-  await page.evaluate(() => Object.defineProperty(window, "speechSynthesis", {configurable:true,value:undefined}));
-  await page.locator(".hear-play").nth(1).click();
-  await page.getByText("裝置未能讀出你個名。錄音用 Alex 做示範，你可以用自己個名答。").waitFor();
-  assert.ok((await page.evaluate(() => window.__lastAudio)).endsWith("name-demo-greeting.mp3"));
+  const greeting = page.locator(".hear-play").nth(1);
+  const slow = page.getByRole("checkbox", {name:"慢速",exact:true});
+  const expected = `Good morning. My name is ${saved.profile.name}.`;
+  assert.equal(await greeting.locator(".line").textContent(), expected);
+  // Inspect the request sent to the device. Only the recorded fallback uses real audio here.
+  await page.evaluate(() => {
+    window.__nameCalls = [];
+    Object.defineProperty(window, "SpeechSynthesisUtterance", {
+      configurable:true, value:class { constructor(text) { this.text = text; } },
+    });
+    Object.defineProperty(window, "speechSynthesis", {
+      configurable:true, value:{
+        cancel() {},
+        getVoices() { return [{localService:true,lang:"en-US"}]; },
+        speak({text, lang, rate}) { window.__nameCalls.push({text, lang, rate}); },
+      },
+    });
+  });
+  for (const reduced of [false, true]) {
+    await slow.setChecked(reduced);
+    await greeting.click();
+  }
+  assert.deepEqual(await page.evaluate(() => window.__nameCalls), [
+    {text:expected, lang:"en-US", rate:0.92},
+    {text:expected, lang:"en-US", rate:0.72},
+  ]);
+  await page.evaluate(() => {
+    Object.defineProperty(window, "speechSynthesis", {configurable:true,value:undefined});
+  });
+  for (const reduced of [false, true]) {
+    await slow.setChecked(reduced);
+    const before = await page.evaluate(() => window.__audioStats.playOk);
+    await greeting.click();
+    await page.waitForFunction(n => window.__audioStats.playOk > n, before);
+    await page.getByText("裝置未能讀出你個名。錄音用 Alex 做示範，你可以用自己個名答。").waitFor();
+    const suffix = reduced ? "-slow.mp3" : ".mp3";
+    assert.ok((await page.evaluate(() => window.__lastAudio)).endsWith("name-demo-greeting" + suffix));
+  }
+  await page.reload(); // Restore native speech APIs before the next lesson.
   for (const lesson of live.filter(l => l.cefr === "B2")) {
     await importProgress(lesson, 7);
     assert.equal(await page.getByRole("button", {name:"聽模範",exact:true}).count(), 0);

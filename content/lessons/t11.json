@@ -61,7 +61,8 @@
       "audio": "assets/audio/lines/t11-l3.mp3",
       "audioSlow": "assets/audio/lines/t11-l3-slow.mp3",
       "say": "Which exit is closest when I arrive at Central, please?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t11-l4",
@@ -83,7 +84,8 @@
       "audio": "assets/audio/lines/t11-l5.mp3",
       "audioSlow": "assets/audio/lines/t11-l5-slow.mp3",
       "say": "I need to top up my Octopus card before I ride.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t11-l6",
@@ -116,7 +118,8 @@
       "audio": "assets/audio/lines/t11-l8.mp3",
       "audioSlow": "assets/audio/lines/t11-l8-slow.mp3",
       "say": "That ticket is twelve dollars, and you can pay at the machine.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     }
   ],
   "understand": [

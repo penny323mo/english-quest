@@ -39,7 +39,8 @@
       "audio": "assets/audio/lines/j6-l1.mp3",
       "audioSlow": "assets/audio/lines/j6-l1-slow.mp3",
       "say": "How much does this piece [[kˈɑst]]? Is that the final price?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j6-l2",
@@ -94,7 +95,8 @@
       "audio": "assets/audio/lines/j6-l6.mp3",
       "audioSlow": "assets/audio/lines/j6-l6-slow.mp3",
       "say": "This piece is more expensive because the centre stone is larger.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j6-l7",

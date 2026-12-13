@@ -69,7 +69,8 @@
       "audio": "assets/audio/lines/r2-l4.mp3",
       "audioSlow": "assets/audio/lines/r2-l4-slow.mp3",
       "say": "[[kən]] I have some water, please, and no ice in the glass?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     },
     {
       "id": "r2-l5",
@@ -80,7 +81,8 @@
       "audio": "assets/audio/lines/r2-l5.mp3",
       "audioSlow": "assets/audio/lines/r2-l5-slow.mp3",
       "say": "Anything else besides the water, or is that everything for you?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     }
   ],
   "understand": [

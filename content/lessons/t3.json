@@ -68,12 +68,13 @@
       "id": "t3-l4",
       "speaker": "tom",
       "speakerLabel": "Tom",
-      "text": "Could you tell me the wifi password, and how I join the network?",
-      "glossYue": "可唔可以話我知無線網絡密碼，同點樣連線？",
+      "text": "Could you tell me the wifi password and how to join the network?",
+      "glossYue": "可唔可以話我知無線網絡密碼，同埋點樣連線？",
       "audio": "assets/audio/lines/t3-l4.mp3",
       "audioSlow": "assets/audio/lines/t3-l4-slow.mp3",
-      "say": "Could you tell me the [[wˈaɪfˌaɪ]] [[pˈæswˌɜd]], and how I join the network?",
-      "hideGloss": false
+      "say": "Could you tell me the wifi password and how to join the network?",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "t3-l5",
@@ -258,7 +259,7 @@
         "line": "Your room is a double and faces the harbour.",
         "audio": "assets/audio/lines/t3-l3.mp3",
         "audioSlow": "assets/audio/lines/t3-l3-slow.mp3",
-        "expect": "Could you tell me the wifi password, and how I join the network?",
+        "expect": "Could you tell me the wifi password and how to join the network?",
         "keywords": [
           "wifi",
           "password"

@@ -61959,9 +61959,9 @@
         "plain lettering",
         "gold bracelet lettering"
       ],
-      "example": "Plain lettering will finish in time.",
-      "exampleYue": "普通刻字趕得切。",
-      "say": "Plain lettering will finish in time.",
+      "example": "We can finish the lettering by Friday.",
+      "exampleYue": "我哋最遲星期五可以刻好啲字。",
+      "say": "We can finish the lettering by Friday.",
       "variants": [],
       "note": "lettering 重音喺第一音節，有 /ɛ/。",
       "sources": [
@@ -61972,7 +61972,7 @@
       "senseMismatch": false,
       "cmuLemma": "lettering",
       "phrase": false,
-      "audioSha256": "35a99d15b946358a85f86581c4c21651b7542bbd71bef431b891888afa96294a",
+      "audioSha256": "97e137240499568d4e5719eac912cfa80d324b1cc67669ac7193f146d64273c2",
       "register": "日常",
       "usageNotes": "刻字，又叫字款。",
       "pitfallsYue": "",
@@ -61981,12 +61981,13 @@
       ],
       "examples": [
         {
-          "en": "Plain lettering will finish in time.",
-          "yue": "普通刻字趕得切。",
+          "en": "We can finish the lettering by Friday.",
+          "yue": "我哋最遲星期五可以刻好啲字。",
           "audio": "assets/audio/words/lettering-noun.mp3",
           "audioSlow": "assets/audio/words/lettering-noun-slow.mp3",
-          "say": "Plain lettering will finish in time.",
-          "audioTextSha256": "78ccf227701a9d5721e488719b772d358a328a83a0cf6fc04fcecd5f6ed579db"
+          "say": "We can finish the lettering by Friday.",
+          "audioTextSha256": "caa635572696ebff1d0a00de65382f39db446d66142b05967d1401773a64fdec",
+          "kokoroSpeaker": 1
         },
         {
           "en": "This gold bracelet needs plain lettering.",
@@ -62007,20 +62008,25 @@
       ],
       "miniDialogue": [
         {
-          "en": "Plain lettering will finish in time.",
-          "yue": "普通刻字趕得切。",
+          "en": "Can you finish the lettering by Friday?",
+          "yue": "你哋最遲星期五可唔可以刻好啲字？",
           "audio": "assets/audio/words/lettering-noun-md0.mp3",
           "audioSlow": "assets/audio/words/lettering-noun-md0-slow.mp3",
-          "audioTextSha256": "78ccf227701a9d5721e488719b772d358a328a83a0cf6fc04fcecd5f6ed579db"
+          "audioTextSha256": "03fa056eded41e5fd8f12ddf8deeb07ef68933621909ffbf9a3d82edfb040e0c",
+          "kokoroSpeaker": 5,
+          "say": "Can you finish the lettering by Friday?"
         },
         {
-          "en": "This gold bracelet needs plain lettering.",
-          "yue": "呢隻金手鈪要普通刻字。",
+          "en": "Yes, we can finish it by then.",
+          "yue": "可以，我哋到時就刻得好。",
           "audio": "assets/audio/words/lettering-noun-md1.mp3",
           "audioSlow": "assets/audio/words/lettering-noun-md1-slow.mp3",
-          "audioTextSha256": "eb0fa71db25f20d7720e7a4c2dc8b1c8f5ec455a5e86fd534f08a1d73d3edc52"
+          "audioTextSha256": "518c72da9954c781c17402d882db8497ff52e6b8ab0cedd33cb5b15186728b33",
+          "kokoroSpeaker": 1,
+          "say": "Yes, we can finish it by then."
         }
-      ]
+      ],
+      "kokoroSpeaker": 1
     },
     {
       "id": "proof-noun",

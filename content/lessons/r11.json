@@ -73,7 +73,8 @@
       "audio": "assets/audio/lines/r11-l2.mp3",
       "audioSlow": "assets/audio/lines/r11-l2-slow.mp3",
       "say": "Okay. Is egg a problem for you too?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r11-l3",
@@ -141,7 +142,8 @@
       "audio": "assets/audio/lines/r11-l8.mp3",
       "audioSlow": "assets/audio/lines/r11-l8-slow.mp3",
       "say": "I will. I'll put a note on your order now.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     }
   ],
   "understand": [

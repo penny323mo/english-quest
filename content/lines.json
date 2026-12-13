@@ -130,7 +130,8 @@
     "glossYue": "而家幾點，唔該？",
     "audio": "assets/audio/lines/f3-l3.mp3",
     "audioSlow": "assets/audio/lines/f3-l3-slow.mp3",
-    "say": "What time is it, please?"
+    "say": "What time is it, please?",
+    "kokoroSpeaker": 1
   },
   {
     "id": "f3-l4",
@@ -360,7 +361,8 @@
     "glossYue": "呢件金係正貨，內圈個印好清楚。",
     "audio": "assets/audio/lines/j4-l1.mp3",
     "audioSlow": "assets/audio/lines/j4-l1-slow.mp3",
-    "say": "This gold is [[əθˈɛntɪk]], and the stamp is clear on the inside."
+    "say": "This gold is [[əθˈɛntɪk]], and the stamp is clear on the inside.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j4-l2",
@@ -461,7 +463,8 @@
     "glossYue": "呢件幾多錢？係咪實價？",
     "audio": "assets/audio/lines/j6-l1.mp3",
     "audioSlow": "assets/audio/lines/j6-l1-slow.mp3",
-    "say": "How much does this piece [[kˈɑst]]? Is that the final price?"
+    "say": "How much does this piece [[kˈɑst]]? Is that the final price?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j6-l2",
@@ -552,17 +555,19 @@
     "glossYue": "我可以包裝禮盒，如果你想要，我加張卡。",
     "audio": "assets/audio/lines/j7-l5.mp3",
     "audioSlow": "assets/audio/lines/j7-l5-slow.mp3",
-    "say": "I can [[ɹˈæp]] the gift and add a card if you want one."
+    "say": "I can [[ɹˈæp]] the gift and add a card if you want one.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t1-l1",
     "speaker": "jo",
     "speakerLabel": "Jo",
     "text": "Good afternoon. Where are you flying today? May I see your passport?",
-    "glossYue": "你好。你今日飛去邊？可唔可以睇吓護照？",
+    "glossYue": "你好。你今日飛去邊？可唔可以畀我睇吓你本護照？",
     "audio": "assets/audio/lines/t1-l1.mp3",
     "audioSlow": "assets/audio/lines/t1-l1-slow.mp3",
-    "say": "Good afternoon. Where are you flying today? May I see your passport?"
+    "say": "Good afternoon. Where are you flying today? May I see your passport?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t1-l2",
@@ -572,7 +577,8 @@
     "glossYue": "我飛去香港。呢本係我嘅護照。",
     "audio": "assets/audio/lines/t1-l2.mp3",
     "audioSlow": "assets/audio/lines/t1-l2-slow.mp3",
-    "say": "I'm flying to Hong Kong. Here is my passport."
+    "say": "I'm flying to Hong Kong. Here is my passport.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t1-l3",
@@ -619,7 +625,7 @@
     "speaker": "ling",
     "speakerLabel": "{{learner}}",
     "text": "Here's my boarding pass and my passport.",
-    "glossYue": "登機證同護照喺度。",
+    "glossYue": "我嘅登機證同護照喺呢度。",
     "audio": "assets/audio/lines/t2-l2.mp3",
     "audioSlow": "assets/audio/lines/t2-l2-slow.mp3",
     "say": "Here's my boarding pass and my passport."
@@ -688,11 +694,12 @@
     "id": "t3-l4",
     "speaker": "tom",
     "speakerLabel": "Tom",
-    "text": "Could you tell me the wifi password, and how I join the network?",
-    "glossYue": "可唔可以話我知無線網絡密碼，同點樣連線？",
+    "text": "Could you tell me the wifi password and how to join the network?",
+    "glossYue": "可唔可以話我知無線網絡密碼，同埋點樣連線？",
     "audio": "assets/audio/lines/t3-l4.mp3",
     "audioSlow": "assets/audio/lines/t3-l4-slow.mp3",
-    "say": "Could you tell me the [[wˈaɪfˌaɪ]] [[pˈæswˌɜd]], and how I join the network?"
+    "say": "Could you tell me the wifi password and how to join the network?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t3-l5",
@@ -793,7 +800,8 @@
     "glossYue": "可唔可以畀我杯水，唔該，唔好加冰。",
     "audio": "assets/audio/lines/r2-l4.mp3",
     "audioSlow": "assets/audio/lines/r2-l4-slow.mp3",
-    "say": "[[kən]] I have some water, please, and no ice in the glass?"
+    "say": "[[kən]] I have some water, please, and no ice in the glass?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r2-l5",
@@ -803,7 +811,8 @@
     "glossYue": "除咗水之外仲要咩，定係就咁多？",
     "audio": "assets/audio/lines/r2-l5.mp3",
     "audioSlow": "assets/audio/lines/r2-l5-slow.mp3",
-    "say": "Anything else besides the water, or is that everything for you?"
+    "say": "Anything else besides the water, or is that everything for you?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r3-l1",
@@ -854,7 +863,8 @@
     "glossYue": "多謝你話我知，我會喺單上記低。",
     "audio": "assets/audio/lines/r3-l5.mp3",
     "audioSlow": "assets/audio/lines/r3-l5-slow.mp3",
-    "say": "Thanks, I'll mark that on your order."
+    "say": "Thanks, I'll mark that on your order.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "f1-m1",
@@ -1355,7 +1365,8 @@
     "glossYue": "呢件貴啲，因為中間粒石大啲。",
     "audio": "assets/audio/lines/j6-l6.mp3",
     "audioSlow": "assets/audio/lines/j6-l6-slow.mp3",
-    "say": "This piece is more expensive because the centre stone is larger."
+    "say": "This piece is more expensive because the centre stone is larger.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j6-l7",
@@ -1598,7 +1609,8 @@
     "glossYue": "多謝你嘅提議，但如果修理唔到，我仍然想退款。",
     "audio": "assets/audio/lines/j9-l6.mp3",
     "audioSlow": "assets/audio/lines/j9-l6-slow.mp3",
-    "say": "I appreciate the offer, but I want a refund if the repair cannot be done."
+    "say": "I appreciate the offer, but I want a refund if the repair cannot be done.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j9-l7",
@@ -1677,10 +1689,11 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "No dessert for me. Could we get the bill later?",
-    "glossYue": "我唔要甜品。可唔可以遲啲先要單？",
+    "glossYue": "我唔要甜品。我哋可唔可以遲啲先埋單？",
     "audio": "assets/audio/lines/r4-l6.mp3",
     "audioSlow": "assets/audio/lines/r4-l6-slow.mp3",
-    "say": "No dessert for me. Could we get the bill later?"
+    "say": "No dessert for me. Could we get the bill later?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r4-l7",
@@ -1717,7 +1730,7 @@
     "speaker": "ana",
     "speakerLabel": "Ana",
     "text": "We can split it into two checks, or you can pay together.",
-    "glossYue": "我哋可以分開兩張單，或者一齊畀。",
+    "glossYue": "我哋可以分開兩張單，或者你哋可以一齊畀錢。",
     "audio": "assets/audio/lines/r5-l2.mp3",
     "audioSlow": "assets/audio/lines/r5-l2-slow.mp3",
     "say": "We can split it into two checks, or you can pay together.",
@@ -1751,7 +1764,8 @@
     "glossYue": "服務真係好好，我會加貼士，零錢留低當貼士。",
     "audio": "assets/audio/lines/r5-l5.mp3",
     "audioSlow": "assets/audio/lines/r5-l5-slow.mp3",
-    "say": "The service was kind, so I will add a tip and you can keep the change."
+    "say": "The service was kind, so I will add a tip and you can keep the change.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r5-l6",
@@ -1830,10 +1844,11 @@
     "speaker": "nia",
     "speakerLabel": "Nia",
     "text": "I'll transfer you if the line is free, or note your callback number.",
-    "glossYue": "如果線路得閒我會轉駁，或者我記低覆電號碼。",
+    "glossYue": "如果條線冇人用，我會幫你轉駁，唔係嘅話就記低你嘅回電號碼。",
     "audio": "assets/audio/lines/w1-l5.mp3",
     "audioSlow": "assets/audio/lines/w1-l5-slow.mp3",
-    "say": "I'll transfer you if the line is free, or note your callback number."
+    "say": "I'll transfer you if the line is free, or note your callback number.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "w1-l6",
@@ -1854,7 +1869,8 @@
     "glossYue": "串法係 M E I。",
     "audio": "assets/audio/lines/w1-l7.mp3",
     "audioSlow": "assets/audio/lines/w1-l7-slow.mp3",
-    "say": "The spelling is M E I."
+    "say": "The spelling is M, E, I.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "w1-l8",
@@ -1974,7 +1990,8 @@
     "glossYue": "係。對耳環襯。你可以唔要。",
     "audio": "assets/audio/lines/j10-l3.mp3",
     "audioSlow": "assets/audio/lines/j10-l3-slow.mp3",
-    "say": "Yes. The earrings match. You don't have to take them."
+    "say": "Yes. The earrings match. You don't have to take them.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j10-l4",
@@ -2164,7 +2181,8 @@
     "glossYue": "好。我星期五有空，所以個期限得。",
     "audio": "assets/audio/lines/w2-l6.mp3",
     "audioSlow": "assets/audio/lines/w2-l6-slow.mp3",
-    "say": "Yes. I'm free on Friday, so that deadline works."
+    "say": "Yes. I'm free on Friday, so that deadline works.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w2-l7",
@@ -2257,7 +2275,8 @@
     "glossYue": "好。到議程下一項喇。",
     "audio": "assets/audio/lines/w3-l7.mp3",
     "audioSlow": "assets/audio/lines/w3-l7-slow.mp3",
-    "say": "Yes. Let's move on to the next item on the agenda."
+    "say": "Yes. Let's move on to the next item on the agenda.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w3-l8",
@@ -2378,7 +2397,8 @@
     "glossYue": "我可以凍結張卡，但要你嘅身份證明同一張表。",
     "audio": "assets/audio/lines/d2-l3.mp3",
     "audioSlow": "assets/audio/lines/d2-l3-slow.mp3",
-    "say": "I can block the card, but I need your ID and a form."
+    "say": "I can block the card, but I need your ID and a form.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d2-l4",
@@ -2588,7 +2608,8 @@
     "glossYue": "我交按金之前會小心睇份書面通知。",
     "audio": "assets/audio/lines/d3-l8.mp3",
     "audioSlow": "assets/audio/lines/d3-l8-slow.mp3",
-    "say": "I will read the written notice carefully before I pay the deposit."
+    "say": "I will read the written notice carefully before I pay the deposit.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j12-l1",
@@ -2628,7 +2649,8 @@
     "glossYue": "貨準備好就發短訊話我知。你哋幾點開門？",
     "audio": "assets/audio/lines/j12-l4.mp3",
     "audioSlow": "assets/audio/lines/j12-l4-slow.mp3",
-    "say": "Text me when it's ready. What are your opening hours?"
+    "say": "Text me when it's ready. What are your opening hours?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j12-l5",
@@ -2689,7 +2711,8 @@
     "glossYue": "我嚟觀光。我會喺市區酒店住五日。",
     "audio": "assets/audio/lines/t8-l2.mp3",
     "audioSlow": "assets/audio/lines/t8-l2-slow.mp3",
-    "say": "I'm here for tourism. I'll stay five days at a hotel in the city."
+    "say": "I'm here for tourism. I'll stay five days at a hotel in the city.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t8-l3",
@@ -2794,7 +2817,7 @@
     "glossYue": "我偏好低調。我會當呢件金飾係一項低調嘅投資。",
     "audio": "assets/audio/lines/j11-l4.mp3",
     "audioSlow": "assets/audio/lines/j11-l4-slow.mp3",
-    "say": "I prefer it understated. I'd keep this gold piece as a quiet investment.",
+    "say": "I prefer [[ˈɪt]] understated. I'd keep this gold piece as a quiet investment.",
     "kokoroSpeaker": 2
   },
   {
@@ -2922,7 +2945,8 @@
     "glossYue": "好。我而家開門，我哋入面一齊開始開會。",
     "audio": "assets/audio/lines/w4-l8.mp3",
     "audioSlow": "assets/audio/lines/w4-l8-slow.mp3",
-    "say": "Yes. I'll open the door and we can begin the meeting."
+    "say": "Yes. I'll open the door and we can begin the meeting.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r6-l1",
@@ -2932,7 +2956,8 @@
     "glossYue": "你好。訂 Mei 個名，唔該。今晚仲有冇靠窗位？",
     "audio": "assets/audio/lines/r6-l1.mp3",
     "audioSlow": "assets/audio/lines/r6-l1-slow.mp3",
-    "say": "Good evening. A table for Mei, please. Is a window seat free tonight?"
+    "say": "Good evening. A table for Mei, please. Is a window seat free tonight?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r6-l2",
@@ -3244,7 +3269,8 @@
     "glossYue": "可以。你隨時都可以增值少少。",
     "audio": "assets/audio/lines/d4-l6.mp3",
     "audioSlow": "assets/audio/lines/d4-l6-slow.mp3",
-    "say": "Yes. You can buy a small top-up at any time."
+    "say": "Yes. You can buy a small top-up at any time.",
+    "kokoroSpeaker": 1
   },
   {
     "id": "d4-l7",
@@ -3284,7 +3310,8 @@
     "glossYue": "請填報關表，同埋申報每件物品。",
     "audio": "assets/audio/lines/d5-l2.mp3",
     "audioSlow": "assets/audio/lines/d5-l2-slow.mp3",
-    "say": "Please fill in the customs form and declare every item."
+    "say": "Please fill in the customs form and declare every item.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d5-l3",
@@ -3314,7 +3341,8 @@
     "glossYue": "呢個包裹易碎，所以請喺盒上註明。",
     "audio": "assets/audio/lines/d5-l5.mp3",
     "audioSlow": "assets/audio/lines/d5-l5-slow.mp3",
-    "say": "This parcel is fragile, so please mark the box."
+    "say": "This parcel is fragile, so please mark the box.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d5-l6",
@@ -3341,10 +3369,11 @@
     "speaker": "cole",
     "speakerLabel": "Cole",
     "text": "Your tracking number is on the receipt. Please add one postage stamp.",
-    "glossYue": "追蹤號碼喺收據上面。請貼一張郵票。",
+    "glossYue": "你嘅追蹤號碼喺收據上面。請貼一張郵票。",
     "audio": "assets/audio/lines/d5-l8.mp3",
     "audioSlow": "assets/audio/lines/d5-l8-slow.mp3",
-    "say": "Your tracking number is on the receipt. Please add one postage stamp."
+    "say": "Your tracking number is on the receipt. Please add one postage stamp.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "f5-m3",
@@ -3414,7 +3443,8 @@
     "glossYue": "如果呢個啱你，經理可以換一碟新鮮熱嘅。",
     "audio": "assets/audio/lines/r7-l4.mp3",
     "audioSlow": "assets/audio/lines/r7-l4-slow.mp3",
-    "say": "The manager can replace the dish with a fresh hot plate if that suits you."
+    "say": "The manager can replace the dish with a fresh hot plate if that suits you.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r7-l5",
@@ -3692,7 +3722,8 @@
     "glossYue": "呢粒藥使唔使飯後食？",
     "audio": "assets/audio/lines/d6-l6.mp3",
     "audioSlow": "assets/audio/lines/d6-l6-slow.mp3",
-    "say": "Should I take this tablet after meals?"
+    "say": "Should I take this tablet after meals?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d6-l7",
@@ -4092,7 +4123,8 @@
     "glossYue": "我喺行李領取處搵唔到我件行李。",
     "audio": "assets/audio/lines/t10-l1.mp3",
     "audioSlow": "assets/audio/lines/t10-l1-slow.mp3",
-    "say": "My luggage is missing at baggage claim."
+    "say": "My luggage is missing at baggage claim.",
+    "kokoroSpeaker": 6
   },
   {
     "id": "t10-l2",
@@ -4123,7 +4155,8 @@
     "glossYue": "行李收據上面嘅行李牌號碼係幾多，我可以幫你搵個袋？",
     "audio": "assets/audio/lines/t10-l4.mp3",
     "audioSlow": "assets/audio/lines/t10-l4-slow.mp3",
-    "say": "What tag number is on your baggage receipt, so I can search for the bag?"
+    "say": "What tag number is on your baggage receipt, so I can search for the bag?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t10-l5",
@@ -4160,7 +4193,7 @@
     "speaker": "opal",
     "speakerLabel": "Opal",
     "text": "We can deliver it to your hotel room once we find it.",
-    "glossYue": "搵到之後可以直接送到你酒店房間。",
+    "glossYue": "我哋搵到你嘅行李之後，就可以送去你間酒店房。",
     "audio": "assets/audio/lines/t10-l8.mp3",
     "audioSlow": "assets/audio/lines/t10-l8-slow.mp3",
     "say": "We can deliver it to your hotel room once we find it."
@@ -4251,7 +4284,7 @@
     "speaker": "sora",
     "speakerLabel": "Sora",
     "text": "Our design work is on track, so the meeting can stay short.",
-    "glossYue": "設計工作跟得上進度，所以個會可以短啲。",
+    "glossYue": "我哋嘅設計工作進度正常，所以今次可以開個短會。",
     "audio": "assets/audio/lines/w8-l1.mp3",
     "audioSlow": "assets/audio/lines/w8-l1-slow.mp3",
     "say": "Our design work is on track, so the meeting can stay short."
@@ -4375,7 +4408,8 @@
     "glossYue": "戒指要幾耐，你要落幾多訂金先開工？",
     "audio": "assets/audio/lines/j14-l5.mp3",
     "audioSlow": "assets/audio/lines/j14-l5-slow.mp3",
-    "say": "How long will the ring take, and what deposit do you need to start this work?"
+    "say": "How long will the ring take, and what deposit do you need to start this work?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j14-l6",
@@ -4385,7 +4419,8 @@
     "glossYue": "戒指要四個星期，你確認之後，訂金係預算一半。",
     "audio": "assets/audio/lines/j14-l6.mp3",
     "audioSlow": "assets/audio/lines/j14-l6-slow.mp3",
-    "say": "The ring takes four weeks, and the deposit is half the budget once you confirm."
+    "say": "The ring takes four weeks, and the deposit is half the budget once you confirm.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j14-l7",
@@ -4446,7 +4481,8 @@
     "glossYue": "凍拿鐵加燕麥奶，好唔好？",
     "audio": "assets/audio/lines/r10-l4.mp3",
     "audioSlow": "assets/audio/lines/r10-l4-slow.mp3",
-    "say": "Would you like oat milk in the iced latte?"
+    "say": "Would you like oat milk in the iced latte?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r10-l5",
@@ -4466,7 +4502,8 @@
     "glossYue": "呢杯堂食定拎走？",
     "audio": "assets/audio/lines/r10-l6.mp3",
     "audioSlow": "assets/audio/lines/r10-l6-slow.mp3",
-    "say": "Would you like this cup for here, or to go?"
+    "say": "Would you like this cup for here, or to go?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r10-l7",
@@ -4516,7 +4553,8 @@
     "glossYue": "我去到中環，邊個出口最近？",
     "audio": "assets/audio/lines/t11-l3.mp3",
     "audioSlow": "assets/audio/lines/t11-l3-slow.mp3",
-    "say": "Which exit is closest when I arrive at Central, please?"
+    "say": "Which exit is closest when I arrive at Central, please?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t11-l4",
@@ -4536,7 +4574,8 @@
     "glossYue": "上車之前我要增值八達通。",
     "audio": "assets/audio/lines/t11-l5.mp3",
     "audioSlow": "assets/audio/lines/t11-l5-slow.mp3",
-    "say": "I need to top up my Octopus card before I ride."
+    "say": "I need to top up my Octopus card before I ride.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t11-l6",
@@ -4566,7 +4605,8 @@
     "glossYue": "呢張票十二蚊，你可以喺嗰部機畀錢。",
     "audio": "assets/audio/lines/t11-l8.mp3",
     "audioSlow": "assets/audio/lines/t11-l8-slow.mp3",
-    "say": "That ticket is twelve dollars, and you can pay at the machine."
+    "say": "That ticket is twelve dollars, and you can pay at the machine.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d8-l1",
@@ -4626,7 +4666,8 @@
     "glossYue": "你聽日六點之後外出，可唔可以入單位？",
     "audio": "assets/audio/lines/d8-l6.mp3",
     "audioSlow": "assets/audio/lines/d8-l6-slow.mp3",
-    "say": "Can someone get into the flat while you're out after six tomorrow?"
+    "say": "Can someone get into the flat while you're out after six tomorrow?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d8-l7",
@@ -4909,7 +4950,8 @@
     "glossYue": "好。蛋對你嚟講有冇問題？",
     "audio": "assets/audio/lines/r11-l2.mp3",
     "audioSlow": "assets/audio/lines/r11-l2-slow.mp3",
-    "say": "Okay. Is egg a problem for you too?"
+    "say": "Okay. Is egg a problem for you too?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r11-l3",
@@ -4971,7 +5013,8 @@
     "glossYue": "我會。我而家喺你張單上面寫低。",
     "audio": "assets/audio/lines/r11-l8.mp3",
     "audioSlow": "assets/audio/lines/r11-l8-slow.mp3",
-    "say": "I will. I'll put a note on your order now."
+    "say": "I will. I'll put a note on your order now.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "w9-l1",
@@ -4981,7 +5024,8 @@
     "glossYue": "你好 Nina。我下星期想放年假，星期一到星期五。",
     "audio": "assets/audio/lines/w9-l1.mp3",
     "audioSlow": "assets/audio/lines/w9-l1-slow.mp3",
-    "say": "Hi Nina. I'd like to take annual leave next week, Monday to Friday."
+    "say": "Hi Nina. I'd like to take annual leave next week, Monday to Friday.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w9-l2",
@@ -5041,7 +5085,8 @@
     "glossYue": "總共九日，今次之後剩五日。",
     "audio": "assets/audio/lines/w9-l7.mp3",
     "audioSlow": "assets/audio/lines/w9-l7-slow.mp3",
-    "say": "Nine in total, so I'll have five left after this."
+    "say": "Nine in total, so I'll have five left after this.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w9-l8",
@@ -5061,7 +5106,8 @@
     "glossYue": "我想喺呢隻銀手鏈入面刻我哋嘅結婚日期。呢份係禮物。",
     "audio": "assets/audio/lines/j16-l1.mp3",
     "audioSlow": "assets/audio/lines/j16-l1-slow.mp3",
-    "say": "I'd like to engrave our wedding date inside this silver bracelet. It's a gift."
+    "say": "I'd like to engrave our wedding date inside this silver bracelet. It's a gift.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j16-l2",
@@ -5098,10 +5144,11 @@
     "speaker": "gus",
     "speakerLabel": "Gus",
     "text": "Then just the date and our initials, with no dots. Is there an extra fee?",
-    "glossYue": "咁就淨係日期同首字母，唔好有點。有冇額外費用？",
+    "glossYue": "咁就淨係刻日期同我哋嘅姓名首字母，唔好加點。要唔要另外收費？",
     "audio": "assets/audio/lines/j16-l5.mp3",
     "audioSlow": "assets/audio/lines/j16-l5-slow.mp3",
-    "say": "Then just the date and our initials, with no dots. Is there an extra fee?"
+    "say": "Then just the date and our initials, with no dots. Is there an extra fee?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j16-l6",
@@ -5305,7 +5352,8 @@
     "glossYue": "我想搵一條短珍珠頸鏈。淡水同鹹水珍珠有咩分別？",
     "audio": "assets/audio/lines/j17-l1.mp3",
     "audioSlow": "assets/audio/lines/j17-l1-slow.mp3",
-    "say": "I'm looking for a short pearl necklace. What's the real difference between freshwater and saltwater pearls?"
+    "say": "I'm looking for a short pearl necklace. What's the real difference between freshwater and saltwater pearls?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "j17-l2",
@@ -5416,7 +5464,8 @@
     "glossYue": "有，我會擺張兒童椅喺你張枱。你需唔需要訂金收據？",
     "audio": "assets/audio/lines/r12-l4.mp3",
     "audioSlow": "assets/audio/lines/r12-l4-slow.mp3",
-    "say": "Yes, I'll put a high chair at the table for you. Do you need a deposit receipt?"
+    "say": "Yes, I'll put a high chair at the table for you. DO you need a deposit receipt?",
+    "kokoroSpeaker": 3
   },
   {
     "id": "r12-l5",
@@ -5589,7 +5638,8 @@
     "glossYue": "等好耐。可唔可以畀張餐券我？",
     "audio": "assets/audio/lines/t14-l5.mp3",
     "audioSlow": "assets/audio/lines/t14-l5-slow.mp3",
-    "say": "It's a long wait. Can I get a meal voucher?"
+    "say": "It's a long wait. Can I get a meal voucher?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t14-l6",
@@ -5735,7 +5785,8 @@
     "glossYue": "我隻錶停咗。可唔可以換電池？",
     "audio": "assets/audio/lines/j18-l1.mp3",
     "audioSlow": "assets/audio/lines/j18-l1-slow.mp3",
-    "say": "My watch has stopped. Can you change the battery?"
+    "say": "My watch has stopped. Can you change the battery?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j18-l2",
@@ -5919,7 +5970,8 @@
     "glossYue": "可以。你有咩症狀？",
     "audio": "assets/audio/lines/d12-l3.mp3",
     "audioSlow": "assets/audio/lines/d12-l3-slow.mp3",
-    "say": "Sure. What are your symptoms?"
+    "say": "Sure. What are your symptoms?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "d12-l4",
@@ -5949,7 +6001,8 @@
     "glossYue": "可以。診金幾多？",
     "audio": "assets/audio/lines/d12-l6.mp3",
     "audioSlow": "assets/audio/lines/d12-l6-slow.mp3",
-    "say": "Yes, that's fine. How much is the consultation fee?"
+    "say": "Yes, that's fine. How much is the consultation fee?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d12-l7",
@@ -5959,7 +6012,8 @@
     "glossYue": "三百蚊，包藥。請帶身份證同保險卡，提早十分鐘到。",
     "audio": "assets/audio/lines/d12-l7.mp3",
     "audioSlow": "assets/audio/lines/d12-l7-slow.mp3",
-    "say": "It's three hundred dollars, including medicine. Please bring your ID card and insurance card, and come ten minutes early."
+    "say": "It's three hundred dollars, including medicine. Please bring your ID card and insurance card, and come ten minutes early.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "d12-l8",
@@ -6196,7 +6250,8 @@
     "glossYue": "有，我會加八枝蠟燭。二百蚊訂金可以留住個蛋糕。",
     "audio": "assets/audio/lines/r14-l6.mp3",
     "audioSlow": "assets/audio/lines/r14-l6-slow.mp3",
-    "say": "Yes, I'll add eight candles. A deposit of two hundred holds the cake."
+    "say": "Yes, I'll add eight candles. A deposit of two hundred holds the cake.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r14-l7",
@@ -6206,7 +6261,8 @@
     "glossYue": "好。我可唔可以用卡付訂金？",
     "audio": "assets/audio/lines/r14-l7.mp3",
     "audioSlow": "assets/audio/lines/r14-l7-slow.mp3",
-    "say": "That's fine. Can I pay the deposit by card?"
+    "say": "That's fine. Can I pay the deposit by card?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "r14-l8",
@@ -6216,7 +6272,8 @@
     "glossYue": "當然可以。你個蛋糕星期六三點可以取。",
     "audio": "assets/audio/lines/r14-l8.mp3",
     "audioSlow": "assets/audio/lines/r14-l8-slow.mp3",
-    "say": "Of course. Your cake will be ready at three on Saturday."
+    "say": "Of course. Your cake will be ready at three on Saturday.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j19-l1",
@@ -6276,7 +6333,8 @@
     "glossYue": "呢粒切工更好。另一粒有個小痕跡。",
     "audio": "assets/audio/lines/j19-l6.mp3",
     "audioSlow": "assets/audio/lines/j19-l6-slow.mp3",
-    "say": "This stone has a better cut. The other has a small mark."
+    "say": "This stone has a better cut. The other has a small mark.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j19-l7",
@@ -6347,7 +6405,8 @@
     "glossYue": "滿箱還可以。我要幾時還車？",
     "audio": "assets/audio/lines/t16-l5.mp3",
     "audioSlow": "assets/audio/lines/t16-l5-slow.mp3",
-    "say": "Full to full is fine. What time do I need to return it?"
+    "say": "Full to full is fine. What time do I need to return it?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t16-l6",
@@ -6441,7 +6500,8 @@
     "glossYue": "係。兩樣都放喺灰色個盤。",
     "audio": "assets/audio/lines/t17-l6.mp3",
     "audioSlow": "assets/audio/lines/t17-l6-slow.mp3",
-    "say": "Yes. Both of those items go in the grey tray."
+    "say": "Yes. Both of those items go in the grey tray.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t17-l7",
@@ -6533,7 +6593,7 @@
     "speaker": "gus",
     "speakerLabel": "Gus",
     "text": "Will my receipt also show the weight and the purity?",
-    "glossYue": "收據會唔會同時寫重量同純度？",
+    "glossYue": "我張收據會唔會都寫明重量同純度？",
     "audio": "assets/audio/lines/j20-l7.mp3",
     "audioSlow": "assets/audio/lines/j20-l7-slow.mp3",
     "say": "Will my receipt also show the weight and the purity?"
@@ -6543,10 +6603,11 @@
     "speaker": "ida",
     "speakerLabel": "Ida",
     "text": "Yes. Your receipt shows the weight, the purity, and the full price.",
-    "glossYue": "會。收據寫重量、純度同埋個價錢。",
+    "glossYue": "會。你張收據會列明重量、純度同總價。",
     "audio": "assets/audio/lines/j20-l8.mp3",
     "audioSlow": "assets/audio/lines/j20-l8-slow.mp3",
-    "say": "Yes. Your receipt shows the weight, the purity, and the full price."
+    "say": "Yes. Your receipt shows the weight, the purity, and the full price.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "d13-l1",
@@ -6623,7 +6684,7 @@
     "speaker": "ben",
     "speakerLabel": "Ben",
     "text": "The filling costs eight hundred dollars. We can book your next visit at the front desk.",
-    "glossYue": "補牙八百蚊。你可以喺接待處預約下次覆診。",
+    "glossYue": "補牙八百蚊。我哋可以喺接待處幫你預約下次覆診。",
     "audio": "assets/audio/lines/d13-l8.mp3",
     "audioSlow": "assets/audio/lines/d13-l8-slow.mp3",
     "say": "The filling costs eight hundred dollars. We can book your next visit at the front desk.",
@@ -6657,7 +6718,8 @@
     "glossYue": "汽水係咪包咗，定係要逐杯畀錢？",
     "audio": "assets/audio/lines/r15-l3.mp3",
     "audioSlow": "assets/audio/lines/r15-l3-slow.mp3",
-    "say": "Are soft drinks included, or do I pay for each one?"
+    "say": "Are soft drinks included, or do I pay for each one?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r15-l4",
@@ -6677,7 +6739,8 @@
     "glossYue": "邊啲熱菜有貝類及甲殼類海鮮？可唔可以畀個乾淨碟我？",
     "audio": "assets/audio/lines/r15-l5.mp3",
     "audioSlow": "assets/audio/lines/r15-l5-slow.mp3",
-    "say": "Which hot dishes have shellfish? May I have a clean plate?"
+    "say": "Which hot dishes have shellfish? May I have a clean plate?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r15-l6",
@@ -6758,7 +6821,8 @@
     "glossYue": "我哋嘅培訓預算夠唔夠支付下個月嘅短期銷售課程？",
     "audio": "assets/audio/lines/w12-l5.mp3",
     "audioSlow": "assets/audio/lines/w12-l5-slow.mp3",
-    "say": "Could our training budget cover a short sales course next month, please?"
+    "say": "Could our training budget cover a short sales course next month, please?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "w12-l6",
@@ -6788,7 +6852,8 @@
     "glossYue": "會。我哋定好新目標之後，我會電郵份總結畀你。",
     "audio": "assets/audio/lines/w12-l8.mp3",
     "audioSlow": "assets/audio/lines/w12-l8-slow.mp3",
-    "say": "Yes. I'll email you that summary once we agree the new goals."
+    "say": "Yes. I'll email you that summary once we agree the new goals.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t18-l1",
@@ -6828,7 +6893,8 @@
     "glossYue": "夠。打開佢，畀我睇口袋入面手錶嘅收據。",
     "audio": "assets/audio/lines/t18-l4.mp3",
     "audioSlow": "assets/audio/lines/t18-l4-slow.mp3",
-    "say": "Yes. Open it and show me the watch receipt in the pocket."
+    "say": "Yes. Open it and show me the watch receipt in the pocket.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t18-l5",
@@ -6859,7 +6925,8 @@
     "glossYue": "我可唔可以喺呢個櫃檯交關稅先走？",
     "audio": "assets/audio/lines/t18-l7.mp3",
     "audioSlow": "assets/audio/lines/t18-l7-slow.mp3",
-    "say": "Can I pay the duty at this counter before I leave, please?"
+    "say": "Can I pay the duty at this counter before I leave, please?",
+    "kokoroSpeaker": 6
   },
   {
     "id": "t18-l8",
@@ -6919,7 +6986,8 @@
     "glossYue": "可唔可以喺估價單寫埋維修費，等我交畀保險公司？",
     "audio": "assets/audio/lines/j21-l5.mp3",
     "audioSlow": "assets/audio/lines/j21-l5-slow.mp3",
-    "say": "Can you write the repair cost on the appraisal for my insurance company?"
+    "say": "Can you write the repair cost on the appraisal for my insurance company?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j21-l6",
@@ -6929,7 +6997,8 @@
     "glossYue": "可以。維修費係二百蚊，我會寫喺估價單上面。",
     "audio": "assets/audio/lines/j21-l6.mp3",
     "audioSlow": "assets/audio/lines/j21-l6-slow.mp3",
-    "say": "Yes. The repair is two hundred dollars, and I'll write that on the appraisal."
+    "say": "Yes. The repair is two hundred dollars, and I'll write that on the appraisal.",
+    "kokoroSpeaker": 1
   },
   {
     "id": "j21-l7",
@@ -7000,7 +7069,8 @@
     "glossYue": "個箱呢隻角睇落損壞咗。可唔可以記低損壞？",
     "audio": "assets/audio/lines/d14-l5.mp3",
     "audioSlow": "assets/audio/lines/d14-l5-slow.mp3",
-    "say": "This corner of the box looks damaged. Can you note the damage?"
+    "say": "This corner of the box looks damaged. Can you note the damage?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d14-l6",
@@ -7070,7 +7140,8 @@
     "glossYue": "可以。唔太辣嗰碟係豆腐，辣嗰碟係蝦。",
     "audio": "assets/audio/lines/r16-l4.mp3",
     "audioSlow": "assets/audio/lines/r16-l4-slow.mp3",
-    "say": "Yes. The mild plate is tofu, and the spicy dish is prawns."
+    "say": "Yes. The mild plate is tofu, and the spicy dish is prawns.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r16-l5",
@@ -7197,10 +7268,11 @@
     "speaker": "gus",
     "speakerLabel": "Gus",
     "text": "Can you rush the engraving on this gold bracelet before Saturday?",
-    "glossYue": "星期六之前可唔可以趕刻字喺呢隻金手鈪？",
+    "glossYue": "呢隻金手鈪可唔可以加急，喺星期六之前刻好字？",
     "audio": "assets/audio/lines/j22-l1.mp3",
     "audioSlow": "assets/audio/lines/j22-l1-slow.mp3",
-    "say": "Can you rush the engraving on this gold bracelet before Saturday?"
+    "say": "Can you rush the engraving on this gold bracelet before Saturday?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j22-l2",
@@ -7216,21 +7288,23 @@
     "id": "j22-l3",
     "speaker": "gus",
     "speakerLabel": "Gus",
-    "text": "Will plain lettering finish in time if the wedding stays on Saturday?",
-    "glossYue": "如果婚禮係星期六，普通刻字趕唔趕得切？",
+    "text": "Can you finish the plain lettering in time for the wedding on Saturday?",
+    "glossYue": "星期六就係婚禮，用普通字款嘅話，你哋趕唔趕得切刻好？",
     "audio": "assets/audio/lines/j22-l3.mp3",
     "audioSlow": "assets/audio/lines/j22-l3-slow.mp3",
-    "say": "Will plain lettering finish in time if the wedding stays on Saturday?"
+    "say": "Can you finish the plain lettering in time for the wedding on Saturday?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j22-l4",
     "speaker": "ida",
     "speakerLabel": "Ida",
-    "text": "Plain lettering will finish on Friday, before the Saturday wedding.",
-    "glossYue": "普通刻字星期五做完，趕得切星期六嘅婚禮。",
+    "text": "Yes. We'll finish it on Friday, the day before the wedding.",
+    "glossYue": "趕得切。我哋星期五就會刻好，即係婚禮前一日。",
     "audio": "assets/audio/lines/j22-l4.mp3",
     "audioSlow": "assets/audio/lines/j22-l4-slow.mp3",
-    "say": "Plain lettering will finish on Friday, before the Saturday wedding."
+    "say": "Yes. We'll finish it on Friday, the day before the wedding.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j22-l5",
@@ -7247,7 +7321,7 @@
     "speaker": "ida",
     "speakerLabel": "Ida",
     "text": "I'll email you the design proof this evening, before we engrave the bracelet.",
-    "glossYue": "我會喺傍晚電郵份設計校對稿畀你，刻手鈪之前交。",
+    "glossYue": "我今晚會先電郵份設計校對稿畀你，之後我哋先喺手鈪上面刻字。",
     "audio": "assets/audio/lines/j22-l6.mp3",
     "audioSlow": "assets/audio/lines/j22-l6-slow.mp3",
     "say": "I'll email you the design proof this evening, before we engrave the bracelet."
@@ -7280,7 +7354,8 @@
     "glossYue": "走廊嘈音搞到我成晚瞓唔著。",
     "audio": "assets/audio/lines/t19-l1.mp3",
     "audioSlow": "assets/audio/lines/t19-l1-slow.mp3",
-    "say": "The noise in the hallway kept me awake all night."
+    "say": "The noise in the hallway kept me awake all night.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t19-l2",
@@ -7347,7 +7422,7 @@
     "speaker": "kim",
     "speakerLabel": "Kim",
     "text": "Maintenance finishes at noon, and we'll keep the harbour room for you.",
-    "glossYue": "維修中午做完，海港嗰間房會留畀你。",
+    "glossYue": "維修中午完成，我哋會幫你留住嗰間海景房。",
     "audio": "assets/audio/lines/t19-l8.mp3",
     "audioSlow": "assets/audio/lines/t19-l8-slow.mp3",
     "say": "Maintenance finishes at noon, and we'll keep the harbour room for you."
@@ -8131,7 +8206,8 @@
     "say": "Good morning. My name is Alex.",
     "glossYue": "早晨，我叫 Alex。",
     "audio": "assets/audio/lines/name-demo-greeting.mp3",
-    "audioSlow": "assets/audio/lines/name-demo-greeting-slow.mp3"
+    "audioSlow": "assets/audio/lines/name-demo-greeting-slow.mp3",
+    "kokoroSpeaker": 0
   },
   {
     "id": "name-demo-spell",
@@ -8141,7 +8217,8 @@
     "say": "My name is Alex. A, L, E, X.",
     "glossYue": "我叫 Alex，串法係 A、L、E、X。",
     "audio": "assets/audio/lines/name-demo-spell.mp3",
-    "audioSlow": "assets/audio/lines/name-demo-spell-slow.mp3"
+    "audioSlow": "assets/audio/lines/name-demo-spell-slow.mp3",
+    "kokoroSpeaker": 0
   },
   {
     "id": "name-demo-intro",
@@ -8151,7 +8228,8 @@
     "say": "My name is Alex.",
     "glossYue": "我叫 Alex。",
     "audio": "assets/audio/lines/name-demo-intro.mp3",
-    "audioSlow": "assets/audio/lines/name-demo-intro-slow.mp3"
+    "audioSlow": "assets/audio/lines/name-demo-intro-slow.mp3",
+    "kokoroSpeaker": 0
   },
   {
     "id": "f2-repeat",

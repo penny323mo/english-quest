@@ -62,7 +62,8 @@
       "audio": "assets/audio/lines/j16-l1.mp3",
       "audioSlow": "assets/audio/lines/j16-l1-slow.mp3",
       "say": "I'd like to engrave our wedding date inside this silver bracelet. It's a gift.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j16-l2",
@@ -102,11 +103,12 @@
       "speaker": "gus",
       "speakerLabel": "Gus",
       "text": "Then just the date and our initials, with no dots. Is there an extra fee?",
-      "glossYue": "咁就淨係日期同首字母，唔好有點。有冇額外費用？",
+      "glossYue": "咁就淨係刻日期同我哋嘅姓名首字母，唔好加點。要唔要另外收費？",
       "audio": "assets/audio/lines/j16-l5.mp3",
       "audioSlow": "assets/audio/lines/j16-l5-slow.mp3",
       "say": "Then just the date and our initials, with no dots. Is there an extra fee?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j16-l6",
@@ -166,7 +168,7 @@
       "prompt": "Of course. Please sign this form, and it'll be ready in three days. 呢句即係點？",
       "choices": [
         "二零二一年六月十二號。可唔可以加我哋嘅首字母 G 同 M？",
-        "咁就淨係日期同首字母，唔好有點。有冇額外費用？",
+        "咁就淨係刻日期同我哋嘅姓名首字母，唔好加點。要唔要另外收費？",
         "當然可以。請喺呢張表度簽名，你份禮物三日後就會刻好"
       ],
       "answer": 2

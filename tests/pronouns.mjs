@@ -14,6 +14,21 @@ const meaning = (id, n) => {
 
 test("translations preserve speaker, group and recipient when English changes pronouns", () => {
   for (const [id, target] of [
+    ["t1-l1", /你本護照/],
+    ["t1-l2", /我嘅護照/],
+    ["t2-l2", /我嘅登機證同護照/],
+    ["r4-l6", /我唔要甜品.*我哋/],
+    ["r5-l2", /我哋.*兩張單.*你哋/],
+    ["d13-l8", /我哋.*幫你預約.*覆診/],
+    ["j16-l5", /我哋.*首字母/],
+    ["j20-l7", /我張收據/],
+    ["j20-l8", /你張收據.*總價/],
+    ["d5-l8", /你嘅追蹤號碼.*收據/],
+    ["w1-l5", /幫你轉駁.*你嘅回電號碼/],
+    ["w8-l1", /我哋嘅設計工作/],
+    ["j22-l6", /我今晚.*電郵.*畀你.*我哋.*刻字/],
+    ["t10-l8", /我哋.*你嘅行李.*你間酒店房/],
+    ["t19-l8", /我哋.*幫你.*海景房/],
     ["r9-l4", /我哋.*分開.*兩.*銀碼/],
     ["j13-l8", /我今晚.*報價.*我哋/],
     ["w11-l4", /二十五號.*加班.*冇計/],
@@ -25,6 +40,8 @@ test("translations preserve speaker, group and recipient when English changes pr
     assert.match(row.glossYue, target, id);
     assert.equal(lines.get(id).glossYue, row.glossYue, id);
   }
+  assert.match(meaning("j20", 2), /我張收據/);
+  assert.match(lesson("j20").chunks[2].glossYue, /我張收據/);
   assert.match(meaning("w11", 1), /加班.*冇計/);
   assert.match(meaning("w12", 2), /我哋.*我會.*畀你/);
   assert.match(lesson("j13").chunks[0].glossYue, /你哋.*標誌/);
@@ -55,8 +72,34 @@ test("Kokoro retains the pronoun before the stressed refund noun", () => {
   execFileSync("python3", ["tests/helpers/kokoro_pronouns.py"]);
 });
 
+const evidence = JSON.parse(readFileSync(new URL("../release-evidence/pronoun-audio.json", import.meta.url)));
+const cleaned = s => s.toLowerCase().replace(/[^a-z ]/g, "").trim().replace(/ +/g, " ");
+
+test("F2 uses the same Alex in the greeting, introduction and spelling at both speeds", () => {
+  // Different recognisers use A-L-E-X, A.L.E.X. or A L E X.
+  const normalise = s => cleaned(s).replace(/\ba l e x$/, "alex");
+  const speaker = lines.get("name-demo-greeting").kokoroSpeaker;
+  assert.ok(Number.isInteger(speaker));
+  for (const [part, expected] of [
+    ["greeting", "Good morning. My name is Alex."],
+    ["intro", "My name is Alex."],
+    ["spell", "My name is Alex. A, L, E, X."],
+  ]) {
+    const demo = lines.get("name-demo-" + part);
+    assert.equal(demo.text, expected);
+    assert.equal(demo.kokoroSpeaker, speaker);
+    assert.equal(demo.audioSlow, demo.audio.replace(".mp3", "-slow.mp3"));
+    const pair = evidence.pairs[demo.audio];
+    assert.ok(pair, demo.audio);
+    for (const speed of ["normal", "slow"]) {
+      for (const text of Object.values(pair[speed].transcripts)) {
+        assert.equal(normalise(text), normalise(expected), demo.id);
+      }
+    }
+  }
+});
+
 test("both speeds match the checked pronoun audio, including the learner's role in W10", () => {
-  const evidence = JSON.parse(readFileSync(new URL("../release-evidence/pronoun-audio.json", import.meta.url)));
   const items = read("lexicon").items;
   const scripts = new Map([...lines.values()].map(line => [line.audio, line.text]));
   const voices = new Map([...lines.values()].map(line => [line.audio, line.kokoroSpeaker]));
@@ -71,8 +114,14 @@ test("both speeds match the checked pronoun audio, including the learner's role 
   const which = read("word-audio").items["which-det"];
   scripts.set(which.audio, "which");
   voices.set(which.audio, which.speaker);
-  const cleaned = s => s.toLowerCase().replace(/[^a-z ]/g, "").trim();
   const required = new Map([
+    ["assets/audio/lines/f3-l3.mp3", "What time is it, please?"],
+    ["assets/audio/lines/t1-l1.mp3", "Good afternoon. Where are you flying today? May I see your passport?"],
+    ["assets/audio/lines/t1-l2.mp3", "I'm flying to Hong Kong. Here is my passport."],
+    ["assets/audio/lines/d12-l3.mp3", "Sure. What are your symptoms?"],
+    ["assets/audio/lines/j18-l1.mp3", "My watch has stopped. Can you change the battery?"],
+    ["assets/audio/lines/j20-l8.mp3", "Yes. Your receipt shows the weight, the purity, and the full price."],
+    ["assets/audio/lines/j11-l4.mp3", "I prefer it understated. I'd keep this gold piece as a quiet investment."],
     ["assets/audio/lines/w10-l3.mp3", "Should we offer her a full refund?"],
     ["assets/audio/lines/w10-l5.mp3", "How much store credit should we offer her?"],
     ["assets/audio/words/your-det-md0.mp3", "May I see your boarding pass?"],
@@ -80,12 +129,18 @@ test("both speeds match the checked pronoun audio, including the learner's role 
     ["assets/audio/words/we-pron-md0.mp3", "We need two seats together."],
   ]);
   for (const [file, caption] of required) {
-    assert.equal(evidence.pairs[file].caption, caption);
-    if (file.includes("/lines/")) {
-      const turn = lesson("w10").roleplay.turns.find(turn => turn.modelAudio === file);
+    assert.equal(evidence.pairs[file]?.caption, caption, file);
+    if (/\/(w10|j11)-l/.test(file)) {
+      const id = file.split("/").at(-1).split("-")[0];
+      const turn = lesson(id).roleplay.turns.find(turn => turn.modelAudio === file);
       assert.equal(turn.expect, caption);
       assert.equal(turn.modelSlow, file.replace(".mp3", "-slow.mp3"));
     }
+  }
+  const nia = lesson("j11").dialogue.filter(row => row.speaker === "nia");
+  assert.ok(nia.length > 1);
+  for (const row of nia) {
+    assert.equal(voices.get(row.audio), nia[0].kokoroSpeaker, row.id);
   }
   // These linked words were previously dropped, added or heard as another person.
   for (const path of [
@@ -100,6 +155,13 @@ test("both speeds match the checked pronoun audio, including the learner's role 
   for (const [file, pair] of Object.entries(evidence.pairs)) {
     assert.equal(voices.get(file), pair.speaker, file);
     assert.equal(scripts.get(file), pair.caption, file);
+    const match = file.match(/^assets\/audio\/lines\/([a-z]+\d+)-l\d+\.mp3$/);
+    if (match) {
+      const row = lesson(match[1]).dialogue.find(line => line.audio === file);
+      assert.equal(row?.text, pair.caption, file);
+      assert.equal(row.kokoroSpeaker, pair.speaker, file);
+      assert.equal(row.audioSlow, file.replace(".mp3", "-slow.mp3"));
+    }
     for (const speed of ["normal", "slow"]) {
       const path = speed === "slow" ? file.replace(".mp3", "-slow.mp3") : file;
       const bytes = readFileSync(new URL("../" + path, import.meta.url));
@@ -107,7 +169,7 @@ test("both speeds match the checked pronoun audio, including the learner's role 
       for (const model of ["base.en", "small.en", "parakeet"]) {
         const transcript = pair[speed].transcripts[model];
         if (file === which.audio) {
-          assert.match(transcript, /\b(?:which|witch)\b/i, path + " " + model);
+          assert.match(transcript.trim(), /^(?:which|witch)[.!?]?$/i, path + " " + model);
         } else {
           assert.deepEqual(pronouns(transcript), pronouns(pair.caption), path + " " + model);
         }
@@ -116,6 +178,32 @@ test("both speeds match the checked pronoun audio, including the learner's role 
         }
       }
     }
+  }
+});
+
+test("J22 identifies who finishes the lettering and T3 asks how to join the network", () => {
+  const order = lesson("j22");
+  const question = order.dialogue[2];
+  const reply = order.dialogue[3];
+  assert.match(question.text, /^Can you finish the plain lettering.*wedding on Saturday\?/);
+  assert.match(reply.text, /We'll finish it on Friday.*before the wedding/);
+  assert.match(question.glossYue, /星期六.*你哋/);
+  assert.match(reply.glossYue, /我哋.*星期五/);
+  assert.equal(order.roleplay.turns[0].expect, question.text);
+  assert.equal(order.roleplay.turns[1].line, reply.text);
+  assert.equal(order.chunks[0].pattern.replace("___", "rush"), order.dialogue[0].text);
+  assert.equal(order.chunks[1].pattern.replace("___", "lettering"), question.text);
+  assert.equal(order.build[0].choices[order.build[0].answer], question.text);
+  assert.ok(order.quiz.some(q => q.prompt.replace("___", "wedding").startsWith(question.text)));
+  const card = read("lexicon").items.find(item => item.id === "lettering-noun");
+  assert.match(card.example, /^We can finish the lettering/);
+  assert.match(card.miniDialogue[0].en, /Can you finish the lettering/);
+  assert.match(card.miniDialogue[1].en, /we can finish it/);
+  const hotel = lesson("t3");
+  assert.match(hotel.dialogue[3].text, /tell me the wifi password and how to join the network/);
+  assert.equal(hotel.roleplay.turns[1].expect, hotel.dialogue[3].text);
+  for (const row of [question, reply, hotel.dialogue[3], card, ...card.miniDialogue]) {
+    assert.ok(evidence.pairs[row.audio], row.audio);
   }
 });
 

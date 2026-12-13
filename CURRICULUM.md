@@ -151,11 +151,11 @@
 - **Coherence:** the date is the twelfth of June 2021. Initials are G and M. 12.06.2021 beside G and M is fourteen characters, two over the twelve limit. Dots come off. Plain font is free. The guest checks the engraving text before it is cut, signs the form, and collects it in three days.
 
 ### J22 — Custom engraving rush / 趕急刻字 · B1 · SHIPPED
-- **Goals:** Ask to rush gold-bracelet lettering before Saturday morning, hear that plain lettering finishes in time for the wedding, check one proof that evening, and ask the rush fee for one change.
+- **Goals:** Ask for rush engraving on a gold bracelet, confirm the shop can finish before the wedding, check the design proof and ask about the fee for one change.
 - **Vocab:** rush, lettering, proof, wedding
-- **Grammar:** Could you rush the lettering? Will plain lettering finish in time?
+- **Grammar:** Can you finish the plain lettering in time for the wedding on Saturday? Yes. We'll finish it on Friday, the day before the wedding.
 - **Dialogue beats:** Rush the bracelet → Saturday morning → Plain lettering and the wedding → One proof that evening → Rush fee for one change
-- **Coherence:** the gold bracelet lettering can be rushed for Saturday morning. Plain lettering finishes in time, so the wedding stays on Saturday. Ida emails one proof that evening before the cut. The rush fee is eighty dollars, and one proof change is free.
+- **Coherence:** Ida emails the proof this evening. The shop will finish engraving the gold bracelet on Friday, the day before the wedding. The rush fee is eighty dollars, and one proof change is free.
 
 ### J21 — Insurance appraisal after damage / 首飾損壞估價同保險 · B1 · SHIPPED
 - **Goals:** Say a gold pendant was dropped, ask for a written appraisal and a photo of the crack, ask the policy excess, and collect the repair on Friday.

@@ -78,7 +78,8 @@
       "audio": "assets/audio/lines/d12-l3.mp3",
       "audioSlow": "assets/audio/lines/d12-l3-slow.mp3",
       "say": "Sure. What are your symptoms?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "d12-l4",
@@ -111,7 +112,8 @@
       "audio": "assets/audio/lines/d12-l6.mp3",
       "audioSlow": "assets/audio/lines/d12-l6-slow.mp3",
       "say": "Yes, that's fine. How much is the consultation fee?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     },
     {
       "id": "d12-l7",
@@ -122,7 +124,8 @@
       "audio": "assets/audio/lines/d12-l7.mp3",
       "audioSlow": "assets/audio/lines/d12-l7-slow.mp3",
       "say": "It's three hundred dollars, including medicine. Please bring your ID card and insurance card, and come ten minutes early.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "d12-l8",

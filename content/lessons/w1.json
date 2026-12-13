@@ -82,11 +82,12 @@
       "speaker": "nia",
       "speakerLabel": "Nia",
       "text": "I'll transfer you if the line is free, or note your callback number.",
-      "glossYue": "如果線路得閒我會轉駁，或者我記低覆電號碼。",
+      "glossYue": "如果條線冇人用，我會幫你轉駁，唔係嘅話就記低你嘅回電號碼。",
       "audio": "assets/audio/lines/w1-l5.mp3",
       "audioSlow": "assets/audio/lines/w1-l5-slow.mp3",
       "say": "I'll transfer you if the line is free, or note your callback number.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "w1-l6",
@@ -107,8 +108,9 @@
       "glossYue": "串法係 M E I。",
       "audio": "assets/audio/lines/w1-l7.mp3",
       "audioSlow": "assets/audio/lines/w1-l7-slow.mp3",
-      "say": "The spelling is M E I.",
-      "hideGloss": false
+      "say": "The spelling is M, E, I.",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "w1-l8",

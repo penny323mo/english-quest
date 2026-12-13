@@ -47,7 +47,8 @@
       "audio": "assets/audio/lines/d5-l2.mp3",
       "audioSlow": "assets/audio/lines/d5-l2-slow.mp3",
       "say": "Please fill in the customs form and declare every item.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "d5-l3",
@@ -80,7 +81,8 @@
       "audio": "assets/audio/lines/d5-l5.mp3",
       "audioSlow": "assets/audio/lines/d5-l5-slow.mp3",
       "say": "This parcel is fragile, so please mark the box.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "d5-l6",
@@ -109,11 +111,12 @@
       "speaker": "cole",
       "speakerLabel": "Cole",
       "text": "Your tracking number is on the receipt. Please add one postage stamp.",
-      "glossYue": "追蹤號碼喺收據上面。請貼一張郵票。",
+      "glossYue": "你嘅追蹤號碼喺收據上面。請貼一張郵票。",
       "audio": "assets/audio/lines/d5-l8.mp3",
       "audioSlow": "assets/audio/lines/d5-l8-slow.mp3",
       "say": "Your tracking number is on the receipt. Please add one postage stamp.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     }
   ],
   "understand": [

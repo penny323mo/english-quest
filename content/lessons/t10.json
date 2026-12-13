@@ -32,7 +32,8 @@
       "audio": "assets/audio/lines/t10-l1.mp3",
       "audioSlow": "assets/audio/lines/t10-l1-slow.mp3",
       "say": "My luggage is missing at baggage claim.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 6
     },
     {
       "id": "t10-l2",
@@ -66,7 +67,8 @@
       "audio": "assets/audio/lines/t10-l4.mp3",
       "audioSlow": "assets/audio/lines/t10-l4-slow.mp3",
       "say": "What tag number is on your baggage receipt, so I can search for the bag?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "t10-l5",
@@ -106,7 +108,7 @@
       "speaker": "opal",
       "speakerLabel": "Opal",
       "text": "We can deliver it to your hotel room once we find it.",
-      "glossYue": "搵到之後可以直接送到你酒店房間。",
+      "glossYue": "我哋搵到你嘅行李之後，就可以送去你間酒店房。",
       "audio": "assets/audio/lines/t10-l8.mp3",
       "audioSlow": "assets/audio/lines/t10-l8-slow.mp3",
       "say": "We can deliver it to your hotel room once we find it.",

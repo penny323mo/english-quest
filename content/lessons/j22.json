@@ -3,8 +3,8 @@
   "unit": "J",
   "titleYue": "趕急刻字",
   "titleEn": "Custom engraving rush",
-  "canDoYue": "你識趕急刻金手鈪、普通刻字趕得切星期六婚禮、傍晚先睇校對稿，同埋問急單收費。",
-  "canDoEn": "Ask to rush gold-bracelet lettering before Saturday morning, hear that plain lettering finishes in time for the wedding, check one proof that evening, and ask the rush fee for one change.",
+  "canDoYue": "你識問金手鈪可唔可以加急刻字，確認店員趕得切喺婚禮前刻好，再核對設計稿同問清楚收費。",
+  "canDoEn": "Ask for rush engraving on a gold bracelet, confirm the shop can finish before the wedding, check the design proof and ask about the fee for one change.",
   "minutes": 12,
   "hero": "assets/art/lessons/j22.webp",
   "cast": [
@@ -52,11 +52,12 @@
       "speaker": "gus",
       "speakerLabel": "Gus",
       "text": "Can you rush the engraving on this gold bracelet before Saturday?",
-      "glossYue": "星期六之前可唔可以趕刻字喺呢隻金手鈪？",
+      "glossYue": "呢隻金手鈪可唔可以加急，喺星期六之前刻好字？",
       "audio": "assets/audio/lines/j22-l1.mp3",
       "audioSlow": "assets/audio/lines/j22-l1-slow.mp3",
       "say": "Can you rush the engraving on this gold bracelet before Saturday?",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j22-l2",
@@ -73,23 +74,25 @@
       "id": "j22-l3",
       "speaker": "gus",
       "speakerLabel": "Gus",
-      "text": "Will plain lettering finish in time if the wedding stays on Saturday?",
-      "glossYue": "如果婚禮係星期六，普通刻字趕唔趕得切？",
+      "text": "Can you finish the plain lettering in time for the wedding on Saturday?",
+      "glossYue": "星期六就係婚禮，用普通字款嘅話，你哋趕唔趕得切刻好？",
       "audio": "assets/audio/lines/j22-l3.mp3",
       "audioSlow": "assets/audio/lines/j22-l3-slow.mp3",
-      "say": "Will plain lettering finish in time if the wedding stays on Saturday?",
-      "hideGloss": false
+      "say": "Can you finish the plain lettering in time for the wedding on Saturday?",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j22-l4",
       "speaker": "ida",
       "speakerLabel": "Ida",
-      "text": "Plain lettering will finish on Friday, before the Saturday wedding.",
-      "glossYue": "普通刻字星期五做完，趕得切星期六嘅婚禮。",
+      "text": "Yes. We'll finish it on Friday, the day before the wedding.",
+      "glossYue": "趕得切。我哋星期五就會刻好，即係婚禮前一日。",
       "audio": "assets/audio/lines/j22-l4.mp3",
       "audioSlow": "assets/audio/lines/j22-l4-slow.mp3",
-      "say": "Plain lettering will finish on Friday, before the Saturday wedding.",
-      "hideGloss": false
+      "say": "Yes. We'll finish it on Friday, the day before the wedding.",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j22-l5",
@@ -107,7 +110,7 @@
       "speaker": "ida",
       "speakerLabel": "Ida",
       "text": "I'll email you the design proof this evening, before we engrave the bracelet.",
-      "glossYue": "我會喺傍晚電郵份設計校對稿畀你，刻手鈪之前交。",
+      "glossYue": "我今晚會先電郵份設計校對稿畀你，之後我哋先喺手鈪上面刻字。",
       "audio": "assets/audio/lines/j22-l6.mp3",
       "audioSlow": "assets/audio/lines/j22-l6-slow.mp3",
       "say": "I'll email you the design proof this evening, before we engrave the bracelet.",
@@ -146,7 +149,7 @@
         "line": "I'll start the lettering on that gold bracelet this Friday afternoon.",
         "audio": "assets/audio/lines/j22-l2.mp3",
         "audioSlow": "assets/audio/lines/j22-l2-slow.mp3",
-        "expect": "Will plain lettering finish in time if the wedding stays on Saturday?",
+        "expect": "Can you finish the plain lettering in time for the wedding on Saturday?",
         "keywords": [
           "plain",
           "lettering"
@@ -157,7 +160,7 @@
       {
         "partner": "Ida",
         "partnerId": "ida",
-        "line": "Plain lettering will finish on Friday, before the Saturday wedding.",
+        "line": "Yes. We'll finish it on Friday, the day before the wedding.",
         "audio": "assets/audio/lines/j22-l4.mp3",
         "audioSlow": "assets/audio/lines/j22-l4-slow.mp3",
         "expect": "Can I see the design proof before you engrave the bracelet?",
@@ -206,7 +209,7 @@
       "explain": "design proof 係「設計校對稿」。"
     },
     {
-      "prompt": "Plain lettering will finish on Friday, before the Saturday wedding. 呢句入面，wedding 係咩意思？",
+      "prompt": "Yes. We'll finish it on Friday, the day before the wedding. 呢句入面，wedding 係咩意思？",
       "choices": [
         "急單",
         "刻字",
@@ -218,9 +221,9 @@
   ],
   "chunks": [
     {
-      "pattern": "Could you ___ the lettering on this gold bracelet before Saturday morning?",
+      "pattern": "Can you ___ the engraving on this gold bracelet before Saturday?",
       "example": "Can you rush the engraving on this gold bracelet before Saturday?",
-      "glossYue": "星期六朝早之前可唔可以趕急刻字喺呢隻金手鈪？",
+      "glossYue": "呢隻金手鈪可唔可以加急，喺星期六之前刻好字？",
       "answer": "rush",
       "choices": [
         "rush",
@@ -229,9 +232,9 @@
       ]
     },
     {
-      "pattern": "Will plain ___ finish in time if the wedding stays on Saturday?",
-      "example": "Will plain lettering finish in time if the wedding stays on Saturday?",
-      "glossYue": "如果婚禮係星期六，普通刻字趕唔趕得切？",
+      "pattern": "Can you finish the plain ___ in time for the wedding on Saturday?",
+      "example": "Can you finish the plain lettering in time for the wedding on Saturday?",
+      "glossYue": "星期六就係婚禮，用普通字款嘅話，你哋趕唔趕得切刻好？",
       "answer": "lettering",
       "choices": [
         "lettering",
@@ -254,10 +257,10 @@
   "build": [
     {
       "type": "choice",
-      "promptYue": "你想講「如果婚禮係星期六，普通刻字趕唔趕得切？」，你點講？",
+      "promptYue": "你想講「星期六就係婚禮，用普通字款嘅話，你哋趕唔趕得切刻好？」，你點講？",
       "choices": [
         "Can you rush the engraving on this gold bracelet before Saturday?",
-        "Will plain lettering finish in time if the wedding stays on Saturday?",
+        "Can you finish the plain lettering in time for the wedding on Saturday?",
         "Can I see the design proof before you engrave the bracelet?"
       ],
       "answer": 1,
@@ -342,7 +345,7 @@
     },
     {
       "type": "choice",
-      "prompt": "Will plain lettering finish in time if the ___ stays on Saturday? 呢句入面，邊個字先啱？",
+      "prompt": "Can you finish the plain lettering in time for the ___ on Saturday? 呢句入面，邊個字先啱？",
       "choices": [
         "read",
         "live",
