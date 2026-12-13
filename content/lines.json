@@ -28,7 +28,8 @@
     "glossYue": "輕輕帶過。呢個音好短。",
     "audio": "assets/audio/lines/f1-l3.mp3",
     "audioSlow": "assets/audio/lines/f1-l3-slow.mp3",
-    "say": "Keep it light. This sound is short."
+    "say": "Keep it light. This sound is short.",
+    "kokoroSpeaker": 3
   },
   {
     "id": "f1-l4",
@@ -409,7 +410,8 @@
     "glossYue": "想唔想試吓呢隻戒指，再照吓鏡？",
     "audio": "assets/audio/lines/j5-l1.mp3",
     "audioSlow": "assets/audio/lines/j5-l1-slow.mp3",
-    "say": "Would you like to try this ring on and see it in the mirror?"
+    "say": "Would you like to try this ring on and see it in the mirror?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j5-l2",
@@ -506,10 +508,11 @@
     "speaker": "mei",
     "speakerLabel": "Mei",
     "text": "Here's your total. Let me read it out so you can check.",
-    "glossYue": "總數喺度。我讀出嚟畀你對一對。",
+    "glossYue": "呢個係你要畀嘅總數。我讀個銀碼出嚟，等你對一對。",
     "audio": "assets/audio/lines/j7-l1.mp3",
     "audioSlow": "assets/audio/lines/j7-l1-slow.mp3",
-    "say": "Here's your total. Let me read it out so you can check."
+    "say": "Here's your total. Let me read it out so you can check.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j7-l2",
@@ -1422,7 +1425,8 @@
     "glossYue": "大概十分鐘，我會喺嗰個街角落你。",
     "audio": "assets/audio/lines/t4-l5.mp3",
     "audioSlow": "assets/audio/lines/t4-l5-slow.mp3",
-    "say": "It takes about ten minutes, and I'll drop you at that corner."
+    "say": "It takes about ten minutes, and I'll drop you at that corner.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t4-l6",
@@ -1462,7 +1466,8 @@
     "glossYue": "我唔見咗個銀包。今朝最後一次見係喺櫃檯。",
     "audio": "assets/audio/lines/t5-l1.mp3",
     "audioSlow": "assets/audio/lines/t5-l1-slow.mp3",
-    "say": "I lost my wallet. I last saw it at the desk this morning."
+    "say": "I lost my wallet. I last saw it at the desk this morning.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t5-l2",
@@ -1578,11 +1583,12 @@
     "id": "j9-l5",
     "speaker": "mei",
     "speakerLabel": "Mei",
-    "text": "The manager can review the receipt, and we will repair it if the policy allows.",
-    "glossYue": "經理可以睇收據，如果政策容許，我哋會修理。",
+    "text": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+    "glossYue": "經理可以睇吓張收據。如果條款容許，我哋會整好個首飾扣。",
     "audio": "assets/audio/lines/j9-l5.mp3",
     "audioSlow": "assets/audio/lines/j9-l5-slow.mp3",
-    "say": "The manager can review the receipt, and we will repair it if the policy allows."
+    "say": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+    "kokoroSpeaker": 3
   },
   {
     "id": "j9-l6",
@@ -1714,7 +1720,8 @@
     "glossYue": "我哋可以分開兩張單，或者一齊畀。",
     "audio": "assets/audio/lines/r5-l2.mp3",
     "audioSlow": "assets/audio/lines/r5-l2-slow.mp3",
-    "say": "We can split it into two checks, or you can pay together."
+    "say": "We can split it into two checks, or you can pay together.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r5-l3",
@@ -2648,17 +2655,18 @@
     "speaker": "tom",
     "speakerLabel": "Tom",
     "text": "Can you reserve a similar gold piece, and will you hold it under the name Mei?",
-    "glossYue": "可唔可以預留一件類似嘅金飾，用 Mei 個名留住？",
+    "glossYue": "可唔可以用 Mei 個名，幫我預留一件類似嘅金飾？",
     "audio": "assets/audio/lines/j12-l7.mp3",
     "audioSlow": "assets/audio/lines/j12-l7-slow.mp3",
-    "say": "Can you reserve a similar gold piece, and will you hold it under the name Mei?"
+    "say": "Can you reserve a similar gold piece, and will you hold it under the name Mei?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j12-l8",
     "speaker": "kai",
     "speakerLabel": "Kai",
     "text": "I'll text you when it's ready. You can collect it tomorrow.",
-    "glossYue": "準備好我會發短訊畀你。你聽日可以嚟攞。",
+    "glossYue": "件金飾準備好，我就會發短訊畀你。你聽日可以嚟攞。",
     "audio": "assets/audio/lines/j12-l8.mp3",
     "audioSlow": "assets/audio/lines/j12-l8-slow.mp3",
     "say": "I'll text you when it's ready. You can collect it tomorrow."
@@ -3781,10 +3789,11 @@
     "speaker": "lina",
     "speakerLabel": "Lina",
     "text": "Thank you. I'll wait at the office door until it arrives.",
-    "glossYue": "多謝。我會喺公司門口等到送到。",
+    "glossYue": "唔該晒。我會喺公司門口等份外賣送到。",
     "audio": "assets/audio/lines/r8-l8.mp3",
     "audioSlow": "assets/audio/lines/r8-l8-slow.mp3",
-    "say": "Thank you. I'll wait at the office door until it arrives."
+    "say": "Thank you. I'll wait at the office door until it arrives.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j13-l1",
@@ -4103,7 +4112,8 @@
     "glossYue": "係一個藍色行李箱，有紅絲帶。",
     "audio": "assets/audio/lines/t10-l3.mp3",
     "audioSlow": "assets/audio/lines/t10-l3-slow.mp3",
-    "say": "It is a blue suitcase with a red ribbon."
+    "say": "It is a blue suitcase with a red ribbon.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "t10-l4",
@@ -4395,7 +4405,8 @@
     "glossYue": "訂金到咗我就留住隻戒指，四個星期後你可以嚟取。",
     "audio": "assets/audio/lines/j14-l8.mp3",
     "audioSlow": "assets/audio/lines/j14-l8-slow.mp3",
-    "say": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks."
+    "say": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r10-l1",
@@ -4675,17 +4686,19 @@
     "glossYue": "戒指可以改大半碼，你可以星期六四點嚟取。",
     "audio": "assets/audio/lines/j15-l4.mp3",
     "audioSlow": "assets/audio/lines/j15-l4-slow.mp3",
-    "say": "We can make the ring half a size larger, and you can collect it on Saturday at four."
+    "say": "We can make the ring half a size larger, and you can collect it on Saturday at four.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j15-l5",
     "speaker": "gus",
     "speakerLabel": "Gus",
     "text": "How long does the warranty work take, and may I collect it on Saturday?",
-    "glossYue": "保養工作要幾耐，星期六可唔可以取？",
+    "glossYue": "保養維修要幾耐，我星期六可唔可以嚟攞返隻戒指？",
     "audio": "assets/audio/lines/j15-l5.mp3",
     "audioSlow": "assets/audio/lines/j15-l5-slow.mp3",
-    "say": "How long does the warranty work take, and may I collect it on Saturday?"
+    "say": "How long does the warranty work take, and may I collect it on Saturday?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j15-l6",
@@ -4875,7 +4888,8 @@
     "glossYue": "臨時限額係二千蚊，維持一個工作日。",
     "audio": "assets/audio/lines/d9-l8.mp3",
     "audioSlow": "assets/audio/lines/d9-l8-slow.mp3",
-    "say": "The temporary limit is two thousand dollars, and it lasts for one working day."
+    "say": "The temporary limit is two thousand dollars, and it lasts for one working day.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "r11-l1",
@@ -5114,10 +5128,11 @@
     "speaker": "ida",
     "speakerLabel": "Ida",
     "text": "Of course. Please sign this form, and it'll be ready in three days.",
-    "glossYue": "當然可以。請簽呢張表，三日後可以取。",
+    "glossYue": "當然可以。請喺呢張表度簽名，你份禮物三日後就會刻好。",
     "audio": "assets/audio/lines/j16-l8.mp3",
     "audioSlow": "assets/audio/lines/j16-l8-slow.mp3",
-    "say": "Of course. Please sign this form, and it'll be ready in three days."
+    "say": "Of course. Please sign this form, and it'll be ready in three days.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t13-l1",
@@ -5259,7 +5274,8 @@
     "glossYue": "可以。你喺應用程式改目的地，車費會更新。",
     "audio": "assets/audio/lines/d10-l6.mp3",
     "audioSlow": "assets/audio/lines/d10-l6-slow.mp3",
-    "say": "Sure. Change it in the app and the fare will update."
+    "say": "Sure. Change it in the app and the fare will update.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d10-l7",
@@ -5583,7 +5599,8 @@
     "glossYue": "可以，呢張係三十蚊嘅餐券。你喺呢度任何咖啡店都用得。",
     "audio": "assets/audio/lines/t14-l6.mp3",
     "audioSlow": "assets/audio/lines/t14-l6-slow.mp3",
-    "say": "Yes, here's a voucher for thirty dollars. You can use it at any [[kˌæfˈeɪ]] here."
+    "say": "Yes, here's a voucher for thirty dollars. You can use it at any [[kˌæfˈeɪ]] here.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t14-l7",
@@ -5759,7 +5776,8 @@
     "glossYue": "有啲鬆。可唔可以拆走兩節？",
     "audio": "assets/audio/lines/j18-l5.mp3",
     "audioSlow": "assets/audio/lines/j18-l5-slow.mp3",
-    "say": "It's a bit loose. Can you take out two links?"
+    "say": "It's a bit loose. Can you take out two links?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j18-l6",
@@ -5776,10 +5794,11 @@
     "speaker": "gus",
     "speakerLabel": "Gus",
     "text": "Great. When can I pick it up?",
-    "glossYue": "好。我幾時可以嚟取？",
+    "glossYue": "好呀。我幾時可以嚟攞返隻手錶？",
     "audio": "assets/audio/lines/j18-l7.mp3",
     "audioSlow": "assets/audio/lines/j18-l7-slow.mp3",
-    "say": "Great. When can I pick it up?"
+    "say": "Great. When can I pick it up?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j18-l8",
@@ -5869,7 +5888,8 @@
     "glossYue": "五日之內會郵寄到。你今日可以登記網上銀行。",
     "audio": "assets/audio/lines/d11-l8.mp3",
     "audioSlow": "assets/audio/lines/d11-l8-slow.mp3",
-    "say": "It'll arrive by post in five days. You can register for online banking today."
+    "say": "It'll arrive by post in five days. You can register for online banking today.",
+    "kokoroSpeaker": 5
   },
   {
     "id": "d12-l1",
@@ -6152,10 +6172,11 @@
     "speaker": "mira",
     "speakerLabel": "Mira",
     "text": "Yes. We can add that message. When do you want to pick it up?",
-    "glossYue": "可以。我哋可以加上句訊息。你想幾時取？",
+    "glossYue": "可以。我哋可以寫埋嗰句祝福語。你想幾時嚟攞蛋糕？",
     "audio": "assets/audio/lines/r14-l4.mp3",
     "audioSlow": "assets/audio/lines/r14-l4-slow.mp3",
-    "say": "Yes. We can add that message. When do you want to pick it up?"
+    "say": "Yes. We can add that message. When do you want to pick it up?",
+    "kokoroSpeaker": 0
   },
   {
     "id": "r14-l5",
@@ -6271,11 +6292,12 @@
     "id": "j19-l8",
     "speaker": "ida",
     "speakerLabel": "Ida",
-    "text": "Yes. The report is from a lab. It is not a brand name.",
-    "glossYue": "係。報告嚟自一間實驗室。佢唔係品牌名。",
+    "text": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+    "glossYue": "係。報告上面個名話你知係邊間實驗室做鑑定。嗰個唔係品牌名。",
     "audio": "assets/audio/lines/j19-l8.mp3",
     "audioSlow": "assets/audio/lines/j19-l8-slow.mp3",
-    "say": "Yes. The report is from a lab. It is not a brand name."
+    "say": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "t16-l1",
@@ -6461,7 +6483,8 @@
     "glossYue": "呢隻手鐲係九九九金。我用克嚟秤。",
     "audio": "assets/audio/lines/j20-l2.mp3",
     "audioSlow": "assets/audio/lines/j20-l2-slow.mp3",
-    "say": "This bangle is nine nine nine. I will weigh it in grams."
+    "say": "This bangle is nine nine nine. I will weigh it in grams.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j20-l3",
@@ -6499,10 +6522,11 @@
     "speaker": "ida",
     "speakerLabel": "Ida",
     "text": "Yes. I can trade that chain and note it on the receipt.",
-    "glossYue": "可以。呢條鏈可以換購，我會寫低喺收據。",
+    "glossYue": "可以。我哋可以收返條舊鏈換購，再喺收據上面列明換購詳情。",
     "audio": "assets/audio/lines/j20-l6.mp3",
     "audioSlow": "assets/audio/lines/j20-l6-slow.mp3",
-    "say": "Yes. I can trade that chain and note it on the receipt."
+    "say": "Yes. I can trade that chain and note it on the receipt.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j20-l7",
@@ -7478,7 +7502,8 @@
     "glossYue": "如果承保人星期一朝早要我哋過去，收費係幾多？",
     "audio": "assets/audio/lines/j23-l7.mp3",
     "audioSlow": "assets/audio/lines/j23-l7-slow.mp3",
-    "say": "What is the fee if the [[ˈʌndɚˌɹaɪtɚ]] wants us in on Monday morning?"
+    "say": "What is the fee if the [[ˈʌndɚˌɹaɪtɚ]] wants us in on Monday morning?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j23-l8",
@@ -7682,7 +7707,8 @@
     "glossYue": "如果採購將差額留喺三月書面帳簿入面，你會唔會批核成個差額？",
     "audio": "assets/audio/lines/w15-l3.mp3",
     "audioSlow": "assets/audio/lines/w15-l3-slow.mp3",
-    "say": "Will you approve the full variance if procurement keeps it inside the written March ledger?"
+    "say": "Will you approve the full variance if procurement keeps it inside the written March ledger?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "w15-l4",
@@ -7764,7 +7790,8 @@
     "glossYue": "如果我每個星期都戴，鍍銠可唔可以保持光亮？",
     "audio": "assets/audio/lines/j24-l3.mp3",
     "audioSlow": "assets/audio/lines/j24-l3-slow.mp3",
-    "say": "Will rhodium plating keep it bright if I wear it every week?"
+    "say": "Will rhodium plating keep it bright if I wear it every week?",
+    "kokoroSpeaker": 5
   },
   {
     "id": "j24-l4",
@@ -7774,7 +7801,8 @@
     "glossYue": "鍍銠可以保持光亮。星期五中午可以喺度做。",
     "audio": "assets/audio/lines/j24-l4.mp3",
     "audioSlow": "assets/audio/lines/j24-l4-slow.mp3",
-    "say": "Rhodium plating will keep it bright. Friday noon is fine here."
+    "say": "Rhodium plating will keep it bright. Friday noon is fine here.",
+    "kokoroSpeaker": 0
   },
   {
     "id": "j24-l5",

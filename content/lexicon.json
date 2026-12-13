@@ -1665,11 +1665,12 @@
           "yue": "佢有冇對住相機笑？",
           "audio": "assets/audio/words/smile-verb-md0.mp3",
           "audioSlow": "assets/audio/words/smile-verb-md0-slow.mp3",
-          "audioTextSha256": "0a531c045ae94ba81dadf87f0221202708adb091120f611312a8b2fdfdb2237c"
+          "audioTextSha256": "0a531c045ae94ba81dadf87f0221202708adb091120f611312a8b2fdfdb2237c",
+          "kokoroSpeaker": 5
         },
         {
           "en": "Yes. She smiled once.",
-          "yue": "有，笑咗一次。",
+          "yue": "有呀，佢笑咗一次。",
           "audio": "assets/audio/words/smile-verb-md1.mp3",
           "audioSlow": "assets/audio/words/smile-verb-md1-slow.mp3",
           "audioTextSha256": "492ddf8e8d2ca68a3297a31f1922fa11a3858311ffcb5d67e22c5b6b1352666e"
@@ -1688,7 +1689,8 @@
           "yue": "佢有冇對住相機笑？",
           "audio": "assets/audio/words/smile-verb-md0.mp3",
           "audioSlow": "assets/audio/words/smile-verb-md0-slow.mp3",
-          "audioTextSha256": "0a531c045ae94ba81dadf87f0221202708adb091120f611312a8b2fdfdb2237c"
+          "audioTextSha256": "0a531c045ae94ba81dadf87f0221202708adb091120f611312a8b2fdfdb2237c",
+          "kokoroSpeaker": 5
         }
       ]
     },
@@ -4406,7 +4408,8 @@
           "yue": "係呀。呢個扣都好滑。",
           "audio": "assets/audio/words/this-det-md1.mp3",
           "audioSlow": "assets/audio/words/this-det-md1-slow.mp3",
-          "audioTextSha256": "e27505006acd34b7a9be6a4af2ce461437faef0ec84760db3db5e908ada5ac74"
+          "audioTextSha256": "e27505006acd34b7a9be6a4af2ce461437faef0ec84760db3db5e908ada5ac74",
+          "kokoroSpeaker": 3
         }
       ],
       "examples": [
@@ -4559,7 +4562,7 @@
           "audio": "assets/audio/words/your-det-md1.mp3",
           "audioSlow": "assets/audio/words/your-det-md1-slow.mp3",
           "audioTextSha256": "01663f207eb8ab756205e573a819a1f2a6d9d7186abf1f8cfc1d0ad5c3d80cd6",
-          "kokoroSpeaker": 2
+          "kokoroSpeaker": 6
         }
       ],
       "examples": [
@@ -4617,7 +4620,7 @@
       "senseMismatch": false,
       "cmuLemma": "we",
       "phrase": false,
-      "audioSha256": "4ecb238745d612263f671dbb66fbd46697d694ce42c342699d7d60c517032faa",
+      "audioSha256": "a5cea2a78a45a1f7ae91f5ecab822378c561c79a4208c34c1005dac52ea7bc5c",
       "miniDialogue": [
         {
           "en": "We need two seats together.",
@@ -4642,7 +4645,8 @@
           "yue": "我哋有一隻好靚嘅戒指。",
           "audio": "assets/audio/words/we-pron.mp3",
           "audioSlow": "assets/audio/words/we-pron-slow.mp3",
-          "audioTextSha256": "4ba87dbf4c47bce046fdab50bb3b3d05daa2454e0f0e176e912a1e871b663d54"
+          "audioTextSha256": "4ba87dbf4c47bce046fdab50bb3b3d05daa2454e0f0e176e912a1e871b663d54",
+          "kokoroSpeaker": 0
         },
         {
           "en": "We need two seats together.",
@@ -4652,7 +4656,8 @@
           "audioTextSha256": "405097387cf58e881d3b3d06a8b2475e5c9096b05c1c501324a2314efb118f2d",
           "kokoroSpeaker": 5
         }
-      ]
+      ],
+      "kokoroSpeaker": 0
     },
     {
       "id": "it-pron",
@@ -8293,7 +8298,8 @@
           "yue": "呢對耳環減緊價？",
           "audio": "assets/audio/words/these-det-md0.mp3",
           "audioSlow": "assets/audio/words/these-det-md0-slow.mp3",
-          "audioTextSha256": "cdbbce7881c75391446f482eabb94ba740c41b71f06c3ae7a3a0b3fec8792693"
+          "audioTextSha256": "cdbbce7881c75391446f482eabb94ba740c41b71f06c3ae7a3a0b3fec8792693",
+          "kokoroSpeaker": 0
         },
         {
           "en": "These are thirty percent off.",
@@ -8317,7 +8323,8 @@
           "yue": "呢對耳環減緊價？",
           "audio": "assets/audio/words/these-det-md0.mp3",
           "audioSlow": "assets/audio/words/these-det-md0-slow.mp3",
-          "audioTextSha256": "cdbbce7881c75391446f482eabb94ba740c41b71f06c3ae7a3a0b3fec8792693"
+          "audioTextSha256": "cdbbce7881c75391446f482eabb94ba740c41b71f06c3ae7a3a0b3fec8792693",
+          "kokoroSpeaker": 0
         }
       ],
       "usageNotes": "these 配複數名詞，例如 these earrings。單數用 this，例如 this earring。比較 These are nice. 同 This is nice.",
@@ -11971,7 +11978,7 @@
         },
         {
           "en": "Ask them all before you pay the deposit.",
-          "yue": "交按金之前一次問晒。",
+          "yue": "畀按金之前，嗰三個問題全部都要問清楚。",
           "audio": "assets/audio/words/three-num-md1.mp3",
           "audioSlow": "assets/audio/words/three-num-md1-slow.mp3",
           "audioTextSha256": "2ea9406b5dc5e24309d99725d1585ddfd906d7a139273c739a8578df3f4e2469"
@@ -15257,7 +15264,7 @@
         },
         {
           "en": "Yes. It saves us half an hour.",
-          "yue": "係呀，可以慳半個鐘。",
+          "yue": "係呀，搭快車可以幫我哋慳半個鐘。",
           "audio": "assets/audio/words/much-adv-md1.mp3",
           "audioSlow": "assets/audio/words/much-adv-md1-slow.mp3",
           "audioTextSha256": "dc988970293e99888853ecc5db60256e58023445deb862db20c67a2e8ca85438"
@@ -18888,7 +18895,7 @@
         },
         {
           "en": "Walk a lap and see how they feel.",
-          "yue": "行一圈睇下感覺點。",
+          "yue": "行一圈，睇吓對靴着得舒唔舒服。",
           "audio": "assets/audio/words/perfect-adj-md1.mp3",
           "audioSlow": "assets/audio/words/perfect-adj-md1-slow.mp3",
           "audioTextSha256": "a9fbdaca61f9ba8bf83f1b37daa7d4030d719831f43af0eb068974926c436a80"
@@ -27484,7 +27491,7 @@
         },
         {
           "en": "Can you split the check between the three of us?",
-          "yue": "張單可唔可以三個人分開畀？",
+          "yue": "可唔可以將張單分開，等我哋三個各自畀錢？",
           "audio": "assets/audio/words/check-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/check-noun-ex3-slow.mp3",
           "audioTextSha256": "836137f2af2a001a72e1843922c2a0f06dc25a2e963ce4bbbfa3d802604bbe58"
@@ -28749,7 +28756,8 @@
           "yue": "好呀，麻煩叫佢覆我電話。",
           "audio": "assets/audio/words/message-noun-md1.mp3",
           "audioSlow": "assets/audio/words/message-noun-md1-slow.mp3",
-          "audioTextSha256": "e9b1c5fcac2c2d332dd72df06faa876068fba8d6d35713a468814942b35583cc"
+          "audioTextSha256": "e9b1c5fcac2c2d332dd72df06faa876068fba8d6d35713a468814942b35583cc",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -29377,7 +29385,8 @@
           "yue": "佢得閒就覆你電話。",
           "audio": "assets/audio/words/return-your-call-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/return-your-call-phrase-md1-slow.mp3",
-          "audioTextSha256": "404d5bbe86487a22d77b4524398da75f94344045bd8e23263ec8a56f7e2873f7"
+          "audioTextSha256": "404d5bbe86487a22d77b4524398da75f94344045bd8e23263ec8a56f7e2873f7",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -31511,7 +31520,7 @@
         },
         {
           "en": "Could you move us to a quieter room if this one stays noisy?",
-          "yue": "如果呢間繼續咁嘈，可唔可以換間靜啲嘅房呀？",
+          "yue": "如果呢間房繼續咁嘈，可唔可以幫我哋換間靜啲嘅房？",
           "audio": "assets/audio/words/noisy-adj-md1.mp3",
           "audioSlow": "assets/audio/words/noisy-adj-md1-slow.mp3",
           "audioTextSha256": "5e5d44660f5742e43016bc3cce9b2042f2a7e7c1fd265cb2579a136201a3b466"
@@ -32151,7 +32160,8 @@
           "yue": "佢喺期限之前跟進。",
           "audio": "assets/audio/words/following-up-phrase-md1.mp3",
           "audioSlow": "assets/audio/words/following-up-phrase-md1-slow.mp3",
-          "audioTextSha256": "ba8e6d820d7de46dabae57f1307bddb71cd93757d78db4c67b208dabe3def2e8"
+          "audioTextSha256": "ba8e6d820d7de46dabae57f1307bddb71cd93757d78db4c67b208dabe3def2e8",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -37668,7 +37678,8 @@
           "audio": "assets/audio/words/business-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/business-noun-ex3-slow.mp3",
           "say": "He came on business for a three-day factory inspection.",
-          "audioTextSha256": "517bbcbafa311ea7f5a147a39da95e858251a79535ff0e455eb95947dc9a3d9e"
+          "audioTextSha256": "517bbcbafa311ea7f5a147a39da95e858251a79535ff0e455eb95947dc9a3d9e",
+          "kokoroSpeaker": 5
         }
       ],
       "miniDialogue": [
@@ -39645,7 +39656,7 @@
         },
         {
           "en": "Guests will notice the earrings, since they are a real statement.",
-          "yue": "啲賓客會留意對耳環，因為真係搶眼款。",
+          "yue": "啲賓客會留意到呢對耳環，因為對耳環好搶眼。",
           "audio": "assets/audio/words/statement-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/statement-noun-ex3-slow.mp3",
           "say": "Guests will notice the earrings, since they are a real statement.",
@@ -40354,7 +40365,8 @@
           "audio": "assets/audio/words/commute-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/commute-noun-ex3-slow.mp3",
           "say": "His commute across the harbour takes nearly fifty minutes.",
-          "audioTextSha256": "5c9f7569b1c2d5a5f12b862a0694f678bd69230413c8a39baed78b2e26aee6fa"
+          "audioTextSha256": "5c9f7569b1c2d5a5f12b862a0694f678bd69230413c8a39baed78b2e26aee6fa",
+          "kokoroSpeaker": 5
         }
       ],
       "miniDialogue": [
@@ -42634,7 +42646,8 @@
           "audio": "assets/audio/words/sincere-adj-ex3.mp3",
           "audioSlow": "assets/audio/words/sincere-adj-ex3-slow.mp3",
           "say": "Her sincere thanks made the tired kitchen team smile.",
-          "audioTextSha256": "e551713877f154ce2261add01086d77d2d661ace5554adf5564973c04183ff3f"
+          "audioTextSha256": "e551713877f154ce2261add01086d77d2d661ace5554adf5564973c04183ff3f",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -46550,7 +46563,8 @@
           "audio": "assets/audio/words/ordered-verb-ex2.mp3",
           "audioSlow": "assets/audio/words/ordered-verb-ex2-slow.mp3",
           "say": "She ordered the fish and a glass of water.",
-          "audioTextSha256": "892e74750f9e8fefb54c6c94794f5b8ba16378e14d31d0d45bad08c2ea138e9f"
+          "audioTextSha256": "892e74750f9e8fefb54c6c94794f5b8ba16378e14d31d0d45bad08c2ea138e9f",
+          "kokoroSpeaker": 0
         },
         {
           "en": "We ordered extra rice after the soup arrived.",
@@ -47804,7 +47818,8 @@
           "audio": "assets/audio/words/bilingual-adj-ex3.mp3",
           "audioSlow": "assets/audio/words/bilingual-adj-ex3-slow.mp3",
           "say": "Being bilingual helps her serve guests in both languages.",
-          "audioTextSha256": "acb18d39d9ccba05c196a49c3f01ec68cb28abc42d1fd63cf2383bfc3364e881"
+          "audioTextSha256": "acb18d39d9ccba05c196a49c3f01ec68cb28abc42d1fd63cf2383bfc3364e881",
+          "kokoroSpeaker": 6
         }
       ],
       "miniDialogue": [
@@ -47980,7 +47995,8 @@
           "audio": "assets/audio/words/english-noun-ex3.mp3",
           "audioSlow": "assets/audio/words/english-noun-ex3-slow.mp3",
           "say": "He practises [[ˈɪŋɡlɪʃ]] by describing each dish to tourists.",
-          "audioTextSha256": "f62ea13564f4bc810cc2b23fb9ea528f703ae028265369f6132dc937581ec327"
+          "audioTextSha256": "f62ea13564f4bc810cc2b23fb9ea528f703ae028265369f6132dc937581ec327",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -48243,7 +48259,8 @@
           "audio": "assets/audio/words/looking-for-phrase-ex3.mp3",
           "audioSlow": "assets/audio/words/looking-for-phrase-ex3-slow.mp3",
           "say": "Weekend shifts at a neighbourhood bakery are what she is looking for.",
-          "audioTextSha256": "a441a72fae7f547b5245b57e3097bc525a5a60e97f5069c51da967f5aa33be63"
+          "audioTextSha256": "a441a72fae7f547b5245b57e3097bc525a5a60e97f5069c51da967f5aa33be63",
+          "kokoroSpeaker": 0
         }
       ],
       "miniDialogue": [
@@ -48416,8 +48433,9 @@
           "yue": "佢哋今朝取消咗你嘅申請。",
           "audio": "assets/audio/words/cancelled-verb-ex3.mp3",
           "audioSlow": "assets/audio/words/cancelled-verb-ex3-slow.mp3",
-          "say": "They [[ˈkænsəld]] your request this morning.",
-          "audioTextSha256": "b0c36d30c61404216aad20c7363e18185abad91f64f995fc14f5dd276dbc45dd"
+          "say": "They cancelled your request this morning.",
+          "audioTextSha256": "406b295cbf757b50f9a52e43600aa98ba479b8a927e14e5cba1da8ee056407e1",
+          "kokoroSpeaker": 5
         }
       ],
       "miniDialogue": [
@@ -49052,7 +49070,8 @@
           "yue": "佢候補等咗一個鐘。",
           "audio": "assets/audio/words/standby-noun-md1.mp3",
           "audioSlow": "assets/audio/words/standby-noun-md1-slow.mp3",
-          "audioTextSha256": "818283bf5f39735975763db2b297e6543acfa27f255a371ac6bd8c6ab607c32d"
+          "audioTextSha256": "818283bf5f39735975763db2b297e6543acfa27f255a371ac6bd8c6ab607c32d",
+          "kokoroSpeaker": 0
         }
       ]
     },
@@ -51317,11 +51336,12 @@
         },
         {
           "en": "They will deliver your order after three.",
-          "yue": "三點後會送你訂嘅貨。",
+          "yue": "佢哋三點後會送你訂嘅貨。",
           "audio": "assets/audio/words/deliver-verb-ex3.mp3",
           "audioSlow": "assets/audio/words/deliver-verb-ex3-slow.mp3",
           "say": "They will deliver your order after three.",
-          "audioTextSha256": "416b924aaca6d2498375fb4a4cb9d4527a3ec13864d59bf08ae11fd7b237c7a1"
+          "audioTextSha256": "416b924aaca6d2498375fb4a4cb9d4527a3ec13864d59bf08ae11fd7b237c7a1",
+          "kokoroSpeaker": 5
         }
       ],
       "miniDialogue": [

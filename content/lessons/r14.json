@@ -90,11 +90,12 @@
       "speaker": "mira",
       "speakerLabel": "Mira",
       "text": "Yes. We can add that message. When do you want to pick it up?",
-      "glossYue": "可以。我哋可以加上句訊息。你想幾時取？",
+      "glossYue": "可以。我哋可以寫埋嗰句祝福語。你想幾時嚟攞蛋糕？",
       "audio": "assets/audio/lines/r14-l4.mp3",
       "audioSlow": "assets/audio/lines/r14-l4-slow.mp3",
       "say": "Yes. We can add that message. When do you want to pick it up?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "r14-l5",
@@ -193,7 +194,7 @@
     {
       "prompt": "Hi. I'd like a cake in a size for ten people, please. 呢句即係點？",
       "choices": [
-        "可以。我哋可以加上句訊息。你想幾時取？",
+        "可以。我哋可以寫埋嗰句祝福語。你想幾時嚟攞蛋糕？",
         "你好。我想要一個夠十個人食嘅蛋糕",
         "有，我會加八枝蠟燭。二百蚊訂金可以留住個蛋糕"
       ],
@@ -202,7 +203,7 @@
     {
       "prompt": "Yes. We can add that message. When do you want to pick it up? 即係問緊咩？",
       "choices": [
-        "可以。我哋可以加上句訊息。你想幾時取？",
+        "可以。我哋可以寫埋嗰句祝福語。你想幾時嚟攞蛋糕？",
         "好。我可唔可以用卡付訂金？",
         "你好。我想要一個夠十個人食嘅蛋糕"
       ],
@@ -222,7 +223,7 @@
     {
       "pattern": "Yes. We can add that ___. When do you want to pick it up?",
       "example": "Yes. We can add that message. When do you want to pick it up?",
-      "glossYue": "可以。我哋可以加上句訊息。你想幾時取？",
+      "glossYue": "可以。我哋可以寫埋嗰句祝福語。你想幾時嚟攞蛋糕？",
       "answer": "message",
       "choices": [
         "message",

@@ -444,20 +444,20 @@
     },
     "assets/audio/words/your-det-md1.mp3": {
       "caption": "Here it is. Is your lane for this flight?",
-      "speaker": 2,
+      "speaker": 6,
       "normal": {
-        "sha256": "0ae92c1005f603ef4af952d640bd0b80af5c471b162f0f4e1f9cf2e8005aa0a3",
+        "sha256": "a4234e8d1f5abe101f919c607d2d761f40c0473d4f4069d4fab03933b8fbdfe9",
         "transcripts": {
-          "base.en": "Here it is, is your lane for this flight.",
-          "small.en": "Here it is, is your lane for this flight.",
-          "parakeet": "Here it is, is your lane for this flight"
+          "base.en": "Here it is, is your lane for this flight?",
+          "small.en": "Here it is, is your lane for this flight?",
+          "parakeet": "Here it is, is your lane for this flight."
         }
       },
       "slow": {
-        "sha256": "a96dc1a34c494e419bda39492457b7ffdcc81a4687bf72356ef6f58d05edb376",
+        "sha256": "a56c1cbffb46933202b911dad32af475e38962b15ea4bc9d746e7077ef5cdd8b",
         "transcripts": {
           "base.en": "Here it is, is your lane for this flight?",
-          "small.en": "Here it is, is your lane for this flight.",
+          "small.en": "Here it is. Is your lane for this flight?",
           "parakeet": "Here it is, is your lane for this flight."
         }
       }
@@ -579,6 +579,906 @@
           "base.en": "Do they have any pork in them?",
           "small.en": "Do they have any pork in them?",
           "parakeet": "Do they have any pork in them?"
+        }
+      }
+    },
+    "assets/audio/words/smile-verb-md0.mp3": {
+      "caption": "Did she smile at the camera?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "7c383b47f216f6dd4cf421dbacc5d3b111c045372ae42f5c3c9f1a42f9e6da62",
+        "transcripts": {
+          "base.en": "Did she smile at the camera?",
+          "small.en": "Did she smile at the camera?",
+          "parakeet": "Did she smile at the camera?"
+        }
+      },
+      "slow": {
+        "sha256": "039ce9ca19dbcbfc4bacbe36de0fd2d5a5a99f90a8571b3823d07178192e30f3",
+        "transcripts": {
+          "base.en": "Did she smile at the camera?",
+          "small.en": "Did she smile at the camera?",
+          "parakeet": "Did she smile at the camera?"
+        }
+      }
+    },
+    "assets/audio/words/following-up-phrase-md1.mp3": {
+      "caption": "She is following up before the deadline.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "7c3c27c624df418aa45f4885777d01771e772ad9132c23526769e68ed9a25723",
+        "transcripts": {
+          "base.en": "She is following up before the deadline.",
+          "small.en": "She is following up before the deadline.",
+          "parakeet": "She is following up before the deadline."
+        }
+      },
+      "slow": {
+        "sha256": "23879f4e2e960804473d4396e09c975f48d8c4a7987b82ba4fa6e382f382dea3",
+        "transcripts": {
+          "base.en": "She is following up before the deadline.",
+          "small.en": "She is following up before the deadline.",
+          "parakeet": "She is following up before the deadline."
+        }
+      }
+    },
+    "assets/audio/words/looking-for-phrase-ex3.mp3": {
+      "caption": "Weekend shifts at a neighbourhood bakery are what she is looking for.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "a3237b8c52c3773914885695395cfa551c2fe200997f0cd720e41fc608e23562",
+        "transcripts": {
+          "base.en": "Weekend shifts at a neighborhood bakery are what she is looking for.",
+          "small.en": "Weekend shifts at a neighborhood bakery are what she is looking for.",
+          "parakeet": "Weekend shifts at a neighborhood bakery are what she is looking for."
+        }
+      },
+      "slow": {
+        "sha256": "a394d52619253cfe89de053e265582be793711f6a4719746a1c159c1778e48e5",
+        "transcripts": {
+          "base.en": "Weekend shifts at a neighborhood bakery are what she is looking for.",
+          "small.en": "Weekend shifts at a neighborhood bakery are what she is looking for.",
+          "parakeet": "Weekend shifts at a neighborhood bakery are what she is looking for."
+        }
+      }
+    },
+    "assets/audio/lines/j5-l1.mp3": {
+      "caption": "Would you like to try this ring on and see it in the mirror?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "485c6484fc7e32666ca2997716e887cf198c9a9f8d5c0c0b5bbdc6b76e414254",
+        "transcripts": {
+          "base.en": "Would you like to try this ring on and see it in the mirror?",
+          "small.en": "Would you like to try this ring on and see it in the mirror?",
+          "parakeet": "Would you like to try this ring on and see it in the mirror?"
+        }
+      },
+      "slow": {
+        "sha256": "b7427a56e1db07ed81e126d549b97b5b88b01927178873a12c8bacc019328331",
+        "transcripts": {
+          "base.en": "Would you like to try this ring on and see it in the mirror?",
+          "small.en": "Would you like to try this ring on and see it in the mirror?",
+          "parakeet": "Would you like to try this ring on and see it in the mirror?"
+        }
+      }
+    },
+    "assets/audio/lines/j7-l1.mp3": {
+      "caption": "Here's your total. Let me read it out so you can check.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "6864662cb7e78474181bb69cd763cb1fc945c024879633f6ab029ca858237b77",
+        "transcripts": {
+          "base.en": "Here's your total, let me read it out so you can check.",
+          "small.en": "Here's your total. Let me read it out so you can check.",
+          "parakeet": "Here's your total, let me read it out so you can check."
+        }
+      },
+      "slow": {
+        "sha256": "46080cf3eec3006f6be46744e4c362007141552ac0f62155d231bb9d12037910",
+        "transcripts": {
+          "base.en": "Here's your total. Let me read it out so you can check.",
+          "small.en": "Here's your total. Let me read it out so you can check.",
+          "parakeet": "Here's your total. Let me read it out so you can check."
+        }
+      }
+    },
+    "assets/audio/lines/r5-l2.mp3": {
+      "caption": "We can split it into two checks, or you can pay together.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "690c104d5aed636f6f27d33b738903b600b27006a7655430a0bd85e7f135bc16",
+        "transcripts": {
+          "base.en": "We can split it into two checks, or you can pay together.",
+          "small.en": "We can split it into two checks, or you can pay together.",
+          "parakeet": "We can split it into two checks, or you can pay together."
+        }
+      },
+      "slow": {
+        "sha256": "899ff215bbea540adc4101a467f8f8a80ac82b0d2229cbce6a030e5b3dd79cfd",
+        "transcripts": {
+          "base.en": "We can split it into two checks, or you can pay together.",
+          "small.en": "We can split it into two checks, or you can pay together.",
+          "parakeet": "We can split it into two checks, or you can pay together."
+        }
+      }
+    },
+    "assets/audio/lines/j12-l7.mp3": {
+      "caption": "Can you reserve a similar gold piece, and will you hold it under the name Mei?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "744a2fa29ae8f762fe0e42bc652eb371adeb77c279053aae833b4c12cf68dfed",
+        "transcripts": {
+          "base.en": "Can you reserve a similar gold piece, and will you hold it under the name May?",
+          "small.en": "Can you reserve a similar gold piece, and will you hold it under the name \"May\"?",
+          "parakeet": "Can you reserve a similar gold piece, and will you hold it under the name May?"
+        }
+      },
+      "slow": {
+        "sha256": "518eb24f3028320d951745bde53ad95970712f95596002bec90a2aa17998747f",
+        "transcripts": {
+          "base.en": "Can you reserve a similar gold piece, and will you hold it under the name May?",
+          "small.en": "Can you reserve a similar gold piece and will you hold it under the name may?",
+          "parakeet": "Can you reserve a similar gold piece, and will you hold it under the name May?"
+        }
+      }
+    },
+    "assets/audio/lines/r8-l8.mp3": {
+      "caption": "Thank you. I'll wait at the office door until it arrives.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "b3de8229a7b45af8f78cdc5b169cf378270543003ad67078bc957fdd5d2ba795",
+        "transcripts": {
+          "base.en": "Thank you, I'll wait at the office door until it arrives.",
+          "small.en": "Thank you. I'll wait at the office door until it arrives.",
+          "parakeet": "Thank you. I'll wait at the office door until it arrives."
+        }
+      },
+      "slow": {
+        "sha256": "eb76f1657c39f3a4e948ce2240f76b3e2f7a6f62a084f40c005a31e9408e741a",
+        "transcripts": {
+          "base.en": "Thank you, I'll wait at the office door until it arrives.",
+          "small.en": "Thank you. I'll wait at the office door until it arrives.",
+          "parakeet": "Thank you. I'll wait at the office door until it arrives."
+        }
+      }
+    },
+    "assets/audio/lines/t10-l3.mp3": {
+      "caption": "It is a blue suitcase with a red ribbon.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "8fd2154fe349bbbd2c533f9696ac3d8014577e2d005f93384ea15984b7c978eb",
+        "transcripts": {
+          "base.en": "It is a blue suitcase with a red ribbon.",
+          "small.en": "It is a blue suitcase with a red ribbon.",
+          "parakeet": "It is a blue suitcase with a red ribbon."
+        }
+      },
+      "slow": {
+        "sha256": "cd6d930386537def7b4016ce316667a3fede44062861796c71ad1bb587e2f842",
+        "transcripts": {
+          "base.en": "It is a blue suit case with a red ribbon.",
+          "small.en": "It is a blue suitcase with a red ribbon.",
+          "parakeet": "It is a blue suit case with a red ribbon."
+        }
+      }
+    },
+    "assets/audio/lines/j15-l4.mp3": {
+      "caption": "We can make the ring half a size larger, and you can collect it on Saturday at four.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "6e1f8fc5bfd45c8819ef8345e96ea561544b1b68103a8402ddf524cb855d2e75",
+        "transcripts": {
+          "base.en": "We can make the ring half a size larger, and you can collect it on Saturday at 4. //",
+          "small.en": "We can make the ring half a size larger, and you can collect it on Saturday at 4.",
+          "parakeet": "We can make the ring half a size larger, and you can collect it on Saturday at four."
+        }
+      },
+      "slow": {
+        "sha256": "25f3b558a78354c4d2d2ba4b072db6d5ca6d0f960bac6a5dab20cb03545b31d1",
+        "transcripts": {
+          "base.en": "We can make the ring half a size larger, and you can collect it on Saturday at 4.",
+          "small.en": "We can make the ring half a size larger, and you can collect it on Saturday at 4.",
+          "parakeet": "We can make the ring half a size larger, and you can collect it on Saturday at four."
+        }
+      }
+    },
+    "assets/audio/lines/j15-l5.mp3": {
+      "caption": "How long does the warranty work take, and may I collect it on Saturday?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "d35a67955ddb5d2e21c739d67166a4c49dd2549f6fe57bb3af6cea093c525746",
+        "transcripts": {
+          "base.en": "How long does the warranty work take, and may I collect it on Saturday? //",
+          "small.en": "How long does the warranty work take and may I collect it on Saturday?",
+          "parakeet": "How long does the warranty work take, and may I collect it on Saturday?"
+        }
+      },
+      "slow": {
+        "sha256": "ac2c8ba38d76c2ed8c8568e5a88340bee70870080036314e7e51c2c860a87592",
+        "transcripts": {
+          "base.en": "How long does the warranty work take, and may I collect it on Saturday? //",
+          "small.en": "How long does the warranty work take, and may I collect it on Saturday?",
+          "parakeet": "How long does the warranty work take, and may I collect it on Saturday?"
+        }
+      }
+    },
+    "assets/audio/lines/d9-l8.mp3": {
+      "caption": "The temporary limit is two thousand dollars, and it lasts for one working day.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "90bb860f84555ba4b2c63d429cc0e3614867b89c1d7fa09d6918694e46fae95e",
+        "transcripts": {
+          "base.en": "The temporary limit is $2,000, and it lasts for one working day.",
+          "small.en": "The temporary limit is $2,000, and it lasts for one working day.",
+          "parakeet": "The temporary limit is two thousand dollars, and it lasts for one working day."
+        }
+      },
+      "slow": {
+        "sha256": "cecb0237c33943bfae2718fea54b94e09982f608d9a2f1a3dfb0c54b91094d06",
+        "transcripts": {
+          "base.en": "The temporary limit is $2,000, and it lasts for one working day.",
+          "small.en": "The temporary limit is $2,000, and it lasts for one working day.",
+          "parakeet": "The temporary limit is two thousand dollars, and it lasts for one working day."
+        }
+      }
+    },
+    "assets/audio/lines/j16-l8.mp3": {
+      "caption": "Of course. Please sign this form, and it'll be ready in three days.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "b5af3512f443b65273cfa05791157bf257faf725efb372fcd933d11d22625681",
+        "transcripts": {
+          "base.en": "Of course, please sign this form, and it'll be ready in three days.",
+          "small.en": "Of course, please sign this form, and it'll be ready in three days.",
+          "parakeet": "Of course, please sign this form, and it'll be ready in three days."
+        }
+      },
+      "slow": {
+        "sha256": "9fa62156a90fc0a728556d01b580931250296743dd1f1e18ea96c3e689b7e70e",
+        "transcripts": {
+          "base.en": "Of course, please sign this form, and it'll be ready in three days.",
+          "small.en": "Of course, please sign this form and it'll be ready in three days.",
+          "parakeet": "Of course please sign this form, and it'll be ready in three days."
+        }
+      }
+    },
+    "assets/audio/lines/d10-l6.mp3": {
+      "caption": "Sure. Change it in the app and the fare will update.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "182c3877688f77e7ba60e535ee9123099d8914c5949a0bf3cf549e9ce271b4f4",
+        "transcripts": {
+          "base.en": "Sure, change it in the app and the fare will update.",
+          "small.en": "Sure, change it in the app and the fare will update.",
+          "parakeet": "Sure, change it in the app and the fare will update."
+        }
+      },
+      "slow": {
+        "sha256": "46c395a3e9e9a16e1e54ca0a64de3f1eb9d4db3edf6a521b25905f131c281847",
+        "transcripts": {
+          "base.en": "Sure, change it in the app and the fare will update.",
+          "small.en": "Sure, change it in the app and the fare will update.",
+          "parakeet": "Sure. Change it in the app and the fare will update."
+        }
+      }
+    },
+    "assets/audio/lines/t14-l6.mp3": {
+      "caption": "Yes, here's a voucher for thirty dollars. You can use it at any cafe here.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "ddb766c607315fa736547c5371525e545d580e6cb7af679ac5bb7dbf79811ba7",
+        "transcripts": {
+          "base.en": "Yes, here's a voucher for $30. You can use it at any cafe here.",
+          "small.en": "Yes, here's a voucher for $30. You can use it at any cafe here.",
+          "parakeet": "Yes, here's a voucher for thirty dollars. You can use it at any cafe here."
+        }
+      },
+      "slow": {
+        "sha256": "0d1818283c78d692f2cd58defa4d7ffe959d35d103dfa0a58fc00d92276aed7a",
+        "transcripts": {
+          "base.en": "Yes, here's a voucher for $30. You can use it at any cafe here.",
+          "small.en": "Yes, here's a voucher for $30. You can use it at any cafe here.",
+          "parakeet": "Yes, here's a voucher for thirty dollars. You can use it at any cafe here."
+        }
+      }
+    },
+    "assets/audio/lines/j18-l7.mp3": {
+      "caption": "Great. When can I pick it up?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "feef0688f6a15a9e2dddf13c45520fb669ca67e21226219a6e66bbc58a68b0b0",
+        "transcripts": {
+          "base.en": "Great, when can I pick it up? //",
+          "small.en": "Great, when can I pick it up?",
+          "parakeet": "Great, when can I pick it up?"
+        }
+      },
+      "slow": {
+        "sha256": "2cb732eadb5d65a35926ca859aec37026447759712dc5336234e1a81156a67d5",
+        "transcripts": {
+          "base.en": "Great when can I pick it up?",
+          "small.en": "Great, when can I pick it up?",
+          "parakeet": "Great, when can I pick it up?"
+        }
+      }
+    },
+    "assets/audio/lines/d11-l8.mp3": {
+      "caption": "It'll arrive by post in five days. You can register for online banking today.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "8977f7e6ff525020caee457f333d5abcf92fe9bfe716dd227c44cfbb943b326c",
+        "transcripts": {
+          "base.en": "It'll arrive by post in 5 days, you can register for online banking today.",
+          "small.en": "It'll arrive by post in five days. You can register for online banking today.",
+          "parakeet": "It'll arrive by post in five days. You can register for online banking today."
+        }
+      },
+      "slow": {
+        "sha256": "e9d13e685e2077218b16da960e500999c6a7558e973fa93343f28d3d6d76a352",
+        "transcripts": {
+          "base.en": "It'll arrive by post in 5 days, you can register for online banking today.",
+          "small.en": "It'll arrive by post in five days. You can register for online banking today.",
+          "parakeet": "It'll arrive by post in five days. You can register for online banking today."
+        }
+      }
+    },
+    "assets/audio/lines/r14-l4.mp3": {
+      "caption": "Yes. We can add that message. When do you want to pick it up?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "4b6528b6763b6b573ae8d84fbb6bace184fec7470bed08dbd95ed4c991267b43",
+        "transcripts": {
+          "base.en": "Yes, we can add that message. When do you want to pick it up?",
+          "small.en": "Yes, we can add that message. When do you want to pick it up?",
+          "parakeet": "Yes, we can add that message. When do you want to pick it up?"
+        }
+      },
+      "slow": {
+        "sha256": "ebf30c54b23167ea2437110fc6da49b9a5e9a1430be249b31a371f7e831a47ed",
+        "transcripts": {
+          "base.en": "Yes, we can add that message. When do you want to pick it up?",
+          "small.en": "Yes, we can add that message. When do you want to pick it up?",
+          "parakeet": "Yes, we can add that message. When do you want to pick it up?"
+        }
+      }
+    },
+    "assets/audio/lines/j20-l2.mp3": {
+      "caption": "This bangle is nine nine nine. I will weigh it in grams.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "6dc9640feccf21c3c73633e139bf0d0b120799617fd385efb03e06c060ba6c05",
+        "transcripts": {
+          "base.en": "This bangle is 999. I will weigh it in grams.",
+          "small.en": "This bangle is 999. I will weigh it in grams.",
+          "parakeet": "This bangle is nine nine nine. I will weigh it in grams."
+        }
+      },
+      "slow": {
+        "sha256": "519c685d9a8332065021789b0deef3d03eb7aad5bdcd917043fbb7a56732fe84",
+        "transcripts": {
+          "base.en": "This bangle is 999. I will weigh it in grams.",
+          "small.en": "This bangle is 999. I will weigh it in grams.",
+          "parakeet": "This bangle is nine nine nine. I will weigh it in grams."
+        }
+      }
+    },
+    "assets/audio/lines/j20-l6.mp3": {
+      "caption": "Yes. I can trade that chain and note it on the receipt.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "0964fa6f1011f5be5cf62d33f8d3d03bc07f7baef11b579de2d2e67ecf7bff66",
+        "transcripts": {
+          "base.en": "Yes, I can trade that chain and note it on the receipt.",
+          "small.en": "Yes, I can trade that chain and note it on the receipt.",
+          "parakeet": "Yes, I can trade that chain and note it on the receipt."
+        }
+      },
+      "slow": {
+        "sha256": "175342a1ef2c0f17dfeced72eb7b5873c6897c51683f4b3a8602e472fbce71f8",
+        "transcripts": {
+          "base.en": "Yes, I can trade that chain and note it on the receipt.",
+          "small.en": "Yes, I can trade that chain and note it on the receipt.",
+          "parakeet": "Yes, I can trade that chain and note it on the receipt."
+        }
+      }
+    },
+    "assets/audio/lines/w15-l3.mp3": {
+      "caption": "Will you approve the full variance if procurement keeps it inside the written March ledger?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "a04e14ec9ac9b358098f4a019e8b29f4023bfd2ba502ea9ecdb9f4d818520f80",
+        "transcripts": {
+          "base.en": "Will you approve the full variance if procurement keeps it inside the written March ledger? //",
+          "small.en": "Will you approve the full variance if procurement keeps it inside the written March ledger?",
+          "parakeet": "Will you approve the full variance if procurement keeps it inside the written March ledger?"
+        }
+      },
+      "slow": {
+        "sha256": "3adc7f9d2ef910811fe3c79742efeee74a31a1fa8ddbd6558dfd16344ffeec8f",
+        "transcripts": {
+          "base.en": "Will you approve the full variance if procurement keeps it inside the written March ledger?",
+          "small.en": "Will you approve the full variance if procurement keeps it inside the written March ledger?",
+          "parakeet": "Will you approve the full variance if procurement keeps it inside the written March ledger?"
+        }
+      }
+    },
+    "assets/audio/lines/j24-l3.mp3": {
+      "caption": "Will rhodium plating keep it bright if I wear it every week?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "491185f4261f99c39e06265fbfb276d4bd43d99ac0d05cb9576aa1f6d273c707",
+        "transcripts": {
+          "base.en": "Will Rody and Plating keep it bright if I wear it every week?",
+          "small.en": "Will rhodium plating keep it bright if I wear it every week?",
+          "parakeet": "Will rhodium plating keep it bright if I wear it every week?"
+        }
+      },
+      "slow": {
+        "sha256": "5aaee4b45bea34e73c3849303e6d068aeb92f3081717378c8e4c9cb59d1e1210",
+        "transcripts": {
+          "base.en": "Will Rodeum plating keep it bright if I wear it every week?",
+          "small.en": "Will rhodium plating keep it bright if I wear it every week?",
+          "parakeet": "Will rhodium plating keep it bright if I wear it every week?"
+        }
+      }
+    },
+    "assets/audio/lines/j24-l4.mp3": {
+      "caption": "Rhodium plating will keep it bright. Friday noon is fine here.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "f1d94517478243f7133a0eb113371125f07e720b59a1c9a7c213847d1227ec23",
+        "transcripts": {
+          "base.en": "Rodeum plating will keep it bright. Friday noon is fine here.",
+          "small.en": "Rhodium plating will keep it bright. Friday noon is fine here.",
+          "parakeet": "Rhodium plating will keep it bright. Friday noon is fine here."
+        }
+      },
+      "slow": {
+        "sha256": "3475de34ab2dfe33b5e126d49d214646873b674d25a86a8167b34545d8b9ddde",
+        "transcripts": {
+          "base.en": "Rodeum plating will keep it bright. Friday noon is fine here.",
+          "small.en": "Rhodium plating will keep it bright. Friday noon is fine here.",
+          "parakeet": "Rhodium plating will keep it bright. Friday noon is fine here."
+        }
+      }
+    },
+    "assets/audio/words/we-pron.mp3": {
+      "caption": "We have a very nice ring.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "a5cea2a78a45a1f7ae91f5ecab822378c561c79a4208c34c1005dac52ea7bc5c",
+        "transcripts": {
+          "base.en": "We have a very nice ring.",
+          "small.en": "We have a very nice ring.",
+          "parakeet": "We have a very nice ring."
+        }
+      },
+      "slow": {
+        "sha256": "ab0dbc6662660db5347119bee539313d280c5ad481d2e6a1aa99e0c8415b1699",
+        "transcripts": {
+          "base.en": "We have a very nice ring.",
+          "small.en": "We have a very nice ring.",
+          "parakeet": "We have a very nice ring."
+        }
+      }
+    },
+    "assets/audio/words/these-det-md0.mp3": {
+      "caption": "Are these earrings on sale?",
+      "speaker": 0,
+      "normal": {
+        "sha256": "f61875edcba970f265451b10a19225170cae3f161534ee02253eb9b624584238",
+        "transcripts": {
+          "base.en": "Are these earrings on sale?",
+          "small.en": "Are these earrings on sale?",
+          "parakeet": "Are these earrings on sale?"
+        }
+      },
+      "slow": {
+        "sha256": "73e39f506d035145c5e010707bd643b28eb28f1483fed20b998198da1b817894",
+        "transcripts": {
+          "base.en": "Are these earrings on sale?",
+          "small.en": "Are these earrings on sale?",
+          "parakeet": "Are these earrings on sale?"
+        }
+      }
+    },
+    "assets/audio/words/cancelled-verb-ex3.mp3": {
+      "caption": "They cancelled your request this morning.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "35ec89964c40bb6e7b2d2c0651711298d0890b8028eb54873a739abd7bceb129",
+        "transcripts": {
+          "base.en": "They canceled your request this morning.",
+          "small.en": "They cancelled your request this morning.",
+          "parakeet": "They cancelled your request this morning."
+        }
+      },
+      "slow": {
+        "sha256": "12ffa6bc208007533cb05f1118d4eecdddb8855b03bb0ea2d1781831997b0199",
+        "transcripts": {
+          "base.en": "They canceled your request this morning.",
+          "small.en": "They cancelled your request this morning.",
+          "parakeet": "They cancelled your request this morning."
+        }
+      }
+    },
+    "assets/audio/words/message-noun-md1.mp3": {
+      "caption": "Yes. Please ask her to call me back.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "7cecf3daaba35d0404b63452906760dda9bce44c8a5b3988c758e865d850ad2d",
+        "transcripts": {
+          "base.en": "Yes, please ask her to call me back.",
+          "small.en": "Yes, please ask her to call me back.",
+          "parakeet": "Yes, please ask her to call me back."
+        }
+      },
+      "slow": {
+        "sha256": "b142b57bad708e9eccb3e03e8a89b28b312ae7e3646d94e6f997580a5c19da9a",
+        "transcripts": {
+          "base.en": "Yes, please ask her to call me back.",
+          "small.en": "Yes, please ask her to call me back.",
+          "parakeet": "Yes, please ask her to call me back."
+        }
+      }
+    },
+    "assets/audio/words/commute-noun-ex3.mp3": {
+      "caption": "His commute across the harbour takes nearly fifty minutes.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "bd5e72afae25c1d73e8fad71feb8da0a227d01464b15a2ce9e6b4dfac5f971d4",
+        "transcripts": {
+          "base.en": "His commute across the harbor takes nearly 50 minutes.",
+          "small.en": "His commute across the harbor takes nearly 50 minutes.",
+          "parakeet": "His commute across the harbor takes nearly fifty minutes."
+        }
+      },
+      "slow": {
+        "sha256": "9732e12155d427417e5514a838bdf2d62681b1b4646f6a426cfbb1e2fb6db602",
+        "transcripts": {
+          "base.en": "His commute across the harbor takes nearly 50 minutes.",
+          "small.en": "His commute across the harbor takes nearly 50 minutes.",
+          "parakeet": "His commute across the harbor takes nearly fifty minutes."
+        }
+      }
+    },
+    "assets/audio/words/sincere-adj-ex3.mp3": {
+      "caption": "Her sincere thanks made the tired kitchen team smile.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "2c66a08f31d1d536bf64ad2c14b29f3f301a21c0942154068f810265aeedccb2",
+        "transcripts": {
+          "base.en": "Her sincere thanks made the tired kitchen team smile.",
+          "small.en": "Her sincere thanks made the tired kitchen team smile.",
+          "parakeet": "Her sincere thanks made the tired kitchen team smile."
+        }
+      },
+      "slow": {
+        "sha256": "e840aacf21f5610bf1d4381346271c8bc89783a484f232da450b6b8402a002bd",
+        "transcripts": {
+          "base.en": "Her sincere thanks made the tired kitchen team smile.",
+          "small.en": "Her sincere thanks made the tired kitchen team smile.",
+          "parakeet": "Her sincere thanks made the tired kitchen team smile."
+        }
+      }
+    },
+    "assets/audio/words/ordered-verb-ex2.mp3": {
+      "caption": "She ordered the fish and a glass of water.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "59c0fdf8ae4d0a31106c8b860310d75a4a0514544345f69320872517072b9e28",
+        "transcripts": {
+          "base.en": "She ordered the fish and a glass of water.",
+          "small.en": "She ordered the fish and a glass of water.",
+          "parakeet": "She ordered the fish and a glass of water."
+        }
+      },
+      "slow": {
+        "sha256": "03319710fb755275db28b49e86e1d393ad0c9fddc7ea47f2747b533bc003b0b1",
+        "transcripts": {
+          "base.en": "She ordered the fish and a glass of water.",
+          "small.en": "She ordered the fish and a glass of water.",
+          "parakeet": "She ordered the fish and a glass of water."
+        }
+      }
+    },
+    "assets/audio/words/standby-noun-md1.mp3": {
+      "caption": "She waited on standby for an hour.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "f64dd5c080af8fb2248150d0608f165eec7c3070bbf2813230196791074807f1",
+        "transcripts": {
+          "base.en": "She waited on standby for an hour.",
+          "small.en": "She waited on standby for an hour.",
+          "parakeet": "She waited on standby for an hour."
+        }
+      },
+      "slow": {
+        "sha256": "e4771aa10d8d8909921eb488c02be030c5bb43d73605cf1879ed7e211acae425",
+        "transcripts": {
+          "base.en": "She waited on standby for an hour.",
+          "small.en": "She waited on standby for an hour.",
+          "parakeet": "She waited on standby for an hour."
+        }
+      }
+    },
+    "assets/audio/words/deliver-verb-ex3.mp3": {
+      "caption": "They will deliver your order after three.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "1e4667bcdfa26338553939a96b79170517aeb965229c12abd9e61c6bab3e9d05",
+        "transcripts": {
+          "base.en": "They will deliver your order after 3.",
+          "small.en": "They will deliver your order after 3.",
+          "parakeet": "They will deliver your order after three."
+        }
+      },
+      "slow": {
+        "sha256": "a67ec86cf8182044fac650bbc6f76528645df3dee4e87dba5d87cab81bfd2f60",
+        "transcripts": {
+          "base.en": "They will deliver your order after 3.",
+          "small.en": "They will deliver your order after 3.",
+          "parakeet": "They will deliver your order after three."
+        }
+      }
+    },
+    "assets/audio/lines/t5-l1.mp3": {
+      "caption": "I lost my wallet. I last saw it at the desk this morning.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "b48c5cb9a0b53df75b9fbe9756efca92640b1c872272941dd84e9f624f29d747",
+        "transcripts": {
+          "base.en": "I lost my wallet. I last saw it at the desk this morning.",
+          "small.en": "I lost my wallet. I last saw it at the desk this morning.",
+          "parakeet": "I lost my wallet. I last saw it at the desk this morning."
+        }
+      },
+      "slow": {
+        "sha256": "138feb479273ad60c5cbca24b2c922b1e6f8509a906bcb53e5b0954d04348a36",
+        "transcripts": {
+          "base.en": "I lost my wallet. I last saw it at the desk this morning.",
+          "small.en": "I lost my wallet. I last saw it at the desk this morning.",
+          "parakeet": "I lost my wallet. I last saw it at the desk this morning."
+        }
+      }
+    },
+    "assets/audio/lines/f1-l3.mp3": {
+      "caption": "Keep it light. This sound is short.",
+      "speaker": 3,
+      "normal": {
+        "sha256": "54675a594decdca04d2eb6b606587a91a14a93ad7d66ae56df3647d367685b5a",
+        "transcripts": {
+          "base.en": "Keep it light, this sound is short.",
+          "small.en": "Keep it light, this sound is short.",
+          "parakeet": "Keep it light, this sound is short."
+        }
+      },
+      "slow": {
+        "sha256": "f4918166b456976424e19ed073fe6378b0d72ac04982bac2d3a5ac0802f092f5",
+        "transcripts": {
+          "base.en": "Keep it light, this sound is short.",
+          "small.en": "Keep it light. This sound is short.",
+          "parakeet": "Keep it light this sound is short."
+        }
+      }
+    },
+    "assets/audio/words/return-your-call-phrase-md1.mp3": {
+      "caption": "She will return your call when she can.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "9e53bad3929bddbe45ded2b87d18d0692487deca1a2b2fadc624b5376f372c12",
+        "transcripts": {
+          "base.en": "She will return your call when she can",
+          "small.en": "She will return your call when she can.",
+          "parakeet": "She will return your call when she can."
+        }
+      },
+      "slow": {
+        "sha256": "806f2a4bdf8e0b4b2d9de34fe269589c411f7b11da8547401bf5efbc9809ad6d",
+        "transcripts": {
+          "base.en": "She will return your call when she can.",
+          "small.en": "She will return your call when she can.",
+          "parakeet": "She will return your call when she can."
+        }
+      }
+    },
+    "assets/audio/words/business-noun-ex3.mp3": {
+      "caption": "He came on business for a three-day factory inspection.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "628bc6e78624fbfbb3b4e5a942b596750d42b42a7f34b68d94e0c92daa5ff22b",
+        "transcripts": {
+          "base.en": "He came on business for a three-day factory inspection.",
+          "small.en": "He came on business for a three-day factory inspection.",
+          "parakeet": "He came on business for a three day factory inspection."
+        }
+      },
+      "slow": {
+        "sha256": "b5466ef145ad9f0c2149f23fbd6e4ac2edcd0744217b220657af26e7d2a44f7c",
+        "transcripts": {
+          "base.en": "He came on business for a three day factory inspection.",
+          "small.en": "He came on business for a three-day factory inspection.",
+          "parakeet": "He came on business for a three day factory inspection."
+        }
+      }
+    },
+    "assets/audio/words/english-noun-ex3.mp3": {
+      "caption": "He practises English by describing each dish to tourists.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "348639a94eac2df8fa385d69d51f69cbcd48464375a7e5d8871361be3a7ff7d3",
+        "transcripts": {
+          "base.en": "He practices English by describing each dish to tourists.",
+          "small.en": "He practices English by describing each dish to tourists.",
+          "parakeet": "He practises English by describing each dish to tourists."
+        }
+      },
+      "slow": {
+        "sha256": "8ea014d93df3720394036ccea72453a52a598bc5eb893519785f256d2dffa1c4",
+        "transcripts": {
+          "base.en": "He practices English by describing each dish to tourists.",
+          "small.en": "He practices English by describing each dish to tourists.",
+          "parakeet": "He practices English by describing each dish to tourists."
+        }
+      }
+    },
+    "assets/audio/lines/j23-l7.mp3": {
+      "caption": "What is the fee if the underwriter wants us in on Monday morning?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "3e80a94fdd1e6f61e42fe1c2e851dea6c2d5a2ab20acf111750f42cde947b849",
+        "transcripts": {
+          "base.en": "What is the fee if the underwriter wants us in on Monday morning? //",
+          "small.en": "What is the fee if the underwriter wants us in on Monday morning?",
+          "parakeet": "What is the fee if the under writer wants us in on Monday morning?"
+        }
+      },
+      "slow": {
+        "sha256": "8ba57896500acf2c8cc3378f2e45fd7e46d37d0bc75b2743eb8c1b9b710b01b6",
+        "transcripts": {
+          "base.en": "What is the fee if the underwriter wants us in on Monday morning? //",
+          "small.en": "What is the fee if the underwriter wants us in on Monday morning?",
+          "parakeet": "What is the fee if the under writer wants us in on Monday morning?"
+        }
+      }
+    },
+    "assets/audio/lines/j9-l5.mp3": {
+      "caption": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+      "speaker": 3,
+      "normal": {
+        "sha256": "a63d1c86a7522191c1167d3ba4e31a03e5727070cde613fc5c39ab06be6f4b70",
+        "transcripts": {
+          "base.en": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+          "small.en": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+          "parakeet": "The manager can review the receipt. We will repair the clasp if the policy allows."
+        }
+      },
+      "slow": {
+        "sha256": "b474978b6be87b5fcf4e62c728d35a37349ca2118c5ab0a1401542f63245b59b",
+        "transcripts": {
+          "base.en": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+          "small.en": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+          "parakeet": "The manager can review the receipt. We will repair the clasp if the policy allows."
+        }
+      }
+    },
+    "assets/audio/lines/t4-l5.mp3": {
+      "caption": "It takes about ten minutes, and I'll drop you at that corner.",
+      "speaker": 5,
+      "normal": {
+        "sha256": "b87bb3b61deb798867bfe0a9a58e5a1e0043ba50c01ff2b12b8d220d6a982418",
+        "transcripts": {
+          "base.en": "It takes about 10 minutes, and I'll drop you at that corner. //",
+          "small.en": "It takes about 10 minutes, and I'll drop you at that corner.",
+          "parakeet": "It takes about ten minutes, and I'll drop you at that corner."
+        }
+      },
+      "slow": {
+        "sha256": "4a72da1a63f3f456dc808f9d3233f82a4b11394deae899bd18fe884ea79fb451",
+        "transcripts": {
+          "base.en": "It takes about 10 minutes, and I'll drop you at that corner. //",
+          "small.en": "It takes about 10 minutes, and I'll drop you at that corner.",
+          "parakeet": "It takes about ten minutes, and I'll drop you at that corner."
+        }
+      }
+    },
+    "assets/audio/lines/j19-l8.mp3": {
+      "caption": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "009a921ca7b7c8f4b0ebcada7ca9f40bd1a7d8eb3abe5fdeb4523b8d99dd7d53",
+        "transcripts": {
+          "base.en": "Yes, the name on the report identifies the lab. It isn't a brand name.",
+          "small.en": "Yes, the name on the report identifies the lab. It isn't a brand name.",
+          "parakeet": "Yes, the name on the report identifies the lab. It isn't a brand name."
+        }
+      },
+      "slow": {
+        "sha256": "ac8b2fad048c36767baaefd997e18d6277806efe217a195046b193510e8465d6",
+        "transcripts": {
+          "base.en": "Yes, the name on the report identifies the lab. It isn't a brand name.",
+          "small.en": "Yes, the name on the report identifies the lab. It isn't a brand name.",
+          "parakeet": "Yes, the name on the report identifies the lab. It isn't a brand name."
+        }
+      }
+    },
+    "assets/audio/lines/j14-l8.mp3": {
+      "caption": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+      "speaker": 0,
+      "normal": {
+        "sha256": "d05a099973c7c2938842c9325d4e8b7f7f4034a5a702902e9818028521b467c4",
+        "transcripts": {
+          "base.en": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+          "small.en": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+          "parakeet": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks."
+        }
+      },
+      "slow": {
+        "sha256": "fd2c3015e9b8500fe6587d62163dbd0400e4217f42f2967cd1101a3dbc11cf3f",
+        "transcripts": {
+          "base.en": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+          "small.en": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks.",
+          "parakeet": "I will hold the ring once the deposit arrives, and you can pick it up in four weeks."
+        }
+      }
+    },
+    "assets/audio/words/bilingual-adj-ex3.mp3": {
+      "caption": "Being bilingual helps her serve guests in both languages.",
+      "speaker": 6,
+      "normal": {
+        "sha256": "268aebc88582466173556e4a9504abb82e4e3ddfa7e4f3c8e529de2fe06dc316",
+        "transcripts": {
+          "base.en": "Being bilingual helps her serve guests in both languages.",
+          "small.en": "Being bilingual helps her serve guests in both languages.",
+          "parakeet": "Being bilingual helps her serve guests in both languages."
+        }
+      },
+      "slow": {
+        "sha256": "4344856cc59fa4bc76e385f3dd7bad528196cfc69270c43998fd1ffcd69864fe",
+        "transcripts": {
+          "base.en": "Being bilingual helps her serve guests in both languages.",
+          "small.en": "Being bilingual helps her serve guests in both languages.",
+          "parakeet": "Being bilingual helps her serve guests in both languages."
+        }
+      }
+    },
+    "assets/audio/words/this-det-md1.mp3": {
+      "caption": "I agree. This clasp is smooth too.",
+      "speaker": 3,
+      "normal": {
+        "sha256": "e0cb4002d113b72c9cdd274598d521b00d49d290661f443d98713ed377df9e07",
+        "transcripts": {
+          "base.en": "I agree, this clasp is smooth too.",
+          "small.en": "I agree, this clasp is smooth too.",
+          "parakeet": "I agree, this clasp is smooth too."
+        }
+      },
+      "slow": {
+        "sha256": "c7dd66db21442b329298a6aefac0c8d8858bea150dcf5e3c2c896c2d2bccda46",
+        "transcripts": {
+          "base.en": "I agree, this clasp is smooth too.",
+          "small.en": "I agree. This clasp is smooth too.",
+          "parakeet": "I agree, this clasp is smooth too."
+        }
+      }
+    },
+    "assets/audio/lines/j18-l5.mp3": {
+      "caption": "It's a bit loose. Can you take out two links?",
+      "speaker": 5,
+      "normal": {
+        "sha256": "6c63861cab59353aa478ad9baea077f545623acaf039045669fc47a8c7cf59f5",
+        "transcripts": {
+          "base.en": "It's a bit loose, can you take out two links?",
+          "small.en": "It's a bit loose, can you take out two links?",
+          "parakeet": "It's a bit loose. Can you take out two links?"
+        }
+      },
+      "slow": {
+        "sha256": "f6a2f4689e229e06f7424d9367360a21fe962ce3102c11abe4a2f36b7782630c",
+        "transcripts": {
+          "base.en": "It's a bit loose. Can you take out two links?",
+          "small.en": "It's a bit loose. Can you take out two links?",
+          "parakeet": "It's a bit loose. Can you take out two links?"
         }
       }
     }

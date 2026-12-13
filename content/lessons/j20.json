@@ -67,7 +67,8 @@
       "audio": "assets/audio/lines/j20-l2.mp3",
       "audioSlow": "assets/audio/lines/j20-l2-slow.mp3",
       "say": "This bangle is nine nine nine. I will weigh it in grams.",
-      "hideGloss": false
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j20-l3",
@@ -108,11 +109,12 @@
       "speaker": "ida",
       "speakerLabel": "Ida",
       "text": "Yes. I can trade that chain and note it on the receipt.",
-      "glossYue": "可以。呢條鏈可以換購，我會寫低喺收據。",
+      "glossYue": "可以。我哋可以收返條舊鏈換購，再喺收據上面列明換購詳情。",
       "audio": "assets/audio/lines/j20-l6.mp3",
       "audioSlow": "assets/audio/lines/j20-l6-slow.mp3",
       "say": "Yes. I can trade that chain and note it on the receipt.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j20-l7",

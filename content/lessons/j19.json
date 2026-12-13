@@ -128,12 +128,13 @@
       "id": "j19-l8",
       "speaker": "ida",
       "speakerLabel": "Ida",
-      "text": "Yes. The report is from a lab. It is not a brand name.",
-      "glossYue": "係。報告嚟自一間實驗室。佢唔係品牌名。",
+      "text": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+      "glossYue": "係。報告上面個名話你知係邊間實驗室做鑑定。嗰個唔係品牌名。",
       "audio": "assets/audio/lines/j19-l8.mp3",
       "audioSlow": "assets/audio/lines/j19-l8-slow.mp3",
-      "say": "Yes. The report is from a lab. It is not a brand name.",
-      "hideGloss": false
+      "say": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+      "hideGloss": false,
+      "kokoroSpeaker": 0
     }
   ],
   "roleplay": {
@@ -204,11 +205,11 @@
       "answer": 0
     },
     {
-      "prompt": "Yes. The report is from a lab. It is not a brand name. 呢句即係點？",
+      "prompt": "Yes. The name on the report identifies the lab. It isn't a brand name. 呢句即係點？",
       "choices": [
         "可以。切工、顏色同淨度都好好",
         "呢粒切工更好。另一粒有個小痕跡",
-        "係。報告嚟自一間實驗室。佢唔係品牌名"
+        "係。報告上面個名話你知係邊間實驗室做鑑定。嗰個唔係品牌名"
       ],
       "answer": 2
     }
@@ -237,14 +238,14 @@
       ]
     },
     {
-      "pattern": "Yes. The ___ is from a lab. It is not a brand name.",
-      "example": "Yes. The report is from a lab. It is not a brand name.",
-      "glossYue": "係。報告嚟自一間實驗室。佢唔係品牌名。",
+      "pattern": "Yes. The name on the ___ identifies the lab. It isn't a brand name.",
+      "example": "Yes. The name on the report identifies the lab. It isn't a brand name.",
+      "glossYue": "係。報告上面個名話你知係邊間實驗室做鑑定。嗰個唔係品牌名。",
       "answer": "report",
       "choices": [
         "report",
-        "diamond",
-        "certificate"
+        "price",
+        "weight"
       ]
     }
   ],
@@ -266,14 +267,15 @@
       "tokens": [
         "Yes.",
         "The",
+        "name",
+        "on",
+        "the",
         "report",
-        "is",
-        "from",
-        "a",
+        "identifies",
+        "the",
         "lab.",
         "It",
-        "is",
-        "not",
+        "isn't",
         "a",
         "brand",
         "name."
@@ -281,14 +283,15 @@
       "answer": [
         "Yes.",
         "The",
+        "name",
+        "on",
+        "the",
         "report",
-        "is",
-        "from",
-        "a",
+        "identifies",
+        "the",
         "lab.",
         "It",
-        "is",
-        "not",
+        "isn't",
         "a",
         "brand",
         "name."

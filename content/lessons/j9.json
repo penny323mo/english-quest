@@ -75,12 +75,13 @@
       "id": "j9-l5",
       "speaker": "mei",
       "speakerLabel": "Mei",
-      "text": "The manager can review the receipt, and we will repair it if the policy allows.",
-      "glossYue": "經理可以睇收據，如果政策容許，我哋會修理。",
+      "text": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+      "glossYue": "經理可以睇吓張收據。如果條款容許，我哋會整好個首飾扣。",
       "audio": "assets/audio/lines/j9-l5.mp3",
       "audioSlow": "assets/audio/lines/j9-l5-slow.mp3",
-      "say": "The manager can review the receipt, and we will repair it if the policy allows.",
-      "hideGloss": false
+      "say": "The manager can review the receipt. We will repair the clasp if the policy allows.",
+      "hideGloss": false,
+      "kokoroSpeaker": 3
     },
     {
       "id": "j9-l6",
@@ -257,7 +258,7 @@
         "line": "Could you replace the piece now, and tell me what you can do about it?",
         "audio": "assets/audio/lines/j9-l4.mp3",
         "audioSlow": "assets/audio/lines/j9-l4-slow.mp3",
-        "expect": "The manager can review the receipt, and we will repair it if the policy allows.",
+        "expect": "The manager can review the receipt. We will repair the clasp if the policy allows.",
         "keywords": [
           "manager",
           "receipt"
@@ -316,9 +317,9 @@
     },
     {
       "type": "meaning",
-      "prompt": "「The manager can review the receipt, and we will repair it if the policy allows.」成句係咩意思？",
+      "prompt": "「The manager can review the receipt. We will repair the clasp if the policy allows.」成句係咩意思？",
       "choices": [
-        "經理可以睇收據，如果政策容許，我哋會修理。",
+        "經理可以睇吓張收據。如果條款容許，我哋會整好個首飾扣。",
         "經理會睇收據，再按政策即刻退款。",
         "經理可以睇收據，我哋聽日一定會修理。"
       ],

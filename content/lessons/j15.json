@@ -92,18 +92,20 @@
       "audio": "assets/audio/lines/j15-l4.mp3",
       "audioSlow": "assets/audio/lines/j15-l4-slow.mp3",
       "say": "We can make the ring half a size larger, and you can collect it on Saturday at four.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "j15-l5",
       "speaker": "gus",
       "speakerLabel": "Gus",
       "text": "How long does the warranty work take, and may I collect it on Saturday?",
-      "glossYue": "保養工作要幾耐，星期六可唔可以取？",
+      "glossYue": "保養維修要幾耐，我星期六可唔可以嚟攞返隻戒指？",
       "audio": "assets/audio/lines/j15-l5.mp3",
       "audioSlow": "assets/audio/lines/j15-l5-slow.mp3",
       "say": "How long does the warranty work take, and may I collect it on Saturday?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     },
     {
       "id": "j15-l6",
