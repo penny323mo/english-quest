@@ -51,3 +51,4 @@
 - 正常同慢速都要讀清楚 T1 嘅 your / my passport、D12 嘅 your symptoms、J18 嘅 My watch 同 J20 嘅 Your receipt。示範音檔同課堂顯示嘅英文要一致。
 - F2 自我介紹要顯示同讀出學員個名。核對兩個速度送去裝置嘅句子、語言同語速。裝置唔支援朗讀時，要明示示範用 Alex，並實際播到相應速度嘅錄音。問候、自我介紹同串字要用同一把聲，名字要同 A-L-E-X 對得上。
 - J22 客人用 you 問店員趕唔趕得切刻字，店方用 we 回答，it 指刻字工作。要分清星期五完工同星期六婚禮，詞卡、課文、角色扮演同練習要一致。T3 要聽得出客人問點樣連線，唔可以變成過去式 joined。
+- D14 要聽清楚 I will note that damage，避免聽成否定句 I will not。R10 要分到 hot 同 iced。W8 問邊份樣辦延誤，回答要講明邊份同邊個負責。R7 嘅 us 指同枱客人，that dish 指要換嘅餸菜。兩個速度要核對指示詞同不定代詞，串寫 everyone / every one 同 someone / some one 嘅差異要留返原始轉寫。

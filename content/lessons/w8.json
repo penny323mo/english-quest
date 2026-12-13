@@ -3,8 +3,8 @@
   "unit": "W",
   "titleYue": "開會報告進度",
   "titleEn": "A team meeting update",
-  "canDoYue": "你識講邊樣跟得上進度、邊次樣辦落後、星期五跟進、寫低問題同行動。",
-  "canDoEn": "Say what is on track, which sample run is behind, and who will follow up by Friday with a written note.",
+  "canDoYue": "你識講邊項工作跟得上進度、邊份樣辦遲咗、由邊個跟進，同埋幾時會有電郵回覆。",
+  "canDoEn": "Identify the late sample, say who is looking after it and agree when to follow up by email.",
   "minutes": 12,
   "hero": "assets/art/lessons/w8.webp",
   "cast": [
@@ -48,7 +48,7 @@
       "speaker": "nina",
       "speakerLabel": "Nina",
       "text": "Which sample is running late, and who is looking after it?",
-      "glossYue": "邊次樣辦遲咗，邊個負責？",
+      "glossYue": "邊份樣辦遲咗，由邊個負責跟進？",
       "audio": "assets/audio/lines/w8-l2.mp3",
       "audioSlow": "assets/audio/lines/w8-l2-slow.mp3",
       "say": "Which sample is running late, and who is looking after it?",
@@ -58,12 +58,13 @@
       "id": "w8-l3",
       "speaker": "sora",
       "speakerLabel": "Sora",
-      "text": "That sample is late, and I'm looking after it.",
-      "glossYue": "嗰次樣辦遲咗，我負責。",
+      "text": "The blue sample is late, and I'm looking after it.",
+      "glossYue": "藍色嗰份樣辦遲咗，由我負責跟進。",
       "audio": "assets/audio/lines/w8-l3.mp3",
       "audioSlow": "assets/audio/lines/w8-l3-slow.mp3",
-      "say": "That sample is late, and I'm looking after it.",
-      "hideGloss": false
+      "say": "The blue sample is late, and I'm looking after it.",
+      "hideGloss": false,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w8-l4",
@@ -81,11 +82,12 @@
       "speaker": "sora",
       "speakerLabel": "Sora",
       "text": "I'll follow up by Friday and email you that day.",
-      "glossYue": "我星期五之前會跟進，同日發電郵畀你。",
+      "glossYue": "我最遲星期五會跟進，當日會電郵畀你。",
       "audio": "assets/audio/lines/w8-l5.mp3",
       "audioSlow": "assets/audio/lines/w8-l5-slow.mp3",
       "say": "I'll follow up by Friday and email you that day.",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     },
     {
       "id": "w8-l6",
@@ -137,11 +139,11 @@
       "prompt": "Which sample is running late, and who is looking after it? 即係問緊咩？",
       "choices": [
         "問字條星期五幾時送",
-        "問邊部分進度落後、邊個負責",
+        "問邊份樣辦遲咗、邊個負責跟進",
         "問會議可唔可以取消"
       ],
       "answer": 1,
-      "explain": "behind schedule 係落後。"
+      "explain": "Which sample 問邊份樣辦，who 問邊個負責跟進。"
     },
     {
       "prompt": "Any questions before we write down each task? 即係問緊咩？",
@@ -196,14 +198,14 @@
   "build": [
     {
       "type": "choice",
-      "promptYue": "你話樣辦落後，你自己負責。你點講？",
+      "promptYue": "你想話藍色嗰份樣辦遲咗，由你負責跟進。你點講？",
       "choices": [
-        "That sample is late, and I'm looking after it.",
+        "The blue sample is late, and I'm looking after it.",
         "I'll follow up by Friday and email you that day.",
         "That task is mine, and I'll call the client on Friday."
       ],
       "answer": 0,
-      "explain": "講 behind schedule。"
+      "explain": "it 指藍色嗰份樣辦。I’m looking after it 即係由我負責跟進。"
     },
     {
       "type": "order",
@@ -236,10 +238,11 @@
         "line": "Which sample is running late, and who is looking after it?",
         "audio": "assets/audio/lines/w8-l2.mp3",
         "audioSlow": "assets/audio/lines/w8-l2-slow.mp3",
-        "expect": "That sample is late, and I'm looking after it.",
+        "expect": "The blue sample is late, and I'm looking after it.",
         "keywords": [
-          "looking",
-          "sample"
+          "blue",
+          "sample",
+          "looking"
         ],
         "modelAudio": "assets/audio/lines/w8-l3.mp3",
         "modelSlow": "assets/audio/lines/w8-l3-slow.mp3"

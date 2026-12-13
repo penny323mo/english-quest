@@ -97,11 +97,12 @@
       "speaker": "wen",
       "speakerLabel": "Wen",
       "text": "The earliest appointment is tomorrow at nine thirty with Dr Lam. Is that OK?",
-      "glossYue": "最早係聽日九點半，林醫生。可唔可以？",
+      "glossYue": "林醫生最早有空嘅時間係聽朝九點半。呢個時間得唔得？",
       "audio": "assets/audio/lines/d12-l5.mp3",
       "audioSlow": "assets/audio/lines/d12-l5-slow.mp3",
       "say": "The earliest appointment is tomorrow at nine thirty with Dr Lam. Is that OK?",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 0
     },
     {
       "id": "d12-l6",
@@ -136,7 +137,8 @@
       "audio": "assets/audio/lines/d12-l8.mp3",
       "audioSlow": "assets/audio/lines/d12-l8-slow.mp3",
       "say": "Great. Nine thirty tomorrow with Dr Lam. Thank you!",
-      "hideGloss": true
+      "hideGloss": true,
+      "kokoroSpeaker": 5
     }
   ],
   "understand": [
@@ -183,7 +185,7 @@
     {
       "pattern": "The earliest ___ is tomorrow at nine thirty with Dr Lam. Is that OK?",
       "example": "The earliest appointment is tomorrow at nine thirty with Dr Lam. Is that OK?",
-      "glossYue": "最早係聽日九點半，林醫生。可唔可以？",
+      "glossYue": "林醫生最早有空嘅時間係聽朝九點半。呢個時間得唔得？",
       "answer": "appointment",
       "choices": [
         "appointment",

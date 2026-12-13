@@ -115,6 +115,8 @@ test("both speeds match the checked pronoun audio, including the learner's role 
   scripts.set(which.audio, "which");
   voices.set(which.audio, which.speaker);
   const required = new Map([
+    ["assets/audio/lines/d14-l6.mp3", "Yes. I will note that damage because the box is split."],
+    ["assets/audio/lines/r10-l2.mp3", "Hot or iced for that latte?"],
     ["assets/audio/lines/f3-l3.mp3", "What time is it, please?"],
     ["assets/audio/lines/t1-l1.mp3", "Good afternoon. Where are you flying today? May I see your passport?"],
     ["assets/audio/lines/t1-l2.mp3", "I'm flying to Hong Kong. Here is my passport."],
@@ -150,7 +152,7 @@ test("both speeds match the checked pronoun audio, including the learner's role 
     assert.ok(evidence.pairs["assets/audio/" + path + ".mp3"], path);
   }
   const pronouns = text => text.toLowerCase().match(
-    /\b(?:i|we|you|he|she|it|they|me|us|him|her|them|mine|yours|ours|your|our|my|his|hers|its|their|theirs|these|this|those|which|what|anything|something)\b/g,
+    /\b(?:i|we|you|he|she|it|they|me|us|him|her|them|mine|yours|ours|your|our|my|his|hers|its|their|theirs|these|this|those|that|which|what|who|whom|whose|anything|something|nothing|everything|someone|everyone|nobody|anybody|both|each)\b/g,
   ) ?? [];
   for (const [file, pair] of Object.entries(evidence.pairs)) {
     assert.equal(voices.get(file), pair.speaker, file);
@@ -203,6 +205,29 @@ test("J22 identifies who finishes the lettering and T3 asks how to join the netw
   assert.match(hotel.dialogue[3].text, /tell me the wifi password and how to join the network/);
   assert.equal(hotel.roleplay.turns[1].expect, hotel.dialogue[3].text);
   for (const row of [question, reply, hotel.dialogue[3], card, ...card.miniDialogue]) {
+    assert.ok(evidence.pairs[row.audio], row.audio);
+  }
+});
+
+test("demonstratives identify a specific sample, dish and damaged box in context", () => {
+  const work = lesson("w8");
+  const sample = work.dialogue[2];
+  assert.match(work.dialogue[1].text, /Which sample.*who is looking after it/);
+  assert.match(sample.text, /The blue sample is late, and I'm looking after it/);
+  assert.match(sample.glossYue, /藍色.*我.*負責/);
+  assert.equal(work.roleplay.turns[0].expect, sample.text);
+  assert.equal(work.build[0].choices[work.build[0].answer], sample.text);
+  assert.match(work.build[0].explain, /it.*樣辦/);
+  const meal = lesson("r7");
+  const request = meal.dialogue[4];
+  assert.match(request.text, /bring us a dessert after you replace that dish/);
+  assert.match(request.glossYue, /換.*餸.*我哋.*一份甜品/);
+  assert.equal(meal.shadow.hint, request.text);
+  const turn = meal.roleplay.turns.find(t => t.modelAudio === request.audio);
+  assert.equal(turn.expect, request.text);
+  assert.deepEqual(turn.keywords, ["dish", "dessert"]);
+  assert.match(lesson("d14").dialogue[5].glossYue, /我會記低.*損壞/);
+  for (const row of [sample, request, lesson("d14").dialogue[1]]) {
     assert.ok(evidence.pairs[row.audio], row.audio);
   }
 });
